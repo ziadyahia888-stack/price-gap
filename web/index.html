@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Egypt Flat Price Predictor</title>
+<style>:root{--bg:#f8fafc;--card:#fff;--tx:#0f172a;--mu:#64748b;--ac:#2563eb;--bd:#e2e8f0}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1120;--card:#111827;--tx:#e5e7eb;--mu:#94a3b8;--ac:#60a5fa;--bd:#1f2937}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
+main{max-width:860px;margin:auto;padding:24px 16px 48px}h1{margin:.2em 0}p.s{color:var(--mu);margin-top:0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px;margin-top:18px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}label{font-size:.85rem;color:var(--mu);display:block;margin-bottom:4px}
+input,select{width:100%;padding:10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font-size:1rem}
+button{margin-top:16px;padding:12px 22px;border:0;border-radius:10px;background:var(--ac);color:#fff;font-size:1rem;cursor:pointer}
+#out{font-size:2rem;font-weight:700;margin-top:14px;color:var(--ac)}table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--bd)}img{max-width:100%;border-radius:10px}.n{font-size:.8rem;color:var(--mu)}</style></head><body><main>
+<h1>🏠 Egypt Flat Price Predictor</h1><p class="s">Polynomial Regression (degree 2) with full preprocessing &middot; runs entirely in your browser</p>
+<div class="card"><div class="g">
+<div><label>Area (m²)</label><input id="area" type="number" value="130"></div>
+<div><label>Bedrooms</label><input id="bedrooms" type="number" value="3"></div>
+<div><label>Bathrooms</label><input id="bathrooms" type="number" value="2"></div>
+<div><label>Age (years, blank = unknown)</label><input id="age" type="number" value="5"></div>
+<div><label>Floor (blank = unknown)</label><input id="floor" type="number" value="3"></div>
+<div><label>Finishing</label><select id="finishing"></select></div>
+<div><label>District</label><select id="district"></select></div></div>
+<button id="go">Predict price</button><div id="out">—</div><div class="n" id="rng"></div></div>
+<div class="card"><h3>Model comparison (held-out test set)</h3><table><tr><th>Model</th><th>Test R²</th><th>CV R²</th><th>MAE % of price</th></tr><tr><td>Polynomial (2) + log(price)</td><td>0.947</td><td>0.938</td><td>10.0%</td></tr><tr><td>Polynomial (2)</td><td>0.946</td><td>0.939</td><td>10.6%</td></tr><tr><td>Polynomial (3)</td><td>0.936</td><td>0.925</td><td>11.0%</td></tr><tr><td>Polynomial (3) + log(price)</td><td>0.932</td><td>0.915</td><td>10.8%</td></tr><tr><td>Linear + log(price)</td><td>0.912</td><td>0.891</td><td>12.6%</td></tr><tr><td>Linear</td><td>0.868</td><td>0.834</td><td>16.3%</td></tr><tr><td>KNN (5)</td><td>0.713</td><td>0.645</td><td>20.5%</td></tr><tr><td>KNN (3)</td><td>0.711</td><td>0.643</td><td>20.5%</td></tr><tr><td>KNN (10)</td><td>0.666</td><td>0.628</td><td>22.4%</td></tr><tr><td>KNN (15)</td><td>0.658</td><td>0.599</td><td>23.1%</td></tr><tr><td>KNN (3) + log(price)</td><td>0.639</td><td>0.593</td><td>21.7%</td></tr><tr><td>KNN (5) + log(price)</td><td>0.630</td><td>0.594</td><td>21.9%</td></tr><tr><td>KNN (10) + log(price)</td><td>0.578</td><td>0.563</td><td>23.5%</td></tr><tr><td>KNN (15) + log(price)</td><td>0.576</td><td>0.532</td><td>24.1%</td></tr></table>
+<p></p><img src="results.png" alt="results"></div>
+<p class="n">⚠️ Trained on a synthetic dataset that imitates Egyptian listings. Replace <code>data/egypt_flats.csv</code> with real listings and re-run <code>train.py</code> for real-market numbers.</p>
+</main><script src="predict.js"></script><script>
+fetch("model.json").then(r=>r.json()).then(M=>{
+ const $=id=>document.getElementById(id);
+ M.finishing.forEach(f=>$("finishing").add(new Option(f,f)));M.districts.forEach(d=>$("district").add(new Option(d,d)));
+ $("finishing").value="Fully-finished";$("district").value="New Cairo";
+ $("go").onclick=()=>{const f={};["area","bedrooms","bathrooms","age","floor"].forEach(c=>f[c]=$(c).value===""?null:+$(c).value);
+  f.finishing=$("finishing").value;f.district=$("district").value;const p=predictPrice(M,f);
+  $("out").textContent=Math.round(p/1000)*1000+" EGP";$("out").textContent=new Intl.NumberFormat("en-US").format(Math.round(p/1000)*1000)+" EGP";
+  $("rng").textContent="Typical error about ±10% ("+new Intl.NumberFormat("en-US").format(Math.round(p*.9/1000)*1000)+" – "+new Intl.NumberFormat("en-US").format(Math.round(p*1.1/1000)*1000)+")";};
+ $("go").click();});
+</script></body></html>

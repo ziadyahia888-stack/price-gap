@@ -1,0 +1,3001 @@
+area,bedrooms,bathrooms,age,floor,finishing,district,price
+208.0,4,2,9.0,4.0,Fully-finished,6th October,6158000.0
+108.0,1,1,13.0,6.0,Fully-finished,Sheikh Zayed,4718000.0
+50.0,1,1,14.0,11.0,Fully-finished,Shorouk,1287000.0
+53.0,1,1,8.0,8.0,Unfinished,6th October,1296000.0
+228.0,5,4,,7.0,Fully-finished,New Cairo,18194000.0
+128.0,2,2,5.0,11.0,Fully-finished,Obour,3008000.0
+109.0,2,1,22.0,4.0,Semi-finished,6th October,2565000.0
+240.0,3,1,7.0,,Fully-finished,6th October,7298000.0
+220.0,3,2,0.0,11.0,Fully-finished,New Cairo,18434000.0
+151.0,3,2,7.0,6.0,Fully-finished,Sheikh Zayed,10307000.0
+134.0,1,1,0.0,4.0,Unfinished,Sheikh Zayed,6553000.0
+143.0,3,1,8.0,1.0,Semi-finished,Giza,3813000.0
+162.0,2,2,38.0,13.0,Fully-finished,Nasr City,4954000.0
+238.0,5,2,6.0,10.0,Unfinished,Shorouk,6653000.0
+173.0,3,2,8.0,4.0,Fully-finished,Sheikh Zayed,10533000.0
+190.0,4,2,12.0,9.0,Fully-finished,New Cairo,14138000.0
+214.0,5,4,3.0,6.0,Semi-finished,Nasr City,9119000.0
+86.0,1,1,1.0,4.0,Fully-finished,New Cairo,5722000.0
+192.0,4,3,9.0,4.0,Unfinished,Shorouk,4010000.0
+134.0,2,1,4.0,1.0,Fully-finished,Nasr City,5915000.0
+50.0,1,1,8.0,14.0,Fully-finished,6th October,1754000.0
+50.0,1,1,4.0,13.0,Semi-finished,Sheikh Zayed,3122000.0
+94.0,2,1,22.0,13.0,Semi-finished,Obour,1626000.0
+179.0,3,1,7.0,4.0,Semi-finished,Giza,6444000.0
+156.0,3,2,8.0,14.0,Semi-finished,6th October,4434000.0
+160.0,2,1,1.0,4.0,Fully-finished,New Cairo,10705000.0
+257.0,5,2,5.0,12.0,Semi-finished,Heliopolis,11827000.0
+80.0,1,1,10.0,1.0,Semi-finished,New Cairo,3894000.0
+148.0,2,1,6.0,4.0,Semi-finished,New Cairo,7328000.0
+167.0,4,2,3.0,8.0,Fully-finished,6th October,7897000.0
+110.0,2,1,12.0,14.0,Fully-finished,6th October,3561000.0
+152.0,4,3,26.0,3.0,Unfinished,Obour,2176000.0
+62.0,2,2,2.0,6.0,Semi-finished,Maadi,4906000.0
+228.0,4,2,12.0,12.0,Unfinished,Sheikh Zayed,8459000.0
+113.0,2,1,0.0,7.0,Unfinished,Heliopolis,5499000.0
+262.0,5,3,1.0,10.0,Semi-finished,New Cairo,22352000.0
+148.0,3,1,13.0,6.0,Fully-finished,New Cairo,8654000.0
+207.0,4,3,0.0,0.0,Semi-finished,Heliopolis,15893000.0
+147.0,3,1,0.0,4.0,Unfinished,New Cairo,9145000.0
+148.0,3,2,4.0,8.0,Fully-finished,Nasr City,8083000.0
+118.0,2,1,12.0,0.0,Fully-finished,Sheikh Zayed,7381000.0
+157.0,4,2,0.0,3.0,Semi-finished,Shorouk,4817000.0
+167.0,3,3,13.0,14.0,Unfinished,6th October,3755000.0
+107.0,2,1,29.0,0.0,Fully-finished,Maadi,4785000.0
+143.0,2,1,5.0,3.0,Unfinished,Shorouk,3092000.0
+116.0,2,1,11.0,9.0,Fully-finished,Shorouk,3349000.0
+276.0,4,2,27.0,8.0,Fully-finished,Sheikh Zayed,12123000.0
+145.0,2,1,1.0,3.0,Fully-finished,Maadi,13654000.0
+235.0,5,3,13.0,0.0,Unfinished,6th October,5909000.0
+139.0,2,1,1.0,13.0,Unfinished,New Cairo,10401000.0
+164.0,3,2,9.0,8.0,Fully-finished,New Cairo,8285000.0
+77.0,1,1,6.0,8.0,Semi-finished,Zamalek,8282000.0
+125.0,3,2,2.0,0.0,Semi-finished,6th October,3737000.0
+162.0,3,1,2.0,3.0,Semi-finished,Nasr City,7856000.0
+237.0,4,1,18.0,1.0,Unfinished,6th October,4911000.0
+162.0,3,1,,14.0,Fully-finished,6th October,4982000.0
+226.0,4,2,11.0,11.0,Fully-finished,Sheikh Zayed,12761000.0
+185.0,2,2,1.0,8.0,Fully-finished,Nasr City,7968000.0
+240.0,5,2,15.0,10.0,Semi-finished,New Cairo,10432000.0
+147.0,3,2,4.0,2.0,Fully-finished,New Cairo,13015000.0
+281.0,5,4,11.0,14.0,Fully-finished,Nasr City,11644000.0
+123.0,2,1,4.0,7.0,Unfinished,Heliopolis,5801000.0
+108.0,1,1,1.0,7.0,Fully-finished,Nasr City,5117000.0
+83.0,2,1,22.0,14.0,Unfinished,6th October,1551000.0
+278.0,6,3,0.0,1.0,Semi-finished,Nasr City,10962000.0
+195.0,4,3,20.0,6.0,Fully-finished,Nasr City,6676000.0
+132.0,2,1,8.0,1.0,Unfinished,Nasr City,4340000.0
+219.0,4,2,6.0,6.0,Unfinished,Maadi,14419000.0
+188.0,3,1,19.0,4.0,Fully-finished,Zamalek,24584000.0
+258.0,5,3,9.0,6.0,Semi-finished,Sheikh Zayed,11676000.0
+65.0,1,1,38.0,10.0,Semi-finished,New Cairo,2331000.0
+135.0,1,1,20.0,4.0,Semi-finished,Sheikh Zayed,5801000.0
+125.0,3,3,12.0,0.0,Fully-finished,Shorouk,3297000.0
+50.0,1,1,8.0,2.0,Fully-finished,New Cairo,3136000.0
+208.0,3,1,20.0,10.0,Unfinished,New Cairo,9064000.0
+135.0,2,1,4.0,8.0,Fully-finished,Maadi,10056000.0
+191.0,4,2,1.0,14.0,Unfinished,Maadi,12323000.0
+280.0,4,3,1.0,13.0,Semi-finished,Nasr City,11119000.0
+131.0,3,1,17.0,2.0,Semi-finished,Nasr City,5086000.0
+127.0,3,2,6.0,11.0,Unfinished,6th October,2664000.0
+157.0,3,2,9.0,1.0,Unfinished,Nasr City,5317000.0
+204.0,3,3,2.0,1.0,Fully-finished,Sheikh Zayed,14288000.0
+119.0,2,1,4.0,11.0,Fully-finished,Shorouk,4247000.0
+115.0,3,2,28.0,6.0,Fully-finished,New Cairo,4805000.0
+208.0,3,2,7.0,14.0,Fully-finished,Zamalek,35775000.0
+171.0,4,2,3.0,0.0,Semi-finished,New Cairo,10289000.0
+50.0,1,1,1.0,7.0,Unfinished,6th October,1190000.0
+83.0,1,1,3.0,4.0,Unfinished,Heliopolis,3330000.0
+233.0,3,2,8.0,14.0,Semi-finished,New Cairo,13767000.0
+172.0,3,3,7.0,10.0,Fully-finished,Heliopolis,8526000.0
+108.0,2,1,6.0,11.0,Semi-finished,New Cairo,7752000.0
+141.0,2,2,,4.0,Unfinished,6th October,3367000.0
+151.0,3,1,6.0,,Semi-finished,Sheikh Zayed,10017000.0
+190.0,3,2,2.0,12.0,Fully-finished,Sheikh Zayed,15862000.0
+75.0,1,1,3.0,11.0,Semi-finished,Maadi,4561000.0
+104.0,2,1,,7.0,Fully-finished,Nasr City,3547000.0
+165.0,2,2,1.0,13.0,Semi-finished,Sheikh Zayed,7083000.0
+145.0,3,2,21.0,10.0,Semi-finished,New Cairo,6242000.0
+181.0,4,4,6.0,0.0,Semi-finished,New Cairo,13253000.0
+82.0,2,2,12.0,13.0,Fully-finished,Obour,1792000.0
+170.0,3,2,45.0,0.0,Fully-finished,Giza,3005000.0
+210.0,4,3,8.0,10.0,Semi-finished,6th October,5866000.0
+177.0,3,3,5.0,3.0,Semi-finished,Maadi,11771000.0
+158.0,3,1,0.0,13.0,Unfinished,Obour,4253000.0
+145.0,3,2,5.0,10.0,Unfinished,6th October,3262000.0
+104.0,1,1,7.0,12.0,Unfinished,6th October,2252000.0
+146.0,3,2,,10.0,Unfinished,Sheikh Zayed,8588000.0
+219.0,5,3,9.0,8.0,Fully-finished,Maadi,16897000.0
+143.0,3,2,1.0,12.0,Fully-finished,New Cairo,10423000.0
+101.0,1,1,18.0,4.0,Fully-finished,Giza,3592000.0
+123.0,2,1,8.0,7.0,Fully-finished,Sheikh Zayed,6157000.0
+161.0,3,2,5.0,4.0,Fully-finished,New Cairo,12460000.0
+129.0,2,1,4.0,1.0,Fully-finished,Maadi,9204000.0
+177.0,4,3,,13.0,Semi-finished,Nasr City,6876000.0
+179.0,3,4,9.0,7.0,Unfinished,New Cairo,6835000.0
+199.0,4,3,1.0,0.0,Unfinished,Shorouk,5171000.0
+228.0,4,2,11.0,12.0,Fully-finished,6th October,8114000.0
+205.0,3,1,1.0,14.0,Unfinished,6th October,5928000.0
+99.0,2,1,5.0,9.0,Semi-finished,Sheikh Zayed,6139000.0
+100.0,1,1,4.0,,Semi-finished,Nasr City,4459000.0
+146.0,4,3,6.0,12.0,Fully-finished,Nasr City,5927000.0
+125.0,2,1,11.0,11.0,Semi-finished,Nasr City,4802000.0
+87.0,2,1,8.0,4.0,Fully-finished,New Cairo,4883000.0
+126.0,2,2,1.0,4.0,Semi-finished,Sheikh Zayed,7312000.0
+124.0,2,1,15.0,14.0,Fully-finished,New Cairo,7704000.0
+113.0,2,1,15.0,14.0,Unfinished,Heliopolis,3875000.0
+133.0,3,2,8.0,10.0,Fully-finished,Maadi,10188000.0
+215.0,4,3,2.0,0.0,Semi-finished,New Cairo,12822000.0
+161.0,2,2,2.0,3.0,Unfinished,New Cairo,8296000.0
+286.0,5,3,25.0,5.0,Fully-finished,Nasr City,10226000.0
+159.0,3,2,2.0,8.0,Fully-finished,New Cairo,10666000.0
+134.0,3,1,8.0,13.0,Fully-finished,Giza,4294000.0
+150.0,3,2,,12.0,Fully-finished,Nasr City,5441000.0
+164.0,3,2,3.0,4.0,Semi-finished,Sheikh Zayed,9339000.0
+174.0,4,3,2.0,1.0,Unfinished,Nasr City,5321000.0
+264.0,4,2,3.0,4.0,Unfinished,Zamalek,35465000.0
+104.0,1,1,16.0,3.0,Fully-finished,Obour,2176000.0
+197.0,3,2,19.0,13.0,Fully-finished,Heliopolis,8003000.0
+161.0,2,1,4.0,0.0,Fully-finished,6th October,4158000.0
+64.0,2,1,7.0,12.0,Fully-finished,New Cairo,4607000.0
+192.0,4,3,23.0,9.0,Fully-finished,Heliopolis,7829000.0
+220.0,4,2,2.0,1.0,Unfinished,Heliopolis,9178000.0
+103.0,1,1,5.0,10.0,Unfinished,Giza,3143000.0
+150.0,4,2,11.0,8.0,Semi-finished,Nasr City,5860000.0
+55.0,1,1,27.0,0.0,Fully-finished,Heliopolis,1896000.0
+81.0,2,1,23.0,3.0,Unfinished,Maadi,3469000.0
+208.0,3,1,7.0,5.0,Fully-finished,Maadi,18784000.0
+124.0,2,1,,3.0,Fully-finished,Heliopolis,8732000.0
+89.0,1,1,11.0,8.0,Semi-finished,Sheikh Zayed,4895000.0
+163.0,3,2,1.0,9.0,Fully-finished,Zamalek,27913000.0
+121.0,2,2,44.0,2.0,Semi-finished,Shorouk,1571000.0
+124.0,2,1,,1.0,Fully-finished,Giza,4659000.0
+191.0,3,2,7.0,9.0,Semi-finished,New Cairo,11840000.0
+86.0,2,1,0.0,7.0,Semi-finished,Nasr City,3078000.0
+100.0,2,1,,3.0,Unfinished,New Cairo,4628000.0
+158.0,4,2,6.0,3.0,Semi-finished,Nasr City,5076000.0
+203.0,3,1,4.0,0.0,Fully-finished,Maadi,15234000.0
+218.0,4,2,6.0,12.0,Fully-finished,Nasr City,10072000.0
+113.0,1,1,1.0,12.0,Fully-finished,6th October,3916000.0
+202.0,4,3,8.0,8.0,Unfinished,6th October,5859000.0
+107.0,2,1,18.0,5.0,Fully-finished,New Cairo,5046000.0
+250.0,5,3,3.0,3.0,Unfinished,Giza,7013000.0
+88.0,2,1,23.0,4.0,Unfinished,New Cairo,3543000.0
+223.0,5,3,4.0,13.0,Fully-finished,Zamalek,39904000.0
+114.0,2,2,4.0,1.0,Fully-finished,Nasr City,4658000.0
+261.0,5,3,7.0,12.0,Fully-finished,Sheikh Zayed,17065000.0
+183.0,3,2,5.0,4.0,Fully-finished,Shorouk,5481000.0
+94.0,2,2,7.0,3.0,Unfinished,Shorouk,2144000.0
+121.0,2,1,17.0,12.0,Unfinished,Maadi,5455000.0
+193.0,3,1,16.0,14.0,Unfinished,Obour,3599000.0
+208.0,5,3,2.0,14.0,Semi-finished,Maadi,14882000.0
+146.0,3,1,5.0,4.0,Semi-finished,Heliopolis,7725000.0
+152.0,3,2,18.0,8.0,Unfinished,Maadi,5935000.0
+192.0,3,2,,4.0,Semi-finished,Giza,7077000.0
+157.0,4,2,2.0,2.0,Semi-finished,New Cairo,10457000.0
+79.0,2,1,1.0,5.0,Fully-finished,New Cairo,6154000.0
+105.0,2,1,4.0,,Semi-finished,Sheikh Zayed,5080000.0
+163.0,3,2,4.0,2.0,Semi-finished,Obour,4383000.0
+217.0,4,3,0.0,8.0,Fully-finished,Giza,7959000.0
+239.0,4,3,10.0,10.0,Fully-finished,6th October,7630000.0
+193.0,3,2,21.0,4.0,Semi-finished,Giza,4584000.0
+166.0,3,2,5.0,8.0,Unfinished,Giza,4159000.0
+191.0,4,2,1.0,11.0,Fully-finished,Heliopolis,12245000.0
+113.0,1,1,,13.0,Fully-finished,Maadi,6399000.0
+142.0,2,1,,8.0,Unfinished,6th October,2456000.0
+105.0,2,1,7.0,3.0,Semi-finished,Nasr City,3647000.0
+81.0,1,1,0.0,10.0,Semi-finished,Sheikh Zayed,3802000.0
+168.0,4,3,6.0,2.0,Unfinished,New Cairo,11138000.0
+160.0,3,1,5.0,2.0,Unfinished,6th October,4304000.0
+188.0,4,2,10.0,5.0,Fully-finished,Maadi,12861000.0
+180.0,3,2,22.0,4.0,Semi-finished,Giza,4450000.0
+163.0,3,1,,2.0,Unfinished,Maadi,8866000.0
+181.0,3,2,18.0,0.0,Fully-finished,New Cairo,11024000.0
+148.0,3,2,19.0,14.0,Semi-finished,Shorouk,2720000.0
+173.0,3,2,11.0,10.0,Fully-finished,New Cairo,12812000.0
+110.0,3,2,8.0,10.0,Semi-finished,New Cairo,7215000.0
+170.0,3,2,0.0,0.0,Unfinished,Nasr City,6261000.0
+187.0,3,2,6.0,11.0,Unfinished,Giza,5303000.0
+113.0,2,1,2.0,5.0,Fully-finished,New Cairo,5565000.0
+153.0,3,2,4.0,11.0,Fully-finished,Maadi,9927000.0
+116.0,1,1,3.0,7.0,Fully-finished,6th October,4450000.0
+121.0,3,1,,3.0,Unfinished,Obour,2345000.0
+88.0,2,1,0.0,3.0,Fully-finished,Heliopolis,6099000.0
+220.0,3,2,8.0,2.0,Semi-finished,New Cairo,12366000.0
+209.0,3,2,0.0,12.0,Fully-finished,Zamalek,44659000.0
+180.0,3,1,21.0,6.0,Semi-finished,New Cairo,9079000.0
+258.0,5,2,40.0,11.0,Fully-finished,New Cairo,9389000.0
+140.0,3,2,4.0,12.0,Unfinished,Nasr City,6435000.0
+317.0,6,4,31.0,2.0,Unfinished,New Cairo,9542000.0
+137.0,3,1,0.0,4.0,Fully-finished,Heliopolis,7451000.0
+164.0,3,2,13.0,1.0,Unfinished,6th October,3572000.0
+128.0,3,2,12.0,0.0,Unfinished,Nasr City,3456000.0
+170.0,3,2,22.0,14.0,Fully-finished,New Cairo,8442000.0
+196.0,3,2,1.0,9.0,Semi-finished,Shorouk,6686000.0
+144.0,2,1,0.0,6.0,Semi-finished,6th October,4721000.0
+248.0,3,2,19.0,3.0,Fully-finished,6th October,6876000.0
+163.0,4,3,3.0,,Fully-finished,New Cairo,12109000.0
+165.0,3,2,29.0,8.0,Unfinished,New Cairo,4336000.0
+100.0,1,1,22.0,3.0,Semi-finished,Giza,1928000.0
+173.0,3,1,3.0,0.0,Semi-finished,Sheikh Zayed,9050000.0
+143.0,2,1,,7.0,Semi-finished,Maadi,7127000.0
+117.0,3,2,2.0,7.0,Fully-finished,Heliopolis,7247000.0
+107.0,3,2,2.0,11.0,Fully-finished,Nasr City,6051000.0
+297.0,5,3,33.0,5.0,Unfinished,Obour,3891000.0
+136.0,2,2,13.0,1.0,Unfinished,Maadi,5465000.0
+70.0,1,1,23.0,13.0,Fully-finished,Giza,1687000.0
+112.0,3,2,4.0,6.0,Semi-finished,Zamalek,18085000.0
+147.0,3,1,7.0,10.0,Fully-finished,Nasr City,7722000.0
+180.0,3,2,10.0,0.0,Unfinished,Nasr City,6009000.0
+181.0,3,2,8.0,0.0,Unfinished,New Cairo,7387000.0
+187.0,3,2,15.0,0.0,Fully-finished,New Cairo,11105000.0
+115.0,3,3,4.0,11.0,Fully-finished,Sheikh Zayed,7821000.0
+169.0,3,2,23.0,3.0,Unfinished,Obour,2572000.0
+102.0,2,1,3.0,11.0,Fully-finished,Nasr City,4409000.0
+116.0,1,1,5.0,14.0,Semi-finished,Giza,3577000.0
+100.0,2,2,18.0,9.0,Unfinished,Shorouk,1814000.0
+85.0,3,2,5.0,14.0,Semi-finished,Heliopolis,3815000.0
+209.0,4,2,9.0,13.0,Semi-finished,6th October,7135000.0
+188.0,2,1,8.0,10.0,Fully-finished,Zamalek,30202000.0
+204.0,4,3,3.0,12.0,Semi-finished,New Cairo,12636000.0
+152.0,2,1,1.0,9.0,Semi-finished,Shorouk,4808000.0
+193.0,4,4,11.0,3.0,Unfinished,6th October,4987000.0
+53.0,1,1,7.0,1.0,Fully-finished,New Cairo,4379000.0
+197.0,3,2,13.0,,Fully-finished,Heliopolis,11579000.0
+160.0,3,2,1.0,7.0,Semi-finished,Nasr City,7500000.0
+184.0,2,1,7.0,5.0,Semi-finished,Shorouk,5011000.0
+171.0,3,2,2.0,1.0,Fully-finished,Nasr City,7688000.0
+96.0,2,1,6.0,7.0,Unfinished,Sheikh Zayed,5208000.0
+68.0,2,1,3.0,7.0,Fully-finished,Sheikh Zayed,4634000.0
+111.0,1,1,2.0,14.0,Semi-finished,Sheikh Zayed,5683000.0
+181.0,3,3,0.0,14.0,Fully-finished,Nasr City,9781000.0
+188.0,4,2,3.0,9.0,Semi-finished,Shorouk,6205000.0
+75.0,1,1,18.0,12.0,Semi-finished,Sheikh Zayed,2435000.0
+96.0,2,1,2.0,,Semi-finished,Maadi,5519000.0
+110.0,2,1,8.0,14.0,Unfinished,New Cairo,5655000.0
+130.0,3,2,24.0,14.0,Unfinished,6th October,1975000.0
+75.0,1,1,19.0,1.0,Fully-finished,Shorouk,1462000.0
+72.0,1,1,3.0,10.0,Unfinished,New Cairo,3691000.0
+105.0,2,1,3.0,6.0,Unfinished,New Cairo,5941000.0
+155.0,2,1,1.0,3.0,Semi-finished,Nasr City,6812000.0
+85.0,1,1,14.0,6.0,Semi-finished,New Cairo,5058000.0
+144.0,2,1,19.0,13.0,Semi-finished,Shorouk,3183000.0
+208.0,4,2,13.0,13.0,Unfinished,Maadi,9794000.0
+78.0,2,1,5.0,5.0,Fully-finished,New Cairo,4448000.0
+139.0,3,3,3.0,6.0,Fully-finished,Giza,5266000.0
+206.0,3,3,26.0,7.0,Unfinished,New Cairo,8348000.0
+127.0,2,1,3.0,11.0,Fully-finished,Maadi,10458000.0
+118.0,3,2,,7.0,Semi-finished,New Cairo,7938000.0
+214.0,3,1,0.0,5.0,Semi-finished,New Cairo,14954000.0
+133.0,2,1,9.0,13.0,Fully-finished,Zamalek,21699000.0
+211.0,4,3,,,Fully-finished,New Cairo,7365000.0
+174.0,3,2,14.0,3.0,Semi-finished,New Cairo,10383000.0
+131.0,2,1,11.0,4.0,Semi-finished,New Cairo,6295000.0
+176.0,4,2,15.0,4.0,Semi-finished,Nasr City,5705000.0
+168.0,3,2,5.0,8.0,Semi-finished,6th October,4895000.0
+206.0,4,1,5.0,9.0,Fully-finished,Sheikh Zayed,14451000.0
+120.0,2,1,8.0,2.0,Unfinished,Maadi,5405000.0
+152.0,2,1,17.0,13.0,Fully-finished,Heliopolis,7128000.0
+147.0,3,1,3.0,3.0,Fully-finished,Giza,4514000.0
+189.0,4,3,1.0,1.0,Unfinished,Shorouk,5452000.0
+94.0,2,2,24.0,10.0,Fully-finished,New Cairo,5336000.0
+206.0,4,2,4.0,3.0,Fully-finished,New Cairo,16289000.0
+176.0,3,3,1.0,11.0,Semi-finished,New Cairo,12816000.0
+78.0,1,1,,14.0,Semi-finished,Maadi,5009000.0
+216.0,4,3,17.0,10.0,Fully-finished,Nasr City,8916000.0
+273.0,5,3,5.0,11.0,Fully-finished,Sheikh Zayed,19408000.0
+205.0,3,2,16.0,7.0,Semi-finished,New Cairo,11109000.0
+228.0,5,3,0.0,5.0,Fully-finished,Sheikh Zayed,14943000.0
+155.0,3,2,1.0,9.0,Fully-finished,Heliopolis,9962000.0
+59.0,1,1,5.0,5.0,Fully-finished,New Cairo,3925000.0
+50.0,1,1,4.0,13.0,Unfinished,Shorouk,1164000.0
+164.0,3,2,11.0,7.0,Semi-finished,New Cairo,7361000.0
+117.0,2,1,17.0,7.0,Fully-finished,Giza,3030000.0
+100.0,2,1,11.0,10.0,Unfinished,New Cairo,4776000.0
+147.0,3,1,4.0,2.0,Semi-finished,Shorouk,4592000.0
+184.0,3,1,1.0,8.0,Semi-finished,Giza,6494000.0
+70.0,1,1,3.0,11.0,Semi-finished,Obour,2340000.0
+125.0,2,1,,11.0,Fully-finished,Shorouk,2829000.0
+233.0,5,3,,3.0,Unfinished,6th October,6971000.0
+91.0,2,2,28.0,0.0,Fully-finished,Nasr City,3061000.0
+198.0,5,2,8.0,2.0,Semi-finished,6th October,6470000.0
+123.0,2,1,14.0,12.0,Fully-finished,New Cairo,7778000.0
+180.0,3,2,4.0,3.0,Semi-finished,Heliopolis,10844000.0
+210.0,4,3,2.0,0.0,Unfinished,Heliopolis,10299000.0
+191.0,3,2,0.0,8.0,Fully-finished,Shorouk,8537000.0
+200.0,3,2,10.0,13.0,Fully-finished,Heliopolis,13195000.0
+87.0,1,1,1.0,3.0,Semi-finished,Sheikh Zayed,4392000.0
+211.0,4,2,1.0,0.0,Semi-finished,Nasr City,9147000.0
+103.0,2,2,,2.0,Semi-finished,Maadi,4146000.0
+164.0,3,1,2.0,1.0,Fully-finished,New Cairo,14054000.0
+164.0,4,3,3.0,3.0,Semi-finished,Heliopolis,9161000.0
+177.0,4,2,4.0,2.0,Fully-finished,Sheikh Zayed,13276000.0
+169.0,4,2,,9.0,Semi-finished,New Cairo,10301000.0
+104.0,1,1,2.0,3.0,Fully-finished,Sheikh Zayed,5347000.0
+76.0,1,1,6.0,8.0,Semi-finished,Sheikh Zayed,5406000.0
+198.0,5,4,17.0,6.0,Unfinished,Maadi,9341000.0
+160.0,3,3,37.0,9.0,Fully-finished,Sheikh Zayed,5156000.0
+213.0,4,3,8.0,9.0,Unfinished,6th October,6437000.0
+148.0,3,2,13.0,8.0,Fully-finished,Maadi,12089000.0
+73.0,2,2,2.0,13.0,Unfinished,Giza,2121000.0
+203.0,3,2,1.0,2.0,Semi-finished,Giza,7017000.0
+130.0,2,1,6.0,7.0,Fully-finished,Heliopolis,7868000.0
+169.0,4,2,27.0,5.0,Fully-finished,Maadi,7308000.0
+114.0,1,1,16.0,7.0,Unfinished,Heliopolis,3893000.0
+240.0,4,3,3.0,2.0,Semi-finished,Shorouk,8853000.0
+102.0,1,1,3.0,4.0,Unfinished,Nasr City,3474000.0
+131.0,2,1,6.0,14.0,Fully-finished,Shorouk,3790000.0
+156.0,3,2,6.0,12.0,Unfinished,Heliopolis,6752000.0
+90.0,2,1,6.0,6.0,Semi-finished,Nasr City,3817000.0
+168.0,3,3,6.0,1.0,Unfinished,Maadi,7224000.0
+239.0,4,2,,9.0,Fully-finished,6th October,8488000.0
+123.0,2,2,20.0,4.0,Fully-finished,New Cairo,8639000.0
+172.0,3,1,4.0,4.0,Fully-finished,6th October,7802000.0
+50.0,1,1,3.0,1.0,Semi-finished,Shorouk,1458000.0
+148.0,3,2,15.0,4.0,Unfinished,New Cairo,7582000.0
+133.0,2,1,10.0,3.0,Unfinished,Nasr City,4778000.0
+105.0,2,1,1.0,0.0,Fully-finished,New Cairo,7356000.0
+209.0,4,2,4.0,8.0,Unfinished,6th October,6529000.0
+132.0,1,1,10.0,14.0,Fully-finished,New Cairo,10306000.0
+140.0,3,1,17.0,1.0,Semi-finished,Giza,3060000.0
+129.0,4,3,29.0,0.0,Fully-finished,New Cairo,6131000.0
+50.0,1,1,7.0,,Semi-finished,Obour,1119000.0
+88.0,2,2,3.0,8.0,Semi-finished,Shorouk,2580000.0
+203.0,4,2,3.0,12.0,Fully-finished,Nasr City,9791000.0
+50.0,2,1,7.0,4.0,Fully-finished,6th October,1648000.0
+108.0,2,1,10.0,1.0,Semi-finished,6th October,2989000.0
+128.0,1,1,2.0,1.0,Fully-finished,Giza,5644000.0
+246.0,5,2,8.0,9.0,Fully-finished,Maadi,18608000.0
+192.0,5,2,23.0,5.0,Semi-finished,Nasr City,5361000.0
+119.0,2,1,2.0,5.0,Unfinished,New Cairo,5849000.0
+222.0,3,1,7.0,3.0,Fully-finished,Nasr City,9140000.0
+109.0,2,2,5.0,13.0,Fully-finished,New Cairo,7784000.0
+206.0,3,2,11.0,5.0,Unfinished,Nasr City,5924000.0
+75.0,2,1,6.0,10.0,Unfinished,Nasr City,2763000.0
+209.0,3,1,8.0,11.0,Fully-finished,Heliopolis,12775000.0
+128.0,2,2,2.0,0.0,Unfinished,Heliopolis,6931000.0
+93.0,1,1,5.0,3.0,Fully-finished,6th October,2923000.0
+138.0,2,1,1.0,13.0,Fully-finished,6th October,4718000.0
+165.0,4,2,3.0,13.0,Semi-finished,Heliopolis,10367000.0
+123.0,2,1,2.0,6.0,Semi-finished,Nasr City,5069000.0
+180.0,3,1,30.0,2.0,Semi-finished,Giza,3586000.0
+118.0,2,1,2.0,4.0,Semi-finished,New Cairo,7879000.0
+184.0,2,1,,14.0,Fully-finished,New Cairo,14424000.0
+174.0,3,2,1.0,10.0,Fully-finished,New Cairo,11342000.0
+147.0,3,2,4.0,1.0,Fully-finished,Nasr City,7882000.0
+126.0,3,1,2.0,10.0,Unfinished,Sheikh Zayed,6012000.0
+158.0,3,2,23.0,2.0,Fully-finished,6th October,4895000.0
+180.0,4,2,1.0,4.0,Semi-finished,Nasr City,6459000.0
+263.0,4,2,10.0,7.0,Fully-finished,Maadi,18805000.0
+202.0,4,3,10.0,5.0,Unfinished,Giza,5304000.0
+204.0,3,2,10.0,10.0,Semi-finished,6th October,4576000.0
+320.0,6,3,7.0,,Semi-finished,Maadi,21661000.0
+178.0,4,2,21.0,13.0,Semi-finished,Sheikh Zayed,5854000.0
+177.0,2,1,7.0,8.0,Fully-finished,Maadi,12125000.0
+189.0,3,2,6.0,4.0,Unfinished,New Cairo,11208000.0
+95.0,2,1,9.0,14.0,Unfinished,New Cairo,4284000.0
+126.0,2,1,4.0,7.0,Fully-finished,Giza,4303000.0
+122.0,3,2,12.0,6.0,Semi-finished,Sheikh Zayed,6394000.0
+186.0,4,2,15.0,0.0,Semi-finished,Sheikh Zayed,8087000.0
+140.0,3,1,17.0,14.0,Semi-finished,6th October,3254000.0
+158.0,3,2,9.0,12.0,Unfinished,Nasr City,5981000.0
+210.0,5,3,8.0,2.0,Fully-finished,Giza,6624000.0
+197.0,5,3,45.0,14.0,Semi-finished,6th October,2852000.0
+141.0,3,2,12.0,11.0,Unfinished,Heliopolis,6391000.0
+113.0,2,1,30.0,6.0,Semi-finished,Sheikh Zayed,3307000.0
+212.0,3,2,14.0,13.0,Fully-finished,Obour,6343000.0
+193.0,4,1,23.0,8.0,Fully-finished,6th October,4845000.0
+62.0,1,1,8.0,10.0,Unfinished,Obour,1325000.0
+133.0,2,1,4.0,2.0,Fully-finished,New Cairo,10126000.0
+159.0,3,1,0.0,1.0,Unfinished,Shorouk,4142000.0
+193.0,3,2,6.0,7.0,Unfinished,Nasr City,6274000.0
+200.0,4,3,1.0,,Fully-finished,New Cairo,15103000.0
+166.0,4,3,18.0,14.0,Fully-finished,Nasr City,6670000.0
+182.0,3,2,5.0,1.0,Unfinished,6th October,4295000.0
+154.0,3,2,,11.0,Fully-finished,Zamalek,17047000.0
+113.0,3,1,4.0,,Fully-finished,Sheikh Zayed,8561000.0
+136.0,3,2,13.0,13.0,Fully-finished,Shorouk,3559000.0
+151.0,3,2,,14.0,Fully-finished,Maadi,8894000.0
+148.0,3,1,14.0,13.0,Semi-finished,Sheikh Zayed,6659000.0
+50.0,1,1,3.0,5.0,Fully-finished,Sheikh Zayed,3030000.0
+128.0,1,1,13.0,10.0,Unfinished,Maadi,7253000.0
+153.0,2,2,9.0,2.0,Semi-finished,Giza,4536000.0
+135.0,2,1,3.0,7.0,Semi-finished,6th October,4039000.0
+136.0,3,2,4.0,4.0,Fully-finished,New Cairo,9216000.0
+177.0,3,1,2.0,3.0,Unfinished,Obour,3653000.0
+91.0,2,1,12.0,8.0,Semi-finished,Giza,2361000.0
+60.0,1,1,16.0,1.0,Fully-finished,Maadi,3176000.0
+131.0,2,1,9.0,8.0,Semi-finished,Shorouk,4174000.0
+192.0,3,2,27.0,6.0,Unfinished,New Cairo,7506000.0
+243.0,5,3,2.0,3.0,Semi-finished,Obour,6010000.0
+193.0,3,1,8.0,8.0,Fully-finished,Nasr City,9423000.0
+69.0,1,1,0.0,11.0,Semi-finished,Nasr City,2362000.0
+137.0,3,2,13.0,9.0,Semi-finished,New Cairo,8416000.0
+164.0,3,1,7.0,1.0,Semi-finished,Giza,5871000.0
+160.0,3,2,19.0,8.0,Fully-finished,Zamalek,24940000.0
+180.0,4,2,8.0,9.0,Fully-finished,Maadi,14338000.0
+100.0,2,1,12.0,10.0,Unfinished,New Cairo,4809000.0
+154.0,3,3,16.0,6.0,Fully-finished,6th October,5290000.0
+173.0,3,2,5.0,1.0,Fully-finished,New Cairo,11007000.0
+195.0,5,3,9.0,1.0,Fully-finished,Giza,6581000.0
+106.0,2,1,14.0,4.0,Semi-finished,Nasr City,3391000.0
+131.0,3,1,4.0,9.0,Unfinished,Zamalek,17943000.0
+50.0,1,1,5.0,11.0,Fully-finished,Zamalek,6527000.0
+116.0,3,2,3.0,10.0,Semi-finished,New Cairo,6401000.0
+121.0,3,1,5.0,4.0,Semi-finished,Nasr City,4745000.0
+94.0,2,1,2.0,6.0,Unfinished,Shorouk,2619000.0
+159.0,2,1,4.0,0.0,Unfinished,New Cairo,7602000.0
+147.0,3,2,1.0,11.0,Fully-finished,Shorouk,5669000.0
+50.0,2,1,3.0,5.0,Unfinished,New Cairo,3039000.0
+162.0,3,3,7.0,7.0,Fully-finished,Shorouk,6046000.0
+99.0,2,1,4.0,6.0,Fully-finished,Giza,3878000.0
+177.0,3,1,10.0,4.0,Semi-finished,6th October,4816000.0
+79.0,1,1,9.0,2.0,Unfinished,6th October,2308000.0
+152.0,4,3,7.0,14.0,Unfinished,Shorouk,3741000.0
+134.0,2,2,0.0,1.0,Semi-finished,New Cairo,9596000.0
+167.0,3,1,22.0,14.0,Fully-finished,New Cairo,10823000.0
+157.0,4,3,4.0,1.0,Fully-finished,New Cairo,12215000.0
+136.0,3,2,9.0,1.0,Fully-finished,Heliopolis,6657000.0
+66.0,2,1,14.0,13.0,Fully-finished,6th October,1651000.0
+69.0,1,1,3.0,14.0,Unfinished,Nasr City,2304000.0
+118.0,2,1,2.0,13.0,Fully-finished,Shorouk,4399000.0
+150.0,2,2,0.0,11.0,Semi-finished,New Cairo,10451000.0
+117.0,2,1,18.0,7.0,Semi-finished,6th October,3614000.0
+184.0,2,1,2.0,1.0,Semi-finished,New Cairo,11973000.0
+135.0,3,2,38.0,8.0,Semi-finished,Maadi,4543000.0
+97.0,2,2,3.0,7.0,Fully-finished,6th October,3066000.0
+135.0,2,1,12.0,11.0,Fully-finished,Obour,3784000.0
+162.0,3,2,0.0,0.0,Semi-finished,Nasr City,6802000.0
+168.0,3,2,12.0,1.0,Unfinished,New Cairo,6430000.0
+253.0,5,3,2.0,8.0,Semi-finished,Nasr City,10929000.0
+113.0,1,1,1.0,12.0,Fully-finished,New Cairo,7381000.0
+146.0,3,2,1.0,13.0,Semi-finished,Giza,4904000.0
+173.0,4,3,11.0,8.0,Unfinished,6th October,4285000.0
+149.0,3,2,1.0,5.0,Semi-finished,New Cairo,8568000.0
+122.0,1,1,4.0,7.0,Fully-finished,New Cairo,8018000.0
+65.0,1,1,14.0,7.0,Fully-finished,New Cairo,3374000.0
+122.0,2,1,5.0,9.0,Unfinished,Obour,2336000.0
+91.0,2,1,0.0,3.0,Semi-finished,Sheikh Zayed,4599000.0
+55.0,1,2,2.0,5.0,Semi-finished,6th October,1599000.0
+106.0,2,1,3.0,8.0,Fully-finished,Nasr City,4414000.0
+92.0,2,2,6.0,12.0,Unfinished,Nasr City,3312000.0
+182.0,4,2,30.0,,Fully-finished,New Cairo,8398000.0
+183.0,3,2,6.0,11.0,Fully-finished,Giza,7995000.0
+100.0,2,2,8.0,3.0,Semi-finished,Maadi,7298000.0
+136.0,2,1,6.0,6.0,Semi-finished,Nasr City,5592000.0
+50.0,1,1,2.0,8.0,Unfinished,6th October,1427000.0
+123.0,3,2,5.0,14.0,Unfinished,Nasr City,4646000.0
+172.0,4,2,,5.0,Fully-finished,Giza,3365000.0
+195.0,3,2,8.0,13.0,Fully-finished,New Cairo,13167000.0
+111.0,2,1,15.0,11.0,Unfinished,Heliopolis,4190000.0
+208.0,3,2,7.0,9.0,Fully-finished,Sheikh Zayed,11460000.0
+67.0,1,1,34.0,10.0,Unfinished,Heliopolis,1954000.0
+81.0,2,1,,11.0,Semi-finished,New Cairo,4958000.0
+189.0,3,2,4.0,10.0,Fully-finished,New Cairo,16202000.0
+242.0,4,2,6.0,10.0,Semi-finished,Maadi,17213000.0
+177.0,3,3,3.0,5.0,Semi-finished,Maadi,10907000.0
+148.0,2,1,4.0,6.0,Fully-finished,Sheikh Zayed,10931000.0
+50.0,2,1,16.0,8.0,Unfinished,Nasr City,994000.0
+50.0,1,1,13.0,12.0,Fully-finished,Nasr City,2369000.0
+157.0,2,1,6.0,,Unfinished,Sheikh Zayed,6291000.0
+130.0,2,1,,14.0,Unfinished,Sheikh Zayed,6923000.0
+89.0,1,2,1.0,10.0,Fully-finished,New Cairo,6912000.0
+154.0,2,1,10.0,6.0,Semi-finished,Nasr City,6247000.0
+156.0,4,2,2.0,8.0,Semi-finished,Maadi,10092000.0
+202.0,4,2,16.0,9.0,Semi-finished,Zamalek,17073000.0
+158.0,4,3,13.0,13.0,Unfinished,Sheikh Zayed,6453000.0
+218.0,4,3,19.0,3.0,Semi-finished,Heliopolis,8756000.0
+150.0,3,1,8.0,3.0,Semi-finished,New Cairo,6501000.0
+144.0,3,2,4.0,3.0,Semi-finished,Nasr City,5702000.0
+209.0,2,1,5.0,0.0,Semi-finished,Nasr City,7043000.0
+96.0,2,2,5.0,10.0,Fully-finished,6th October,3638000.0
+305.0,6,3,27.0,14.0,Fully-finished,Nasr City,9518000.0
+171.0,4,3,7.0,9.0,Semi-finished,Nasr City,8387000.0
+171.0,4,2,1.0,0.0,Fully-finished,Maadi,12832000.0
+179.0,3,2,,5.0,Fully-finished,6th October,6576000.0
+253.0,5,2,1.0,13.0,Fully-finished,Nasr City,12417000.0
+194.0,3,1,0.0,0.0,Fully-finished,Sheikh Zayed,10772000.0
+62.0,1,1,9.0,9.0,Unfinished,Nasr City,1871000.0
+227.0,4,2,4.0,6.0,Unfinished,Sheikh Zayed,12349000.0
+131.0,2,1,2.0,13.0,Fully-finished,Heliopolis,8938000.0
+156.0,4,2,25.0,7.0,Semi-finished,6th October,3222000.0
+80.0,2,2,19.0,8.0,Fully-finished,Giza,1947000.0
+179.0,3,1,,10.0,Fully-finished,Giza,7630000.0
+114.0,3,1,6.0,12.0,Unfinished,Heliopolis,5346000.0
+156.0,3,2,12.0,7.0,Semi-finished,Heliopolis,7999000.0
+134.0,3,2,2.0,10.0,Fully-finished,6th October,4862000.0
+256.0,5,3,2.0,12.0,Unfinished,Maadi,12807000.0
+259.0,5,3,12.0,7.0,Fully-finished,Shorouk,8310000.0
+153.0,3,1,23.0,10.0,Fully-finished,Heliopolis,6689000.0
+154.0,3,1,10.0,5.0,Unfinished,New Cairo,8656000.0
+129.0,2,1,45.0,5.0,Semi-finished,New Cairo,3693000.0
+211.0,4,3,3.0,0.0,Semi-finished,Shorouk,6169000.0
+132.0,3,2,25.0,10.0,Fully-finished,New Cairo,6753000.0
+127.0,3,1,16.0,3.0,Semi-finished,Maadi,5943000.0
+204.0,4,2,3.0,12.0,Unfinished,Maadi,11122000.0
+120.0,2,1,5.0,14.0,Unfinished,New Cairo,6183000.0
+148.0,3,1,12.0,13.0,Semi-finished,Maadi,7346000.0
+63.0,2,1,30.0,4.0,Semi-finished,6th October,1129000.0
+189.0,4,2,3.0,9.0,Unfinished,Zamalek,28982000.0
+257.0,5,4,26.0,11.0,Fully-finished,Shorouk,6916000.0
+190.0,4,3,4.0,7.0,Unfinished,Shorouk,5138000.0
+230.0,4,3,8.0,7.0,Fully-finished,Sheikh Zayed,17150000.0
+103.0,2,2,5.0,6.0,Fully-finished,New Cairo,6392000.0
+163.0,3,2,4.0,4.0,Fully-finished,Nasr City,10142000.0
+98.0,2,1,3.0,8.0,Fully-finished,New Cairo,6547000.0
+137.0,2,1,8.0,14.0,Unfinished,Sheikh Zayed,7865000.0
+192.0,4,3,2.0,3.0,Semi-finished,Obour,6232000.0
+156.0,3,2,41.0,0.0,Semi-finished,Obour,1549000.0
+72.0,2,1,12.0,0.0,Unfinished,6th October,1907000.0
+78.0,1,1,4.0,8.0,Semi-finished,Maadi,4704000.0
+74.0,2,2,5.0,4.0,Unfinished,6th October,1793000.0
+177.0,3,1,8.0,6.0,Semi-finished,6th October,5418000.0
+264.0,4,3,6.0,14.0,Fully-finished,Sheikh Zayed,15152000.0
+225.0,4,2,7.0,1.0,Semi-finished,Nasr City,9006000.0
+50.0,1,1,9.0,2.0,Unfinished,Zamalek,4458000.0
+228.0,5,3,4.0,3.0,Unfinished,New Cairo,12733000.0
+202.0,4,2,24.0,6.0,Semi-finished,Heliopolis,8910000.0
+65.0,2,2,2.0,10.0,Semi-finished,New Cairo,4195000.0
+133.0,3,1,0.0,2.0,Semi-finished,New Cairo,8082000.0
+210.0,4,2,0.0,1.0,Unfinished,Shorouk,6083000.0
+180.0,3,2,3.0,1.0,Fully-finished,Obour,4331000.0
+78.0,1,1,20.0,12.0,Fully-finished,Nasr City,2378000.0
+184.0,3,2,1.0,0.0,Semi-finished,Shorouk,5235000.0
+50.0,1,1,8.0,9.0,Semi-finished,Obour,1189000.0
+138.0,1,1,2.0,8.0,Fully-finished,New Cairo,10559000.0
+213.0,4,4,12.0,1.0,Fully-finished,Sheikh Zayed,12885000.0
+151.0,3,2,1.0,8.0,Fully-finished,Sheikh Zayed,10310000.0
+123.0,2,1,0.0,4.0,Unfinished,New Cairo,6290000.0
+199.0,3,1,3.0,7.0,Unfinished,6th October,6654000.0
+204.0,4,2,0.0,2.0,Unfinished,Sheikh Zayed,9822000.0
+222.0,5,3,3.0,10.0,Fully-finished,Heliopolis,15216000.0
+198.0,4,2,17.0,11.0,Unfinished,New Cairo,8471000.0
+209.0,4,3,0.0,0.0,Fully-finished,New Cairo,17039000.0
+190.0,3,1,15.0,7.0,Unfinished,Giza,4258000.0
+165.0,3,1,13.0,9.0,Fully-finished,New Cairo,11274000.0
+155.0,2,1,23.0,0.0,Semi-finished,New Cairo,7656000.0
+137.0,2,1,19.0,10.0,Semi-finished,Maadi,7518000.0
+83.0,2,2,4.0,8.0,Semi-finished,Heliopolis,4431000.0
+97.0,2,1,17.0,4.0,Fully-finished,Nasr City,3254000.0
+134.0,2,1,20.0,7.0,Semi-finished,Heliopolis,7410000.0
+163.0,3,2,11.0,10.0,Semi-finished,New Cairo,7867000.0
+229.0,4,2,1.0,9.0,Fully-finished,Maadi,20567000.0
+148.0,2,2,5.0,11.0,Fully-finished,Shorouk,5102000.0
+205.0,4,2,3.0,0.0,Fully-finished,Nasr City,9496000.0
+209.0,4,3,21.0,11.0,Fully-finished,Nasr City,7537000.0
+137.0,3,2,0.0,0.0,Semi-finished,Nasr City,5379000.0
+183.0,4,2,,9.0,Fully-finished,6th October,7314000.0
+137.0,3,1,16.0,5.0,Semi-finished,New Cairo,6859000.0
+223.0,5,3,8.0,0.0,Fully-finished,Sheikh Zayed,18493000.0
+185.0,5,2,1.0,10.0,Fully-finished,Heliopolis,13947000.0
+85.0,2,2,9.0,8.0,Unfinished,Maadi,4617000.0
+159.0,3,2,12.0,9.0,Unfinished,Shorouk,3788000.0
+241.0,5,3,19.0,5.0,Fully-finished,Heliopolis,14563000.0
+140.0,2,1,31.0,4.0,Fully-finished,6th October,2702000.0
+175.0,3,2,1.0,9.0,Fully-finished,Shorouk,6135000.0
+180.0,3,2,6.0,3.0,Fully-finished,Heliopolis,8498000.0
+93.0,2,2,11.0,12.0,Semi-finished,Giza,2884000.0
+178.0,3,2,7.0,10.0,Semi-finished,Nasr City,7563000.0
+73.0,1,1,15.0,14.0,Semi-finished,Shorouk,1483000.0
+116.0,2,2,45.0,,Unfinished,Sheikh Zayed,3113000.0
+209.0,4,2,45.0,8.0,Semi-finished,Heliopolis,4982000.0
+170.0,2,1,10.0,8.0,Fully-finished,Heliopolis,9061000.0
+133.0,2,1,11.0,12.0,Unfinished,New Cairo,6340000.0
+175.0,3,2,22.0,6.0,Fully-finished,Sheikh Zayed,9928000.0
+147.0,2,1,0.0,14.0,Fully-finished,Giza,5479000.0
+151.0,3,2,2.0,3.0,Unfinished,Nasr City,5640000.0
+186.0,3,2,2.0,12.0,Fully-finished,New Cairo,15234000.0
+110.0,3,2,15.0,7.0,Fully-finished,Maadi,7154000.0
+152.0,3,2,30.0,14.0,Semi-finished,New Cairo,6295000.0
+133.0,3,2,6.0,3.0,Unfinished,Zamalek,16220000.0
+63.0,1,1,1.0,3.0,Semi-finished,Giza,1952000.0
+99.0,2,1,11.0,8.0,Fully-finished,Sheikh Zayed,6740000.0
+236.0,5,3,,8.0,Unfinished,Maadi,14213000.0
+171.0,4,2,7.0,2.0,Semi-finished,Nasr City,6215000.0
+77.0,2,1,1.0,9.0,Fully-finished,Zamalek,14316000.0
+65.0,2,1,7.0,6.0,Fully-finished,Maadi,4075000.0
+144.0,1,1,7.0,2.0,Fully-finished,6th October,4965000.0
+236.0,4,3,8.0,7.0,Fully-finished,Nasr City,9654000.0
+140.0,2,1,,10.0,Unfinished,Obour,3698000.0
+222.0,5,2,,0.0,Unfinished,Nasr City,10225000.0
+169.0,4,1,21.0,13.0,Fully-finished,Heliopolis,7597000.0
+176.0,2,1,1.0,9.0,Semi-finished,6th October,6153000.0
+77.0,2,2,1.0,3.0,Unfinished,Giza,2295000.0
+202.0,3,2,6.0,11.0,Fully-finished,6th October,6872000.0
+132.0,2,2,1.0,12.0,Unfinished,Obour,3048000.0
+197.0,3,3,1.0,14.0,Semi-finished,6th October,6622000.0
+105.0,2,1,1.0,11.0,Semi-finished,Shorouk,2614000.0
+160.0,2,1,1.0,3.0,Fully-finished,New Cairo,12087000.0
+169.0,3,1,14.0,2.0,Semi-finished,6th October,4262000.0
+142.0,3,2,3.0,3.0,Unfinished,Sheikh Zayed,7235000.0
+172.0,4,2,28.0,13.0,Fully-finished,Nasr City,5197000.0
+135.0,2,1,8.0,4.0,Fully-finished,Nasr City,5445000.0
+114.0,2,2,21.0,4.0,Semi-finished,Obour,2232000.0
+238.0,4,3,9.0,,Unfinished,Obour,5180000.0
+208.0,5,2,6.0,3.0,Semi-finished,Maadi,15277000.0
+108.0,1,1,8.0,6.0,Semi-finished,6th October,3229000.0
+181.0,3,2,3.0,4.0,Unfinished,6th October,4925000.0
+109.0,2,1,6.0,4.0,Unfinished,Sheikh Zayed,5358000.0
+85.0,1,1,1.0,8.0,Unfinished,New Cairo,3703000.0
+207.0,4,4,7.0,,Semi-finished,New Cairo,16085000.0
+56.0,1,1,11.0,3.0,Semi-finished,6th October,1487000.0
+201.0,3,2,10.0,0.0,Fully-finished,Heliopolis,14321000.0
+136.0,3,2,3.0,9.0,Semi-finished,Obour,3055000.0
+138.0,3,1,1.0,8.0,Semi-finished,Heliopolis,6730000.0
+173.0,3,2,11.0,9.0,Unfinished,Obour,3474000.0
+182.0,3,2,,6.0,Fully-finished,Sheikh Zayed,9415000.0
+105.0,2,1,1.0,11.0,Unfinished,6th October,3102000.0
+189.0,3,2,3.0,9.0,Unfinished,New Cairo,10762000.0
+156.0,2,1,5.0,11.0,Fully-finished,Nasr City,6571000.0
+81.0,2,2,16.0,10.0,Fully-finished,Shorouk,1798000.0
+141.0,2,1,6.0,7.0,Fully-finished,Giza,5380000.0
+226.0,5,2,9.0,4.0,Semi-finished,Shorouk,5149000.0
+242.0,5,3,2.0,8.0,Semi-finished,Zamalek,29409000.0
+189.0,4,1,2.0,9.0,Semi-finished,Sheikh Zayed,10432000.0
+85.0,1,1,13.0,8.0,Semi-finished,New Cairo,4520000.0
+177.0,3,2,14.0,7.0,Semi-finished,New Cairo,11566000.0
+197.0,3,2,3.0,5.0,Semi-finished,Nasr City,9068000.0
+190.0,3,2,22.0,2.0,Unfinished,6th October,4440000.0
+193.0,4,1,0.0,6.0,Fully-finished,6th October,8074000.0
+170.0,4,2,3.0,13.0,Unfinished,Shorouk,4657000.0
+146.0,2,1,,10.0,Semi-finished,6th October,6315000.0
+117.0,2,2,2.0,11.0,Fully-finished,Shorouk,3457000.0
+50.0,1,1,1.0,11.0,Fully-finished,New Cairo,3390000.0
+169.0,3,2,,13.0,Semi-finished,New Cairo,8374000.0
+160.0,2,2,10.0,3.0,Fully-finished,Nasr City,7343000.0
+181.0,2,1,5.0,10.0,Unfinished,Shorouk,4032000.0
+76.0,2,2,8.0,1.0,Fully-finished,Zamalek,11427000.0
+185.0,2,1,5.0,3.0,Semi-finished,Heliopolis,10211000.0
+263.0,5,2,13.0,0.0,Fully-finished,Nasr City,11417000.0
+154.0,3,2,1.0,6.0,Unfinished,Zamalek,21001000.0
+147.0,3,1,0.0,2.0,Fully-finished,Sheikh Zayed,11891000.0
+167.0,3,2,22.0,5.0,Semi-finished,Giza,3996000.0
+262.0,5,3,5.0,2.0,Unfinished,Nasr City,9829000.0
+94.0,2,2,27.0,0.0,Semi-finished,New Cairo,3325000.0
+161.0,3,2,39.0,7.0,Fully-finished,Shorouk,2574000.0
+106.0,2,1,27.0,6.0,Unfinished,Sheikh Zayed,4126000.0
+120.0,2,1,9.0,6.0,Fully-finished,Shorouk,3262000.0
+147.0,3,1,1.0,5.0,Semi-finished,Maadi,10600000.0
+224.0,5,3,45.0,6.0,Fully-finished,Nasr City,5439000.0
+249.0,5,3,7.0,0.0,Fully-finished,Sheikh Zayed,17633000.0
+175.0,4,2,3.0,7.0,Semi-finished,Maadi,9486000.0
+129.0,2,1,11.0,12.0,Fully-finished,Giza,4840000.0
+287.0,5,3,3.0,2.0,Fully-finished,New Cairo,21005000.0
+126.0,2,2,3.0,2.0,Fully-finished,New Cairo,8264000.0
+119.0,2,1,13.0,11.0,Semi-finished,Sheikh Zayed,5373000.0
+52.0,1,1,2.0,7.0,Fully-finished,6th October,2093000.0
+227.0,5,2,10.0,3.0,Semi-finished,Shorouk,6444000.0
+203.0,4,2,7.0,11.0,Unfinished,Obour,4156000.0
+283.0,5,3,9.0,4.0,Unfinished,Maadi,13171000.0
+74.0,2,2,11.0,9.0,Fully-finished,Sheikh Zayed,3620000.0
+230.0,4,2,,8.0,Fully-finished,New Cairo,18610000.0
+154.0,3,2,16.0,2.0,Unfinished,Nasr City,3692000.0
+194.0,3,2,14.0,11.0,Semi-finished,Obour,3968000.0
+59.0,1,1,2.0,9.0,Semi-finished,6th October,2513000.0
+231.0,4,3,25.0,3.0,Semi-finished,Nasr City,6792000.0
+193.0,4,3,24.0,11.0,Fully-finished,Sheikh Zayed,9761000.0
+148.0,2,1,36.0,9.0,Fully-finished,Giza,2817000.0
+185.0,2,1,7.0,12.0,Fully-finished,Heliopolis,9391000.0
+108.0,1,1,0.0,12.0,Fully-finished,New Cairo,8890000.0
+118.0,2,2,14.0,4.0,Unfinished,Sheikh Zayed,4577000.0
+125.0,2,2,16.0,14.0,Semi-finished,New Cairo,7075000.0
+50.0,2,2,2.0,0.0,Semi-finished,New Cairo,3005000.0
+197.0,4,3,,5.0,Fully-finished,Zamalek,46673000.0
+216.0,4,3,1.0,9.0,Fully-finished,Sheikh Zayed,14349000.0
+111.0,2,1,4.0,8.0,Unfinished,Nasr City,4028000.0
+169.0,4,2,12.0,3.0,Unfinished,Sheikh Zayed,6458000.0
+135.0,2,1,15.0,2.0,Semi-finished,Sheikh Zayed,6814000.0
+168.0,3,2,2.0,11.0,Fully-finished,Obour,5329000.0
+115.0,2,1,20.0,13.0,Unfinished,6th October,2098000.0
+101.0,3,2,7.0,10.0,Semi-finished,Nasr City,3692000.0
+208.0,4,3,16.0,7.0,Semi-finished,Maadi,13234000.0
+146.0,2,1,4.0,11.0,Fully-finished,Giza,6599000.0
+261.0,5,3,1.0,3.0,Fully-finished,New Cairo,17034000.0
+153.0,3,1,14.0,14.0,Unfinished,Maadi,6913000.0
+99.0,2,1,2.0,1.0,Fully-finished,Giza,4758000.0
+217.0,4,3,6.0,8.0,Unfinished,Heliopolis,10083000.0
+185.0,3,3,0.0,,Fully-finished,6th October,7537000.0
+190.0,4,3,,13.0,Unfinished,Nasr City,8169000.0
+215.0,4,3,15.0,3.0,Semi-finished,Nasr City,6160000.0
+114.0,2,1,4.0,9.0,Semi-finished,Maadi,6530000.0
+143.0,2,1,15.0,2.0,Fully-finished,Maadi,8282000.0
+141.0,3,2,15.0,2.0,Semi-finished,Maadi,8543000.0
+79.0,1,1,15.0,6.0,Semi-finished,New Cairo,4355000.0
+136.0,2,1,11.0,,Unfinished,Giza,3850000.0
+224.0,4,2,2.0,4.0,Semi-finished,Maadi,14986000.0
+163.0,3,1,7.0,10.0,Fully-finished,Nasr City,8291000.0
+76.0,2,1,,8.0,Semi-finished,6th October,2004000.0
+64.0,1,1,19.0,14.0,Semi-finished,6th October,1584000.0
+242.0,4,2,13.0,4.0,Fully-finished,Sheikh Zayed,15131000.0
+145.0,2,1,14.0,3.0,Semi-finished,Heliopolis,7800000.0
+114.0,2,1,12.0,13.0,Fully-finished,Obour,2769000.0
+135.0,2,2,2.0,4.0,Semi-finished,Nasr City,5348000.0
+69.0,1,1,4.0,3.0,Fully-finished,Shorouk,2586000.0
+228.0,4,2,6.0,12.0,Fully-finished,Giza,10389000.0
+128.0,2,2,6.0,12.0,Semi-finished,6th October,3640000.0
+225.0,4,2,6.0,0.0,Semi-finished,New Cairo,11645000.0
+153.0,2,1,2.0,12.0,Fully-finished,Nasr City,8586000.0
+229.0,5,4,17.0,9.0,Fully-finished,New Cairo,11190000.0
+164.0,3,3,4.0,,Unfinished,Nasr City,4803000.0
+197.0,3,2,3.0,8.0,Unfinished,Obour,4308000.0
+190.0,3,2,,3.0,Unfinished,Heliopolis,9169000.0
+184.0,4,4,11.0,2.0,Fully-finished,Sheikh Zayed,9341000.0
+169.0,4,1,10.0,1.0,Fully-finished,Zamalek,23437000.0
+137.0,2,1,5.0,2.0,Unfinished,Obour,2896000.0
+255.0,5,3,12.0,8.0,Semi-finished,New Cairo,13239000.0
+100.0,2,1,,12.0,Fully-finished,New Cairo,8700000.0
+150.0,2,2,20.0,7.0,Fully-finished,Maadi,8878000.0
+151.0,4,2,31.0,0.0,Unfinished,New Cairo,5586000.0
+172.0,4,2,3.0,6.0,Semi-finished,Sheikh Zayed,8197000.0
+126.0,1,1,11.0,11.0,Semi-finished,Heliopolis,4905000.0
+167.0,3,2,19.0,12.0,Fully-finished,Maadi,10184000.0
+141.0,2,1,6.0,10.0,Unfinished,New Cairo,9078000.0
+63.0,1,1,14.0,5.0,Unfinished,New Cairo,2383000.0
+151.0,3,1,4.0,9.0,Fully-finished,Sheikh Zayed,9854000.0
+89.0,2,2,,1.0,Semi-finished,New Cairo,4335000.0
+55.0,1,1,1.0,6.0,Unfinished,6th October,1384000.0
+158.0,2,2,2.0,8.0,Semi-finished,New Cairo,10324000.0
+177.0,3,1,7.0,0.0,Unfinished,Maadi,8708000.0
+179.0,4,2,1.0,0.0,Semi-finished,Sheikh Zayed,8808000.0
+181.0,3,2,3.0,12.0,Semi-finished,Sheikh Zayed,8846000.0
+50.0,1,2,5.0,3.0,Unfinished,Zamalek,4345000.0
+75.0,2,2,16.0,1.0,Unfinished,New Cairo,3281000.0
+259.0,4,2,1.0,8.0,Fully-finished,Shorouk,10128000.0
+92.0,2,1,0.0,4.0,Fully-finished,Zamalek,15772000.0
+184.0,3,2,25.0,14.0,Unfinished,Heliopolis,5391000.0
+112.0,2,1,9.0,14.0,Fully-finished,Heliopolis,7027000.0
+154.0,4,3,5.0,12.0,Unfinished,Maadi,9529000.0
+115.0,2,1,5.0,4.0,Fully-finished,Sheikh Zayed,7061000.0
+181.0,3,2,4.0,13.0,Fully-finished,6th October,6503000.0
+158.0,2,1,2.0,3.0,Fully-finished,Shorouk,4965000.0
+125.0,2,2,15.0,3.0,Fully-finished,Maadi,7689000.0
+92.0,2,1,24.0,14.0,Semi-finished,Maadi,4895000.0
+165.0,2,1,8.0,10.0,Unfinished,Maadi,9978000.0
+83.0,2,1,22.0,1.0,Semi-finished,Heliopolis,2932000.0
+174.0,3,1,6.0,13.0,Unfinished,6th October,4911000.0
+294.0,6,3,1.0,2.0,Fully-finished,New Cairo,19700000.0
+224.0,5,4,17.0,10.0,Semi-finished,Maadi,13043000.0
+190.0,3,2,1.0,6.0,Unfinished,Giza,5374000.0
+145.0,3,2,11.0,0.0,Semi-finished,New Cairo,8259000.0
+50.0,1,1,7.0,11.0,Fully-finished,Heliopolis,3985000.0
+77.0,2,2,3.0,10.0,Semi-finished,6th October,2231000.0
+221.0,4,2,5.0,,Semi-finished,New Cairo,19241000.0
+107.0,1,1,37.0,9.0,Fully-finished,New Cairo,4360000.0
+112.0,2,1,9.0,11.0,Unfinished,New Cairo,4952000.0
+141.0,2,2,18.0,13.0,Fully-finished,Giza,3869000.0
+92.0,2,1,2.0,14.0,Semi-finished,Zamalek,16462000.0
+83.0,2,2,12.0,8.0,Unfinished,New Cairo,4035000.0
+147.0,2,1,7.0,0.0,Fully-finished,Zamalek,19390000.0
+101.0,3,3,1.0,5.0,Semi-finished,New Cairo,6293000.0
+109.0,1,1,4.0,,Semi-finished,Nasr City,4506000.0
+107.0,3,2,28.0,1.0,Unfinished,Maadi,3806000.0
+179.0,3,2,7.0,1.0,Fully-finished,Nasr City,8092000.0
+137.0,2,1,15.0,5.0,Fully-finished,Nasr City,6322000.0
+140.0,2,1,2.0,13.0,Unfinished,Shorouk,3200000.0
+183.0,3,2,15.0,4.0,Semi-finished,Zamalek,21585000.0
+142.0,3,1,,14.0,Unfinished,Shorouk,3309000.0
+135.0,3,2,19.0,12.0,Fully-finished,Nasr City,4516000.0
+176.0,4,2,4.0,4.0,Semi-finished,New Cairo,12189000.0
+187.0,3,2,6.0,3.0,Unfinished,6th October,4131000.0
+142.0,3,1,18.0,12.0,Semi-finished,Shorouk,2380000.0
+154.0,2,1,11.0,11.0,Fully-finished,Maadi,10386000.0
+107.0,1,1,5.0,9.0,Semi-finished,Giza,3379000.0
+103.0,1,1,1.0,14.0,Unfinished,Sheikh Zayed,4433000.0
+192.0,3,1,1.0,1.0,Fully-finished,Nasr City,7487000.0
+174.0,3,2,38.0,5.0,Unfinished,Obour,2564000.0
+175.0,2,1,6.0,9.0,Semi-finished,Sheikh Zayed,9915000.0
+165.0,3,2,5.0,1.0,Semi-finished,Shorouk,4609000.0
+153.0,4,3,7.0,14.0,Unfinished,Maadi,10916000.0
+188.0,4,2,44.0,8.0,Unfinished,6th October,2880000.0
+201.0,3,1,3.0,4.0,Unfinished,Nasr City,8836000.0
+200.0,3,2,8.0,3.0,Unfinished,New Cairo,8684000.0
+144.0,3,2,2.0,0.0,Semi-finished,Sheikh Zayed,6972000.0
+226.0,3,1,3.0,8.0,Fully-finished,Maadi,18737000.0
+163.0,4,2,0.0,14.0,Unfinished,New Cairo,10010000.0
+185.0,3,2,3.0,0.0,Fully-finished,Zamalek,33300000.0
+166.0,4,2,6.0,6.0,Semi-finished,Sheikh Zayed,7329000.0
+164.0,2,2,3.0,9.0,Unfinished,Zamalek,21559000.0
+110.0,2,1,9.0,6.0,Semi-finished,New Cairo,6739000.0
+189.0,3,2,0.0,9.0,Semi-finished,6th October,7177000.0
+306.0,5,2,4.0,10.0,Fully-finished,6th October,10896000.0
+129.0,2,1,1.0,14.0,Semi-finished,6th October,4454000.0
+154.0,3,2,3.0,9.0,Fully-finished,Maadi,10764000.0
+125.0,3,1,0.0,10.0,Fully-finished,Giza,4954000.0
+123.0,3,3,4.0,4.0,Unfinished,Nasr City,3804000.0
+235.0,5,3,11.0,2.0,Fully-finished,New Cairo,13583000.0
+113.0,2,1,4.0,1.0,Unfinished,New Cairo,5655000.0
+124.0,2,2,1.0,1.0,Unfinished,6th October,3287000.0
+63.0,1,2,14.0,12.0,Unfinished,New Cairo,2515000.0
+108.0,3,2,9.0,0.0,Fully-finished,Heliopolis,5031000.0
+56.0,1,1,11.0,7.0,Fully-finished,Obour,1688000.0
+185.0,4,3,1.0,9.0,Fully-finished,Zamalek,29215000.0
+304.0,6,3,9.0,10.0,Fully-finished,Zamalek,46846000.0
+130.0,3,2,5.0,0.0,Semi-finished,Obour,2449000.0
+58.0,1,1,10.0,12.0,Fully-finished,Nasr City,2724000.0
+199.0,4,2,25.0,6.0,Fully-finished,New Cairo,9965000.0
+110.0,2,1,10.0,0.0,Fully-finished,Giza,3447000.0
+221.0,4,3,4.0,1.0,Semi-finished,Giza,7029000.0
+134.0,3,2,1.0,12.0,Fully-finished,Heliopolis,9735000.0
+115.0,2,2,6.0,14.0,Unfinished,Nasr City,2732000.0
+140.0,2,2,1.0,11.0,Fully-finished,Maadi,10047000.0
+192.0,4,3,7.0,5.0,Fully-finished,New Cairo,12926000.0
+137.0,2,1,2.0,14.0,Fully-finished,Nasr City,6432000.0
+123.0,2,2,2.0,4.0,Unfinished,Maadi,9613000.0
+139.0,2,1,2.0,3.0,Unfinished,Nasr City,4742000.0
+80.0,1,1,15.0,11.0,Fully-finished,Shorouk,2403000.0
+172.0,4,3,14.0,4.0,Fully-finished,Zamalek,27847000.0
+52.0,2,1,7.0,7.0,Fully-finished,Nasr City,2354000.0
+126.0,3,2,7.0,9.0,Fully-finished,New Cairo,7804000.0
+192.0,3,1,34.0,2.0,Semi-finished,Giza,3134000.0
+167.0,3,2,17.0,13.0,Fully-finished,Maadi,10925000.0
+182.0,4,3,21.0,2.0,Unfinished,Nasr City,5767000.0
+146.0,2,2,9.0,14.0,Unfinished,Nasr City,5048000.0
+214.0,4,2,0.0,4.0,Semi-finished,Sheikh Zayed,14878000.0
+201.0,5,3,12.0,6.0,Semi-finished,Nasr City,9706000.0
+175.0,3,1,5.0,3.0,Semi-finished,6th October,5798000.0
+201.0,5,3,,8.0,Fully-finished,Nasr City,8890000.0
+191.0,3,1,5.0,0.0,Unfinished,6th October,5035000.0
+126.0,3,2,15.0,2.0,Fully-finished,Obour,3374000.0
+76.0,2,2,3.0,7.0,Unfinished,Sheikh Zayed,3587000.0
+173.0,3,2,1.0,10.0,Fully-finished,Heliopolis,13705000.0
+180.0,3,2,1.0,14.0,Unfinished,Zamalek,22447000.0
+210.0,3,2,0.0,12.0,Fully-finished,6th October,8652000.0
+99.0,2,1,20.0,13.0,Semi-finished,Heliopolis,3710000.0
+100.0,1,1,13.0,11.0,Semi-finished,Sheikh Zayed,4710000.0
+175.0,3,2,26.0,11.0,Semi-finished,New Cairo,7471000.0
+146.0,2,1,13.0,5.0,Unfinished,Giza,2952000.0
+50.0,2,1,10.0,13.0,Semi-finished,Sheikh Zayed,2249000.0
+171.0,4,2,4.0,14.0,Unfinished,6th October,4090000.0
+50.0,1,1,4.0,,Unfinished,New Cairo,2431000.0
+98.0,1,1,7.0,1.0,Fully-finished,Obour,2278000.0
+224.0,5,3,12.0,0.0,Unfinished,New Cairo,11823000.0
+250.0,4,3,2.0,7.0,Unfinished,New Cairo,16334000.0
+83.0,1,1,9.0,9.0,Semi-finished,Shorouk,2275000.0
+132.0,2,1,4.0,8.0,Semi-finished,Giza,3737000.0
+152.0,2,1,16.0,13.0,Semi-finished,New Cairo,7356000.0
+248.0,4,3,5.0,8.0,Fully-finished,Heliopolis,13324000.0
+123.0,2,1,5.0,9.0,Semi-finished,6th October,3641000.0
+124.0,3,2,10.0,11.0,Semi-finished,Giza,4002000.0
+235.0,4,3,8.0,13.0,Semi-finished,Sheikh Zayed,14176000.0
+129.0,3,1,,,Semi-finished,Heliopolis,6575000.0
+190.0,3,1,1.0,8.0,Fully-finished,6th October,8455000.0
+69.0,1,1,7.0,1.0,Semi-finished,6th October,1967000.0
+141.0,4,2,1.0,9.0,Fully-finished,6th October,5245000.0
+59.0,1,1,2.0,2.0,Semi-finished,Nasr City,2541000.0
+92.0,2,1,3.0,5.0,Fully-finished,New Cairo,7140000.0
+196.0,3,2,3.0,7.0,Semi-finished,Giza,6325000.0
+147.0,3,1,1.0,1.0,Fully-finished,Shorouk,5263000.0
+132.0,2,1,4.0,10.0,Semi-finished,6th October,3920000.0
+109.0,3,1,5.0,4.0,Semi-finished,New Cairo,4967000.0
+138.0,2,1,16.0,7.0,Fully-finished,New Cairo,8209000.0
+167.0,3,1,15.0,5.0,Fully-finished,6th October,4181000.0
+204.0,4,3,24.0,5.0,Semi-finished,Zamalek,20097000.0
+50.0,1,1,24.0,5.0,Semi-finished,Obour,667000.0
+104.0,2,1,10.0,0.0,Unfinished,Sheikh Zayed,3981000.0
+159.0,3,2,33.0,2.0,Fully-finished,6th October,3186000.0
+145.0,3,2,3.0,11.0,Semi-finished,Giza,5709000.0
+172.0,3,1,3.0,1.0,Unfinished,Sheikh Zayed,7823000.0
+165.0,3,1,1.0,7.0,Unfinished,Maadi,8645000.0
+133.0,2,1,0.0,2.0,Fully-finished,Nasr City,6701000.0
+121.0,2,1,1.0,8.0,Semi-finished,Nasr City,4905000.0
+136.0,2,1,1.0,9.0,Semi-finished,Sheikh Zayed,8681000.0
+213.0,4,3,32.0,7.0,Fully-finished,Nasr City,5441000.0
+110.0,2,1,7.0,11.0,Semi-finished,Giza,3498000.0
+147.0,2,2,3.0,3.0,Fully-finished,Heliopolis,12286000.0
+160.0,3,2,3.0,8.0,Fully-finished,New Cairo,11327000.0
+236.0,4,2,2.0,4.0,Semi-finished,Sheikh Zayed,14014000.0
+133.0,2,1,5.0,7.0,Fully-finished,Sheikh Zayed,6803000.0
+203.0,4,2,4.0,0.0,Fully-finished,New Cairo,12828000.0
+218.0,3,1,,4.0,Unfinished,New Cairo,9244000.0
+146.0,4,2,34.0,10.0,Unfinished,6th October,2254000.0
+138.0,3,2,3.0,11.0,Fully-finished,Maadi,11347000.0
+132.0,3,2,13.0,4.0,Semi-finished,Obour,2845000.0
+136.0,3,3,8.0,3.0,Semi-finished,Maadi,6920000.0
+197.0,3,1,10.0,4.0,Unfinished,New Cairo,10647000.0
+163.0,2,1,5.0,4.0,Fully-finished,6th October,4892000.0
+163.0,3,1,17.0,14.0,Fully-finished,Giza,4543000.0
+88.0,1,1,14.0,9.0,Fully-finished,Maadi,5502000.0
+97.0,2,1,8.0,5.0,Semi-finished,New Cairo,6427000.0
+268.0,5,3,7.0,6.0,Fully-finished,New Cairo,16507000.0
+140.0,3,2,1.0,,Semi-finished,Heliopolis,8014000.0
+107.0,1,1,2.0,8.0,Fully-finished,Heliopolis,6864000.0
+229.0,4,2,3.0,5.0,Fully-finished,Maadi,19089000.0
+165.0,3,1,,14.0,Semi-finished,New Cairo,12462000.0
+182.0,3,1,4.0,4.0,Semi-finished,Heliopolis,9119000.0
+142.0,2,1,8.0,6.0,Unfinished,Obour,3164000.0
+132.0,3,2,14.0,0.0,Semi-finished,Nasr City,5016000.0
+141.0,3,2,0.0,7.0,Fully-finished,Heliopolis,11618000.0
+74.0,2,1,7.0,12.0,Unfinished,New Cairo,3877000.0
+145.0,2,1,24.0,14.0,Fully-finished,Maadi,7658000.0
+166.0,3,1,3.0,7.0,Semi-finished,Maadi,10228000.0
+252.0,5,3,1.0,2.0,Semi-finished,6th October,7048000.0
+155.0,3,1,13.0,10.0,Fully-finished,Giza,4912000.0
+50.0,1,1,5.0,9.0,Unfinished,Giza,1392000.0
+145.0,2,2,9.0,14.0,Fully-finished,Obour,3729000.0
+301.0,4,2,3.0,7.0,Fully-finished,Obour,9628000.0
+198.0,2,1,7.0,0.0,Semi-finished,Obour,3751000.0
+105.0,3,2,26.0,13.0,Semi-finished,New Cairo,4189000.0
+183.0,4,3,4.0,10.0,Unfinished,New Cairo,12849000.0
+109.0,3,2,12.0,12.0,Fully-finished,Maadi,7904000.0
+76.0,1,1,9.0,1.0,Unfinished,Nasr City,2482000.0
+131.0,2,1,15.0,6.0,Fully-finished,New Cairo,7840000.0
+155.0,3,2,14.0,6.0,Fully-finished,Shorouk,4154000.0
+50.0,1,1,8.0,4.0,Unfinished,Nasr City,1245000.0
+87.0,1,1,24.0,12.0,Fully-finished,Nasr City,2897000.0
+151.0,4,3,0.0,2.0,Semi-finished,New Cairo,7349000.0
+128.0,3,1,,1.0,Semi-finished,Maadi,8045000.0
+172.0,3,2,1.0,3.0,Unfinished,New Cairo,9696000.0
+83.0,2,1,8.0,14.0,Fully-finished,Shorouk,2384000.0
+189.0,3,1,1.0,1.0,Unfinished,Nasr City,8910000.0
+85.0,2,1,,8.0,Fully-finished,6th October,3519000.0
+240.0,4,3,8.0,2.0,Semi-finished,Maadi,16498000.0
+56.0,1,1,8.0,5.0,Fully-finished,Sheikh Zayed,2841000.0
+90.0,2,1,4.0,8.0,Fully-finished,Sheikh Zayed,7121000.0
+173.0,3,1,,0.0,Fully-finished,6th October,6178000.0
+242.0,4,3,,3.0,Semi-finished,6th October,6139000.0
+167.0,2,1,18.0,8.0,Semi-finished,New Cairo,7949000.0
+181.0,4,2,1.0,0.0,Semi-finished,Giza,7015000.0
+151.0,3,1,16.0,,Semi-finished,New Cairo,6853000.0
+94.0,2,1,7.0,9.0,Fully-finished,Giza,3420000.0
+123.0,2,2,1.0,3.0,Semi-finished,New Cairo,8063000.0
+83.0,1,1,5.0,2.0,Semi-finished,Maadi,4365000.0
+80.0,1,1,5.0,7.0,Fully-finished,Shorouk,2464000.0
+172.0,4,2,6.0,10.0,Semi-finished,New Cairo,9066000.0
+88.0,1,1,7.0,0.0,Fully-finished,Sheikh Zayed,5628000.0
+168.0,3,1,23.0,5.0,Unfinished,Sheikh Zayed,5173000.0
+78.0,1,1,6.0,14.0,Unfinished,Maadi,4287000.0
+166.0,3,3,7.0,5.0,Fully-finished,6th October,4856000.0
+123.0,1,2,1.0,4.0,Semi-finished,Shorouk,3216000.0
+227.0,4,3,6.0,11.0,Fully-finished,Giza,7609000.0
+168.0,3,1,,7.0,Semi-finished,Maadi,8084000.0
+218.0,4,2,7.0,5.0,Unfinished,Heliopolis,10015000.0
+108.0,2,1,4.0,11.0,Semi-finished,Maadi,7133000.0
+153.0,3,1,,0.0,Semi-finished,Maadi,7965000.0
+96.0,2,1,3.0,10.0,Semi-finished,New Cairo,5715000.0
+127.0,2,2,3.0,5.0,Semi-finished,Giza,3889000.0
+136.0,2,1,1.0,13.0,Semi-finished,Giza,5051000.0
+110.0,2,1,35.0,10.0,Fully-finished,6th October,2162000.0
+83.0,1,1,4.0,14.0,Semi-finished,Heliopolis,4255000.0
+72.0,1,1,2.0,1.0,Fully-finished,Heliopolis,3970000.0
+50.0,1,1,4.0,2.0,Unfinished,Heliopolis,2687000.0
+92.0,2,1,2.0,13.0,Fully-finished,Heliopolis,4936000.0
+185.0,3,2,15.0,5.0,Semi-finished,Sheikh Zayed,8056000.0
+62.0,1,2,4.0,12.0,Semi-finished,New Cairo,3726000.0
+75.0,1,1,,10.0,Semi-finished,New Cairo,4620000.0
+248.0,4,2,5.0,7.0,Unfinished,Obour,4896000.0
+115.0,2,2,10.0,0.0,Semi-finished,Heliopolis,4271000.0
+168.0,2,1,0.0,1.0,Unfinished,Obour,3479000.0
+185.0,3,1,4.0,10.0,Fully-finished,New Cairo,11728000.0
+186.0,4,3,10.0,1.0,Semi-finished,Nasr City,8157000.0
+66.0,1,1,1.0,0.0,Fully-finished,New Cairo,6046000.0
+137.0,3,2,3.0,3.0,Semi-finished,Maadi,8780000.0
+61.0,1,1,8.0,13.0,Unfinished,Zamalek,5406000.0
+285.0,6,3,34.0,9.0,Semi-finished,New Cairo,11577000.0
+62.0,1,1,3.0,10.0,Unfinished,Giza,1582000.0
+92.0,2,2,20.0,9.0,Fully-finished,Maadi,4767000.0
+93.0,2,1,18.0,8.0,Unfinished,Nasr City,2305000.0
+68.0,2,1,5.0,3.0,Fully-finished,Heliopolis,3678000.0
+224.0,4,2,5.0,6.0,Unfinished,Sheikh Zayed,10473000.0
+283.0,5,3,1.0,,Semi-finished,Heliopolis,14202000.0
+124.0,3,2,2.0,14.0,Unfinished,New Cairo,6355000.0
+77.0,2,1,1.0,13.0,Fully-finished,Obour,2523000.0
+50.0,1,1,37.0,11.0,Semi-finished,Shorouk,756000.0
+137.0,2,1,12.0,12.0,Fully-finished,6th October,4309000.0
+133.0,2,1,4.0,12.0,Semi-finished,Heliopolis,5368000.0
+114.0,2,1,4.0,10.0,Unfinished,New Cairo,6766000.0
+162.0,3,2,9.0,12.0,Fully-finished,Giza,5325000.0
+172.0,2,2,28.0,1.0,Semi-finished,Sheikh Zayed,6984000.0
+168.0,4,3,7.0,0.0,Fully-finished,New Cairo,11397000.0
+133.0,2,2,,6.0,Semi-finished,Sheikh Zayed,6984000.0
+89.0,2,1,11.0,0.0,Fully-finished,6th October,2186000.0
+187.0,4,3,3.0,5.0,Unfinished,Nasr City,8845000.0
+151.0,3,2,28.0,2.0,Fully-finished,6th October,3832000.0
+199.0,3,2,4.0,14.0,Unfinished,6th October,6158000.0
+193.0,3,2,1.0,9.0,Fully-finished,New Cairo,18269000.0
+72.0,1,1,6.0,0.0,Unfinished,Giza,1961000.0
+71.0,1,1,10.0,9.0,Fully-finished,Sheikh Zayed,4665000.0
+108.0,2,1,6.0,10.0,Fully-finished,Nasr City,4482000.0
+92.0,1,1,5.0,4.0,Fully-finished,Zamalek,14668000.0
+192.0,4,3,5.0,13.0,Semi-finished,Obour,4392000.0
+169.0,3,2,6.0,14.0,Semi-finished,Maadi,9994000.0
+210.0,4,3,11.0,14.0,Fully-finished,New Cairo,13709000.0
+172.0,4,3,0.0,1.0,Semi-finished,Sheikh Zayed,8779000.0
+161.0,3,2,12.0,6.0,Fully-finished,New Cairo,10300000.0
+216.0,4,2,2.0,11.0,Unfinished,New Cairo,11860000.0
+176.0,3,2,1.0,6.0,Semi-finished,Nasr City,5879000.0
+154.0,3,2,,7.0,Semi-finished,Sheikh Zayed,8572000.0
+231.0,4,2,7.0,4.0,Fully-finished,Giza,8188000.0
+156.0,2,1,23.0,6.0,Unfinished,Maadi,6890000.0
+133.0,1,1,1.0,10.0,Semi-finished,6th October,4470000.0
+104.0,2,1,8.0,0.0,Fully-finished,Heliopolis,6768000.0
+189.0,4,2,26.0,11.0,Semi-finished,Nasr City,5497000.0
+218.0,4,3,16.0,10.0,Fully-finished,Nasr City,7885000.0
+147.0,3,2,3.0,2.0,Unfinished,Heliopolis,6860000.0
+222.0,5,2,14.0,11.0,Semi-finished,Obour,4441000.0
+50.0,1,1,2.0,7.0,Semi-finished,Sheikh Zayed,2893000.0
+147.0,3,2,26.0,4.0,Semi-finished,New Cairo,6024000.0
+148.0,3,2,,6.0,Fully-finished,Nasr City,6833000.0
+110.0,3,2,6.0,7.0,Unfinished,Shorouk,2677000.0
+281.0,6,4,2.0,3.0,Semi-finished,New Cairo,19473000.0
+146.0,3,2,7.0,9.0,Unfinished,Sheikh Zayed,6033000.0
+128.0,3,2,0.0,9.0,Fully-finished,Giza,5528000.0
+151.0,3,1,4.0,5.0,Fully-finished,6th October,4436000.0
+50.0,1,1,11.0,6.0,Unfinished,Obour,1024000.0
+108.0,2,2,,9.0,Semi-finished,Heliopolis,6429000.0
+204.0,4,4,45.0,7.0,Semi-finished,Nasr City,4924000.0
+115.0,2,1,7.0,6.0,Fully-finished,Maadi,6959000.0
+104.0,2,1,1.0,14.0,Unfinished,Giza,3620000.0
+222.0,3,2,3.0,13.0,Semi-finished,Sheikh Zayed,14353000.0
+224.0,5,3,14.0,5.0,Fully-finished,6th October,6759000.0
+178.0,3,2,1.0,,Semi-finished,Sheikh Zayed,10102000.0
+125.0,3,2,12.0,12.0,Fully-finished,Nasr City,4407000.0
+137.0,3,2,9.0,1.0,Semi-finished,6th October,3231000.0
+106.0,2,1,1.0,8.0,Fully-finished,Heliopolis,6207000.0
+95.0,2,1,18.0,11.0,Unfinished,Giza,1822000.0
+93.0,1,1,,,Unfinished,Sheikh Zayed,4125000.0
+116.0,3,2,3.0,5.0,Semi-finished,Nasr City,3881000.0
+93.0,2,2,8.0,11.0,Semi-finished,Sheikh Zayed,4829000.0
+64.0,1,1,9.0,14.0,Fully-finished,Sheikh Zayed,3820000.0
+162.0,4,3,4.0,14.0,Unfinished,Sheikh Zayed,8454000.0
+163.0,2,1,1.0,9.0,Unfinished,New Cairo,9752000.0
+244.0,4,1,8.0,0.0,Fully-finished,New Cairo,17727000.0
+113.0,3,2,6.0,0.0,Semi-finished,Nasr City,3982000.0
+166.0,2,1,6.0,12.0,Fully-finished,Nasr City,7502000.0
+167.0,3,2,3.0,,Fully-finished,Nasr City,7702000.0
+136.0,3,1,0.0,2.0,Unfinished,Zamalek,19427000.0
+191.0,4,2,14.0,1.0,Fully-finished,Maadi,15176000.0
+193.0,3,1,16.0,2.0,Fully-finished,New Cairo,9378000.0
+168.0,4,2,11.0,13.0,Fully-finished,6th October,4237000.0
+136.0,2,2,6.0,11.0,Unfinished,Shorouk,3584000.0
+130.0,2,1,6.0,14.0,Semi-finished,Maadi,9081000.0
+75.0,1,1,4.0,1.0,Fully-finished,Nasr City,4144000.0
+106.0,1,1,1.0,,Semi-finished,New Cairo,7323000.0
+116.0,2,2,26.0,13.0,Semi-finished,Maadi,5921000.0
+88.0,1,1,2.0,7.0,Unfinished,New Cairo,5814000.0
+174.0,4,3,1.0,11.0,Fully-finished,Maadi,16772000.0
+216.0,4,3,2.0,9.0,Fully-finished,Nasr City,11937000.0
+100.0,1,1,4.0,0.0,Fully-finished,Giza,3145000.0
+166.0,3,2,4.0,6.0,Fully-finished,New Cairo,11792000.0
+93.0,2,1,5.0,3.0,Semi-finished,Nasr City,3622000.0
+133.0,2,1,14.0,1.0,Fully-finished,6th October,3816000.0
+112.0,2,2,31.0,8.0,Unfinished,Obour,1469000.0
+183.0,4,2,10.0,13.0,Unfinished,Nasr City,7088000.0
+113.0,3,3,29.0,0.0,Unfinished,Maadi,3645000.0
+206.0,4,2,,4.0,Fully-finished,Nasr City,10948000.0
+136.0,2,1,10.0,10.0,Unfinished,Maadi,7133000.0
+114.0,2,2,,4.0,Semi-finished,Obour,2552000.0
+81.0,2,1,,1.0,Semi-finished,Sheikh Zayed,3349000.0
+164.0,2,1,1.0,2.0,Semi-finished,6th October,4278000.0
+199.0,3,2,2.0,0.0,Semi-finished,Zamalek,28737000.0
+165.0,3,1,2.0,14.0,Unfinished,Sheikh Zayed,8297000.0
+273.0,5,3,5.0,7.0,Semi-finished,Giza,8403000.0
+229.0,4,3,12.0,14.0,Semi-finished,Nasr City,6553000.0
+133.0,3,2,0.0,10.0,Fully-finished,Sheikh Zayed,9721000.0
+133.0,2,2,19.0,5.0,Fully-finished,Giza,3808000.0
+176.0,2,1,,14.0,Fully-finished,Shorouk,5722000.0
+104.0,2,1,9.0,3.0,Semi-finished,Maadi,5241000.0
+214.0,4,3,3.0,2.0,Unfinished,Nasr City,7528000.0
+170.0,2,2,1.0,12.0,Semi-finished,Heliopolis,10234000.0
+164.0,3,2,,8.0,Fully-finished,Nasr City,7525000.0
+188.0,3,2,1.0,6.0,Unfinished,Maadi,9845000.0
+245.0,4,3,3.0,8.0,Unfinished,Maadi,14606000.0
+159.0,3,1,0.0,14.0,Fully-finished,Giza,7470000.0
+144.0,2,1,13.0,4.0,Fully-finished,Giza,4654000.0
+233.0,5,3,13.0,13.0,Unfinished,Shorouk,5270000.0
+203.0,4,3,,13.0,Fully-finished,Obour,4357000.0
+132.0,2,1,13.0,11.0,Semi-finished,6th October,3104000.0
+150.0,3,2,37.0,2.0,Semi-finished,6th October,2266000.0
+161.0,3,2,0.0,1.0,Semi-finished,6th October,4327000.0
+170.0,4,3,0.0,,Fully-finished,Heliopolis,12971000.0
+75.0,1,1,1.0,10.0,Unfinished,Sheikh Zayed,3963000.0
+65.0,2,1,4.0,5.0,Fully-finished,Maadi,4668000.0
+101.0,2,2,9.0,14.0,Unfinished,Nasr City,3339000.0
+97.0,3,2,1.0,0.0,Fully-finished,Maadi,7643000.0
+115.0,3,2,,5.0,Fully-finished,Maadi,7343000.0
+185.0,3,1,15.0,3.0,Fully-finished,Nasr City,6664000.0
+141.0,2,1,22.0,13.0,Fully-finished,Sheikh Zayed,6162000.0
+161.0,3,2,3.0,1.0,Fully-finished,New Cairo,15429000.0
+83.0,1,1,16.0,6.0,Fully-finished,Shorouk,2442000.0
+125.0,3,2,5.0,13.0,Semi-finished,Shorouk,3613000.0
+182.0,3,2,1.0,14.0,Fully-finished,New Cairo,16278000.0
+183.0,3,3,1.0,,Semi-finished,Zamalek,30651000.0
+110.0,2,1,3.0,9.0,Semi-finished,Maadi,6004000.0
+159.0,2,1,,2.0,Semi-finished,6th October,4687000.0
+271.0,5,2,2.0,1.0,Semi-finished,Shorouk,8115000.0
+149.0,2,1,6.0,6.0,Semi-finished,New Cairo,9320000.0
+112.0,3,1,8.0,7.0,Semi-finished,6th October,3089000.0
+140.0,2,1,14.0,7.0,Unfinished,New Cairo,6148000.0
+155.0,3,2,2.0,0.0,Fully-finished,Sheikh Zayed,9571000.0
+142.0,3,3,11.0,10.0,Fully-finished,Obour,4092000.0
+148.0,2,1,6.0,5.0,Semi-finished,New Cairo,7204000.0
+71.0,2,2,9.0,1.0,Fully-finished,New Cairo,4154000.0
+97.0,2,1,7.0,13.0,Semi-finished,Sheikh Zayed,3997000.0
+142.0,3,1,8.0,5.0,Semi-finished,Nasr City,4579000.0
+141.0,3,2,8.0,3.0,Fully-finished,Giza,5190000.0
+119.0,3,1,26.0,7.0,Fully-finished,Obour,2322000.0
+140.0,3,1,4.0,14.0,Fully-finished,New Cairo,9485000.0
+153.0,3,2,1.0,12.0,Semi-finished,New Cairo,11367000.0
+199.0,4,2,1.0,1.0,Semi-finished,6th October,7607000.0
+145.0,4,2,6.0,10.0,Unfinished,Maadi,7916000.0
+172.0,3,1,3.0,9.0,Fully-finished,Giza,6982000.0
+120.0,3,2,,13.0,Unfinished,Nasr City,4068000.0
+181.0,4,3,0.0,14.0,Semi-finished,New Cairo,13138000.0
+171.0,2,1,5.0,11.0,Unfinished,Shorouk,3704000.0
+198.0,5,3,14.0,,Fully-finished,New Cairo,14980000.0
+189.0,3,1,4.0,5.0,Semi-finished,Sheikh Zayed,11937000.0
+182.0,4,2,3.0,13.0,Fully-finished,Nasr City,7555000.0
+145.0,3,2,3.0,14.0,Semi-finished,Heliopolis,7194000.0
+163.0,3,2,4.0,14.0,Unfinished,6th October,4746000.0
+208.0,3,1,28.0,14.0,Unfinished,Nasr City,4605000.0
+114.0,2,1,3.0,9.0,Unfinished,Obour,2625000.0
+115.0,2,1,0.0,14.0,Fully-finished,Obour,3304000.0
+160.0,4,2,12.0,11.0,Fully-finished,Heliopolis,10389000.0
+173.0,3,2,0.0,3.0,Semi-finished,New Cairo,11280000.0
+105.0,2,1,10.0,0.0,Semi-finished,6th October,3722000.0
+146.0,2,1,9.0,14.0,Unfinished,Obour,3070000.0
+145.0,3,2,18.0,6.0,Fully-finished,Maadi,7149000.0
+50.0,1,2,1.0,13.0,Fully-finished,Heliopolis,4041000.0
+138.0,3,2,4.0,4.0,Fully-finished,Sheikh Zayed,10024000.0
+141.0,3,2,26.0,,Unfinished,New Cairo,5307000.0
+141.0,2,1,4.0,12.0,Semi-finished,Nasr City,6043000.0
+228.0,4,2,,7.0,Fully-finished,Sheikh Zayed,13469000.0
+83.0,2,1,21.0,10.0,Unfinished,6th October,1311000.0
+105.0,1,1,4.0,4.0,Fully-finished,Shorouk,3381000.0
+50.0,1,1,0.0,9.0,Fully-finished,Shorouk,2023000.0
+124.0,2,2,6.0,7.0,Fully-finished,Sheikh Zayed,8046000.0
+128.0,2,1,9.0,13.0,Fully-finished,Maadi,10615000.0
+122.0,2,1,2.0,7.0,Semi-finished,6th October,4527000.0
+211.0,4,2,5.0,1.0,Fully-finished,Shorouk,6913000.0
+197.0,4,2,8.0,11.0,Semi-finished,Heliopolis,11458000.0
+154.0,3,3,9.0,14.0,Fully-finished,Giza,6662000.0
+130.0,3,2,7.0,13.0,Semi-finished,New Cairo,7455000.0
+206.0,4,2,1.0,1.0,Fully-finished,Giza,8129000.0
+149.0,3,1,,14.0,Fully-finished,New Cairo,11078000.0
+105.0,2,2,14.0,5.0,Semi-finished,New Cairo,3932000.0
+56.0,1,1,8.0,12.0,Semi-finished,Heliopolis,2746000.0
+126.0,3,1,7.0,9.0,Unfinished,New Cairo,6922000.0
+192.0,3,1,18.0,14.0,Fully-finished,New Cairo,10817000.0
+275.0,4,2,5.0,5.0,Fully-finished,Zamalek,44390000.0
+153.0,2,1,5.0,9.0,Semi-finished,Sheikh Zayed,8261000.0
+108.0,2,1,2.0,10.0,Fully-finished,6th October,3122000.0
+85.0,1,1,5.0,2.0,Fully-finished,Zamalek,14976000.0
+180.0,3,2,5.0,11.0,Fully-finished,Nasr City,7960000.0
+53.0,2,1,1.0,2.0,Fully-finished,Shorouk,1623000.0
+180.0,3,2,7.0,12.0,Fully-finished,New Cairo,14431000.0
+195.0,4,2,2.0,,Fully-finished,New Cairo,15952000.0
+174.0,3,3,15.0,2.0,Unfinished,Shorouk,3756000.0
+138.0,3,2,4.0,7.0,Fully-finished,Shorouk,5070000.0
+181.0,4,2,6.0,2.0,Semi-finished,Heliopolis,8024000.0
+159.0,2,1,7.0,1.0,Fully-finished,Shorouk,4851000.0
+107.0,2,1,,0.0,Fully-finished,New Cairo,8896000.0
+252.0,5,2,11.0,4.0,Fully-finished,Sheikh Zayed,13359000.0
+131.0,2,1,15.0,7.0,Semi-finished,6th October,2921000.0
+193.0,3,1,3.0,0.0,Unfinished,Maadi,10966000.0
+50.0,1,1,6.0,2.0,Semi-finished,6th October,1411000.0
+220.0,4,2,5.0,,Fully-finished,Heliopolis,14772000.0
+231.0,4,2,4.0,4.0,Fully-finished,6th October,7126000.0
+152.0,3,2,6.0,,Unfinished,Heliopolis,5110000.0
+181.0,3,3,,12.0,Unfinished,Sheikh Zayed,9113000.0
+181.0,4,2,3.0,0.0,Fully-finished,New Cairo,11277000.0
+115.0,3,2,3.0,14.0,Semi-finished,New Cairo,6618000.0
+180.0,3,1,17.0,10.0,Unfinished,6th October,3011000.0
+106.0,1,1,1.0,12.0,Unfinished,New Cairo,6681000.0
+117.0,2,1,,7.0,Fully-finished,New Cairo,8189000.0
+212.0,4,3,8.0,0.0,Semi-finished,New Cairo,12509000.0
+204.0,3,2,15.0,13.0,Fully-finished,New Cairo,12541000.0
+111.0,2,2,17.0,8.0,Semi-finished,Shorouk,1969000.0
+110.0,1,1,2.0,0.0,Unfinished,Sheikh Zayed,4721000.0
+114.0,2,1,17.0,2.0,Fully-finished,Obour,2329000.0
+190.0,4,2,14.0,3.0,Fully-finished,New Cairo,10250000.0
+95.0,1,1,1.0,5.0,Semi-finished,Nasr City,3745000.0
+170.0,3,2,10.0,6.0,Fully-finished,Sheikh Zayed,10170000.0
+191.0,3,1,3.0,6.0,Fully-finished,Sheikh Zayed,14098000.0
+145.0,3,1,7.0,13.0,Fully-finished,Giza,4419000.0
+206.0,4,2,6.0,14.0,Semi-finished,Obour,4942000.0
+133.0,2,2,15.0,10.0,Unfinished,Giza,3496000.0
+138.0,2,2,3.0,9.0,Unfinished,New Cairo,6792000.0
+96.0,1,1,5.0,12.0,Fully-finished,New Cairo,6384000.0
+206.0,4,3,3.0,4.0,Fully-finished,Nasr City,10454000.0
+108.0,2,1,29.0,8.0,Semi-finished,Maadi,4359000.0
+169.0,3,2,0.0,9.0,Unfinished,6th October,5459000.0
+146.0,2,1,10.0,4.0,Unfinished,Nasr City,4570000.0
+92.0,1,1,45.0,14.0,Semi-finished,Nasr City,1652000.0
+116.0,3,2,7.0,3.0,Fully-finished,Shorouk,3127000.0
+226.0,4,2,10.0,0.0,Semi-finished,6th October,6441000.0
+161.0,3,2,21.0,4.0,Fully-finished,Zamalek,18448000.0
+94.0,3,2,3.0,12.0,Semi-finished,New Cairo,5125000.0
+167.0,3,2,1.0,5.0,Fully-finished,Nasr City,8765000.0
+142.0,2,2,,3.0,Fully-finished,Heliopolis,10446000.0
+340.0,6,4,6.0,13.0,Unfinished,Maadi,18311000.0
+166.0,3,2,,,Fully-finished,Sheikh Zayed,9338000.0
+129.0,3,2,11.0,2.0,Fully-finished,6th October,3661000.0
+228.0,4,2,,13.0,Fully-finished,Shorouk,6512000.0
+50.0,1,1,14.0,4.0,Semi-finished,Nasr City,1990000.0
+155.0,4,2,1.0,0.0,Unfinished,Sheikh Zayed,7410000.0
+260.0,5,4,2.0,6.0,Semi-finished,Maadi,16360000.0
+144.0,3,2,4.0,11.0,Fully-finished,Heliopolis,7823000.0
+55.0,1,1,9.0,11.0,Semi-finished,Maadi,2952000.0
+128.0,2,1,2.0,1.0,Fully-finished,Nasr City,5448000.0
+230.0,4,3,20.0,4.0,Unfinished,Nasr City,7365000.0
+171.0,4,3,10.0,9.0,Fully-finished,New Cairo,9592000.0
+104.0,2,2,6.0,9.0,Semi-finished,Zamalek,11022000.0
+112.0,3,2,5.0,9.0,Unfinished,New Cairo,6295000.0
+119.0,3,2,2.0,5.0,Semi-finished,Giza,3998000.0
+170.0,3,2,2.0,12.0,Fully-finished,Nasr City,8056000.0
+224.0,4,3,8.0,1.0,Fully-finished,New Cairo,15913000.0
+208.0,4,2,,12.0,Semi-finished,Giza,7445000.0
+175.0,3,2,3.0,14.0,Unfinished,Heliopolis,8431000.0
+77.0,1,1,22.0,,Fully-finished,Heliopolis,2820000.0
+77.0,2,1,3.0,6.0,Semi-finished,Giza,2054000.0
+179.0,3,2,1.0,5.0,Semi-finished,New Cairo,10627000.0
+76.0,2,1,1.0,6.0,Fully-finished,New Cairo,4797000.0
+138.0,3,2,,2.0,Unfinished,Nasr City,4922000.0
+167.0,3,1,5.0,3.0,Unfinished,New Cairo,6972000.0
+87.0,2,1,2.0,9.0,Semi-finished,Nasr City,3325000.0
+94.0,2,1,15.0,8.0,Fully-finished,New Cairo,5229000.0
+145.0,2,1,8.0,7.0,Semi-finished,New Cairo,8114000.0
+178.0,4,2,4.0,7.0,Fully-finished,New Cairo,13367000.0
+208.0,4,2,7.0,1.0,Semi-finished,Sheikh Zayed,10436000.0
+183.0,3,2,,13.0,Fully-finished,New Cairo,12598000.0
+154.0,3,2,12.0,14.0,Unfinished,New Cairo,8399000.0
+109.0,2,1,4.0,3.0,Unfinished,Shorouk,2571000.0
+91.0,2,2,6.0,4.0,Unfinished,Maadi,5740000.0
+122.0,3,1,,9.0,Unfinished,Sheikh Zayed,5086000.0
+173.0,3,2,2.0,0.0,Semi-finished,New Cairo,10721000.0
+169.0,3,2,0.0,1.0,Fully-finished,Sheikh Zayed,11329000.0
+50.0,1,1,3.0,13.0,Fully-finished,Maadi,3726000.0
+107.0,2,1,17.0,2.0,Fully-finished,Nasr City,3582000.0
+216.0,4,2,2.0,,Unfinished,New Cairo,12456000.0
+154.0,3,2,7.0,13.0,Fully-finished,Giza,6833000.0
+72.0,1,1,11.0,10.0,Semi-finished,Giza,2316000.0
+280.0,5,3,2.0,4.0,Fully-finished,New Cairo,24014000.0
+148.0,3,1,11.0,2.0,Fully-finished,New Cairo,7648000.0
+171.0,3,2,,10.0,Unfinished,New Cairo,5848000.0
+172.0,3,2,1.0,6.0,Semi-finished,Nasr City,7479000.0
+130.0,3,1,4.0,14.0,Fully-finished,New Cairo,10001000.0
+110.0,2,1,1.0,9.0,Semi-finished,Shorouk,3094000.0
+267.0,5,3,15.0,0.0,Fully-finished,6th October,7343000.0
+205.0,3,2,11.0,3.0,Fully-finished,Shorouk,7157000.0
+195.0,3,3,2.0,11.0,Semi-finished,Heliopolis,12037000.0
+182.0,4,2,,10.0,Semi-finished,Obour,4850000.0
+95.0,1,1,4.0,11.0,Semi-finished,New Cairo,5374000.0
+220.0,4,2,2.0,3.0,Fully-finished,Sheikh Zayed,13844000.0
+104.0,3,2,9.0,3.0,Semi-finished,Maadi,6671000.0
+166.0,3,2,2.0,3.0,Semi-finished,Giza,5504000.0
+60.0,1,1,4.0,10.0,Unfinished,Nasr City,1884000.0
+50.0,1,1,2.0,0.0,Fully-finished,Shorouk,1436000.0
+168.0,3,1,8.0,12.0,Fully-finished,New Cairo,10418000.0
+105.0,2,1,2.0,4.0,Fully-finished,Obour,3311000.0
+50.0,1,1,4.0,7.0,Fully-finished,Heliopolis,2448000.0
+180.0,4,2,6.0,3.0,Fully-finished,Heliopolis,11521000.0
+267.0,5,2,3.0,6.0,Fully-finished,Obour,7239000.0
+226.0,4,3,4.0,11.0,Unfinished,Sheikh Zayed,11165000.0
+136.0,2,1,34.0,2.0,Unfinished,Sheikh Zayed,3689000.0
+150.0,3,2,5.0,8.0,Fully-finished,Nasr City,6703000.0
+199.0,4,3,4.0,0.0,Semi-finished,New Cairo,11716000.0
+212.0,4,2,7.0,2.0,Semi-finished,Maadi,12223000.0
+131.0,2,1,12.0,10.0,Fully-finished,New Cairo,7431000.0
+152.0,3,1,8.0,8.0,Fully-finished,New Cairo,11695000.0
+167.0,2,1,17.0,9.0,Semi-finished,Shorouk,3823000.0
+180.0,3,2,11.0,3.0,Semi-finished,Nasr City,6211000.0
+143.0,2,1,3.0,3.0,Semi-finished,Sheikh Zayed,7283000.0
+143.0,2,1,3.0,6.0,Unfinished,Sheikh Zayed,6685000.0
+226.0,3,2,1.0,1.0,Unfinished,Sheikh Zayed,10761000.0
+217.0,3,2,,13.0,Semi-finished,Nasr City,8409000.0
+176.0,3,1,1.0,4.0,Fully-finished,Giza,6469000.0
+245.0,4,3,14.0,10.0,Semi-finished,Giza,5406000.0
+129.0,2,1,4.0,2.0,Semi-finished,Sheikh Zayed,6964000.0
+239.0,5,4,9.0,9.0,Fully-finished,Maadi,16577000.0
+180.0,3,2,1.0,3.0,Unfinished,Sheikh Zayed,8618000.0
+330.0,6,3,2.0,4.0,Semi-finished,Nasr City,15782000.0
+84.0,1,1,23.0,6.0,Unfinished,Heliopolis,1948000.0
+112.0,2,1,,1.0,Fully-finished,Nasr City,5296000.0
+173.0,3,2,2.0,,Unfinished,Nasr City,7064000.0
+172.0,2,1,2.0,11.0,Semi-finished,Maadi,10650000.0
+257.0,5,2,12.0,5.0,Semi-finished,Sheikh Zayed,11896000.0
+113.0,2,1,3.0,8.0,Fully-finished,Sheikh Zayed,7750000.0
+200.0,4,3,35.0,9.0,Fully-finished,New Cairo,8912000.0
+214.0,4,3,5.0,9.0,Fully-finished,New Cairo,14267000.0
+189.0,4,2,28.0,9.0,Fully-finished,6th October,3706000.0
+97.0,1,1,3.0,14.0,Semi-finished,Sheikh Zayed,6907000.0
+227.0,4,3,,9.0,Unfinished,New Cairo,11435000.0
+218.0,4,3,2.0,5.0,Unfinished,Nasr City,8291000.0
+183.0,4,2,11.0,4.0,Semi-finished,6th October,5116000.0
+161.0,4,2,23.0,12.0,Unfinished,Maadi,7062000.0
+162.0,3,2,6.0,6.0,Semi-finished,Shorouk,4939000.0
+146.0,4,3,3.0,8.0,Fully-finished,Giza,4553000.0
+185.0,3,2,5.0,12.0,Fully-finished,Nasr City,8207000.0
+152.0,3,2,2.0,3.0,Semi-finished,Nasr City,5889000.0
+103.0,1,1,13.0,3.0,Semi-finished,New Cairo,5041000.0
+92.0,2,1,1.0,0.0,Unfinished,Giza,2957000.0
+109.0,1,1,1.0,1.0,Semi-finished,Sheikh Zayed,4922000.0
+162.0,2,2,1.0,9.0,Semi-finished,Giza,4890000.0
+149.0,3,1,5.0,7.0,Semi-finished,Nasr City,5339000.0
+162.0,2,1,1.0,4.0,Semi-finished,Zamalek,22796000.0
+178.0,3,2,1.0,3.0,Fully-finished,Zamalek,31921000.0
+115.0,3,1,11.0,10.0,Semi-finished,6th October,3773000.0
+231.0,4,3,1.0,1.0,Semi-finished,Nasr City,9491000.0
+135.0,2,1,9.0,10.0,Unfinished,Zamalek,15861000.0
+126.0,2,1,2.0,13.0,Unfinished,6th October,3851000.0
+177.0,3,3,0.0,6.0,Semi-finished,Shorouk,5960000.0
+50.0,1,1,3.0,7.0,Fully-finished,Heliopolis,2979000.0
+107.0,2,1,8.0,8.0,Unfinished,Heliopolis,4376000.0
+204.0,4,3,3.0,1.0,Semi-finished,Zamalek,24423000.0
+54.0,2,1,1.0,9.0,Fully-finished,6th October,1715000.0
+211.0,3,3,6.0,5.0,Semi-finished,Maadi,13941000.0
+233.0,5,3,11.0,7.0,Semi-finished,Giza,7017000.0
+130.0,2,1,5.0,0.0,Fully-finished,Sheikh Zayed,7505000.0
+166.0,3,1,35.0,13.0,Semi-finished,Nasr City,4108000.0
+212.0,4,3,8.0,5.0,Fully-finished,Maadi,14697000.0
+124.0,3,2,6.0,1.0,Unfinished,New Cairo,5609000.0
+198.0,3,1,3.0,11.0,Fully-finished,6th October,7090000.0
+113.0,2,1,5.0,14.0,Semi-finished,Heliopolis,6419000.0
+124.0,2,1,4.0,7.0,Fully-finished,Heliopolis,6674000.0
+106.0,2,1,15.0,0.0,Fully-finished,Obour,2404000.0
+169.0,3,2,2.0,14.0,Fully-finished,Obour,4992000.0
+214.0,5,3,19.0,3.0,Fully-finished,Shorouk,5063000.0
+140.0,3,2,7.0,3.0,Fully-finished,New Cairo,8938000.0
+80.0,2,1,10.0,10.0,Unfinished,Nasr City,2033000.0
+90.0,2,1,14.0,4.0,Unfinished,Giza,2146000.0
+172.0,2,1,10.0,1.0,Semi-finished,Sheikh Zayed,7080000.0
+251.0,5,4,5.0,10.0,Semi-finished,New Cairo,18003000.0
+172.0,3,2,0.0,3.0,Semi-finished,Shorouk,5237000.0
+129.0,2,2,35.0,12.0,Fully-finished,Heliopolis,4268000.0
+192.0,5,4,2.0,2.0,Fully-finished,Nasr City,10790000.0
+137.0,2,1,1.0,13.0,Fully-finished,Obour,3592000.0
+129.0,2,1,9.0,10.0,Semi-finished,Nasr City,4259000.0
+97.0,2,2,9.0,3.0,Fully-finished,Sheikh Zayed,4451000.0
+227.0,4,2,1.0,8.0,Fully-finished,Sheikh Zayed,18496000.0
+50.0,1,1,27.0,14.0,Fully-finished,Sheikh Zayed,2539000.0
+194.0,4,2,11.0,0.0,Fully-finished,New Cairo,9777000.0
+124.0,2,1,15.0,12.0,Semi-finished,6th October,2831000.0
+127.0,2,2,1.0,6.0,Unfinished,Shorouk,3413000.0
+243.0,5,3,1.0,14.0,Fully-finished,Maadi,18717000.0
+111.0,2,2,9.0,3.0,Fully-finished,Maadi,7370000.0
+113.0,3,2,2.0,10.0,Fully-finished,Giza,4446000.0
+143.0,2,1,,14.0,Fully-finished,Zamalek,23486000.0
+173.0,4,2,19.0,5.0,Fully-finished,Heliopolis,7287000.0
+126.0,3,2,0.0,1.0,Fully-finished,Heliopolis,8339000.0
+63.0,1,1,15.0,5.0,Fully-finished,6th October,1550000.0
+102.0,2,2,,8.0,Fully-finished,New Cairo,6947000.0
+220.0,4,2,6.0,9.0,Semi-finished,Nasr City,7038000.0
+154.0,2,1,14.0,7.0,Unfinished,Sheikh Zayed,5949000.0
+175.0,3,2,12.0,13.0,Unfinished,Nasr City,5049000.0
+136.0,2,1,33.0,8.0,Semi-finished,New Cairo,5468000.0
+114.0,2,1,34.0,9.0,Fully-finished,Heliopolis,4016000.0
+242.0,4,2,5.0,14.0,Fully-finished,Heliopolis,15315000.0
+140.0,3,2,2.0,14.0,Semi-finished,New Cairo,8871000.0
+126.0,2,2,2.0,5.0,Semi-finished,New Cairo,6103000.0
+210.0,4,3,11.0,4.0,Semi-finished,New Cairo,9040000.0
+110.0,2,1,4.0,11.0,Fully-finished,Sheikh Zayed,6705000.0
+117.0,2,1,5.0,7.0,Fully-finished,New Cairo,8266000.0
+151.0,3,2,10.0,6.0,Unfinished,Giza,3866000.0
+150.0,3,2,11.0,10.0,Semi-finished,Sheikh Zayed,6661000.0
+164.0,3,2,5.0,9.0,Semi-finished,Shorouk,4563000.0
+265.0,4,2,11.0,13.0,Semi-finished,Obour,5650000.0
+168.0,3,1,7.0,,Fully-finished,New Cairo,12240000.0
+50.0,1,1,2.0,11.0,Fully-finished,Nasr City,2498000.0
+168.0,3,2,3.0,3.0,Unfinished,Giza,4661000.0
+152.0,4,2,12.0,14.0,Unfinished,Nasr City,4643000.0
+152.0,3,2,1.0,1.0,Semi-finished,Sheikh Zayed,9019000.0
+164.0,3,2,13.0,11.0,Semi-finished,Sheikh Zayed,8230000.0
+148.0,2,1,3.0,1.0,Semi-finished,Zamalek,23677000.0
+147.0,3,1,,13.0,Unfinished,Heliopolis,7222000.0
+184.0,3,2,28.0,14.0,Unfinished,Obour,3004000.0
+120.0,2,1,9.0,12.0,Fully-finished,Obour,2668000.0
+98.0,1,1,,11.0,Unfinished,New Cairo,5137000.0
+316.0,6,4,1.0,7.0,Fully-finished,6th October,9851000.0
+111.0,1,1,7.0,3.0,Semi-finished,Maadi,6646000.0
+156.0,2,1,0.0,14.0,Semi-finished,Giza,6013000.0
+68.0,2,2,3.0,7.0,Unfinished,New Cairo,2665000.0
+156.0,3,2,5.0,12.0,Unfinished,Giza,4640000.0
+99.0,2,2,15.0,10.0,Semi-finished,Shorouk,2495000.0
+126.0,3,1,3.0,10.0,Fully-finished,New Cairo,9596000.0
+207.0,4,3,7.0,5.0,Fully-finished,New Cairo,12283000.0
+176.0,3,2,10.0,6.0,Unfinished,Shorouk,4434000.0
+181.0,3,1,1.0,6.0,Unfinished,New Cairo,10240000.0
+53.0,2,1,7.0,9.0,Unfinished,Heliopolis,2417000.0
+251.0,5,3,,10.0,Fully-finished,Giza,9589000.0
+84.0,3,2,6.0,2.0,Unfinished,Nasr City,2871000.0
+234.0,4,2,1.0,3.0,Unfinished,Sheikh Zayed,13875000.0
+206.0,5,3,6.0,0.0,Fully-finished,Sheikh Zayed,12492000.0
+182.0,3,2,1.0,7.0,Fully-finished,New Cairo,14241000.0
+103.0,3,2,5.0,10.0,Fully-finished,Obour,3305000.0
+158.0,4,2,30.0,3.0,Unfinished,Maadi,5468000.0
+124.0,2,1,2.0,10.0,Semi-finished,New Cairo,6770000.0
+152.0,3,2,14.0,0.0,Unfinished,Maadi,7629000.0
+136.0,2,1,2.0,12.0,Fully-finished,Obour,4707000.0
+50.0,1,1,9.0,10.0,Fully-finished,New Cairo,3601000.0
+212.0,4,2,5.0,10.0,Unfinished,Shorouk,5893000.0
+146.0,3,3,20.0,10.0,Fully-finished,6th October,3034000.0
+123.0,2,1,3.0,5.0,Semi-finished,Shorouk,3267000.0
+119.0,2,1,27.0,14.0,Fully-finished,Obour,2050000.0
+170.0,2,1,3.0,11.0,Unfinished,Shorouk,4428000.0
+101.0,2,1,13.0,2.0,Semi-finished,Giza,3350000.0
+50.0,1,1,8.0,13.0,Unfinished,New Cairo,2095000.0
+172.0,3,3,3.0,11.0,Fully-finished,6th October,8472000.0
+179.0,4,2,12.0,4.0,Unfinished,Nasr City,5206000.0
+139.0,3,1,45.0,14.0,Semi-finished,Nasr City,2402000.0
+87.0,2,1,,3.0,Fully-finished,Giza,3368000.0
+155.0,2,1,,9.0,Fully-finished,Obour,4087000.0
+69.0,1,1,2.0,,Fully-finished,6th October,2692000.0
+94.0,2,1,8.0,14.0,Fully-finished,Heliopolis,4819000.0
+109.0,1,1,17.0,8.0,Fully-finished,Sheikh Zayed,5800000.0
+196.0,4,1,37.0,14.0,Fully-finished,Sheikh Zayed,6196000.0
+130.0,2,1,2.0,4.0,Semi-finished,Sheikh Zayed,6620000.0
+125.0,2,2,11.0,12.0,Unfinished,Sheikh Zayed,5329000.0
+258.0,5,4,2.0,3.0,Semi-finished,New Cairo,15279000.0
+169.0,3,1,0.0,14.0,Unfinished,New Cairo,11089000.0
+169.0,3,1,4.0,11.0,Semi-finished,6th October,4899000.0
+130.0,2,1,20.0,9.0,Semi-finished,Sheikh Zayed,5212000.0
+117.0,3,2,3.0,0.0,Unfinished,Giza,3040000.0
+50.0,1,1,2.0,7.0,Fully-finished,Nasr City,2584000.0
+203.0,4,3,7.0,2.0,Fully-finished,Zamalek,27656000.0
+175.0,3,2,,13.0,Semi-finished,New Cairo,11973000.0
+140.0,3,2,3.0,5.0,Fully-finished,New Cairo,11400000.0
+142.0,3,3,0.0,12.0,Semi-finished,Obour,3590000.0
+190.0,4,2,4.0,13.0,Semi-finished,New Cairo,11831000.0
+64.0,2,1,6.0,1.0,Unfinished,Heliopolis,2563000.0
+118.0,2,1,4.0,11.0,Semi-finished,Giza,4134000.0
+88.0,1,1,,4.0,Unfinished,Obour,1873000.0
+247.0,4,2,1.0,1.0,Fully-finished,New Cairo,17565000.0
+198.0,3,3,1.0,3.0,Semi-finished,New Cairo,12957000.0
+50.0,1,1,1.0,8.0,Semi-finished,New Cairo,2537000.0
+67.0,1,1,3.0,12.0,Semi-finished,New Cairo,3976000.0
+143.0,2,1,1.0,10.0,Semi-finished,New Cairo,9892000.0
+124.0,2,2,14.0,3.0,Fully-finished,Nasr City,4788000.0
+77.0,1,1,2.0,4.0,Fully-finished,Giza,3300000.0
+257.0,5,2,1.0,4.0,Fully-finished,Heliopolis,16245000.0
+167.0,3,2,13.0,11.0,Fully-finished,Nasr City,6306000.0
+176.0,3,3,3.0,7.0,Semi-finished,New Cairo,9769000.0
+112.0,2,2,3.0,0.0,Semi-finished,Shorouk,3022000.0
+190.0,4,2,1.0,,Fully-finished,Nasr City,11649000.0
+129.0,2,1,5.0,1.0,Semi-finished,Shorouk,3636000.0
+134.0,3,1,9.0,14.0,Semi-finished,Giza,3765000.0
+184.0,3,2,2.0,7.0,Unfinished,Sheikh Zayed,8364000.0
+60.0,1,1,,7.0,Fully-finished,New Cairo,3541000.0
+238.0,4,3,1.0,11.0,Unfinished,New Cairo,12699000.0
+160.0,2,2,34.0,2.0,Fully-finished,Sheikh Zayed,6490000.0
+220.0,4,2,3.0,0.0,Unfinished,Giza,6189000.0
+91.0,1,1,,4.0,Semi-finished,Sheikh Zayed,3183000.0
+99.0,2,1,2.0,3.0,Unfinished,6th October,2438000.0
+86.0,1,1,37.0,,Semi-finished,Nasr City,1996000.0
+164.0,3,2,4.0,12.0,Semi-finished,New Cairo,10017000.0
+154.0,3,2,8.0,9.0,Fully-finished,Maadi,10014000.0
+124.0,3,2,1.0,13.0,Unfinished,Nasr City,4440000.0
+94.0,1,1,5.0,6.0,Semi-finished,Nasr City,4658000.0
+80.0,1,1,5.0,3.0,Unfinished,Sheikh Zayed,4235000.0
+147.0,3,1,35.0,4.0,Semi-finished,New Cairo,5996000.0
+124.0,3,1,18.0,2.0,Fully-finished,6th October,2719000.0
+112.0,1,1,7.0,13.0,Semi-finished,New Cairo,6256000.0
+235.0,4,2,,9.0,Fully-finished,Giza,6822000.0
+145.0,4,2,0.0,11.0,Semi-finished,New Cairo,10209000.0
+220.0,4,2,32.0,4.0,Semi-finished,New Cairo,9273000.0
+121.0,1,1,8.0,10.0,Fully-finished,Heliopolis,7147000.0
+163.0,3,2,18.0,4.0,Unfinished,Heliopolis,5330000.0
+147.0,1,1,7.0,6.0,Fully-finished,Heliopolis,7852000.0
+57.0,1,1,25.0,9.0,Semi-finished,Sheikh Zayed,2235000.0
+229.0,5,3,13.0,,Semi-finished,Obour,5371000.0
+143.0,2,1,24.0,8.0,Fully-finished,Heliopolis,6235000.0
+191.0,3,2,12.0,10.0,Semi-finished,Heliopolis,9098000.0
+109.0,2,2,8.0,8.0,Fully-finished,Sheikh Zayed,6537000.0
+141.0,2,1,,6.0,Fully-finished,New Cairo,8804000.0
+102.0,1,1,13.0,13.0,Semi-finished,Nasr City,3701000.0
+218.0,4,2,13.0,14.0,Semi-finished,New Cairo,12475000.0
+167.0,3,2,23.0,4.0,Fully-finished,Nasr City,5495000.0
+170.0,3,1,18.0,,Unfinished,New Cairo,7070000.0
+225.0,3,3,23.0,6.0,Fully-finished,Obour,4607000.0
+214.0,4,3,3.0,11.0,Unfinished,Heliopolis,9630000.0
+192.0,3,1,31.0,7.0,Unfinished,Giza,3156000.0
+72.0,2,1,6.0,11.0,Semi-finished,Heliopolis,3816000.0
+112.0,2,2,2.0,13.0,Fully-finished,New Cairo,7519000.0
+95.0,2,1,2.0,6.0,Fully-finished,Shorouk,3528000.0
+190.0,3,1,6.0,10.0,Fully-finished,Nasr City,8490000.0
+159.0,3,1,2.0,,Semi-finished,6th October,5615000.0
+74.0,1,1,4.0,11.0,Semi-finished,Sheikh Zayed,4288000.0
+140.0,2,2,21.0,2.0,Unfinished,Nasr City,3941000.0
+68.0,2,2,2.0,10.0,Semi-finished,Shorouk,1874000.0
+147.0,2,2,9.0,8.0,Semi-finished,Nasr City,5672000.0
+59.0,2,1,7.0,6.0,Semi-finished,Sheikh Zayed,3224000.0
+179.0,4,3,1.0,5.0,Unfinished,Nasr City,5602000.0
+171.0,3,1,,10.0,Unfinished,Nasr City,7391000.0
+255.0,4,1,11.0,5.0,Fully-finished,Obour,8405000.0
+197.0,2,1,15.0,0.0,Unfinished,Sheikh Zayed,8636000.0
+127.0,3,1,7.0,14.0,Fully-finished,Sheikh Zayed,8443000.0
+195.0,4,2,,6.0,Semi-finished,Shorouk,5673000.0
+73.0,1,1,20.0,2.0,Unfinished,Heliopolis,2335000.0
+97.0,2,1,,3.0,Fully-finished,6th October,2621000.0
+168.0,3,2,2.0,12.0,Semi-finished,Sheikh Zayed,10974000.0
+50.0,1,1,4.0,4.0,Fully-finished,New Cairo,2957000.0
+148.0,3,1,,4.0,Semi-finished,6th October,3624000.0
+94.0,1,1,7.0,7.0,Semi-finished,New Cairo,5042000.0
+156.0,3,1,10.0,0.0,Fully-finished,New Cairo,10372000.0
+91.0,2,2,6.0,8.0,Semi-finished,Nasr City,3120000.0
+173.0,3,2,,0.0,Semi-finished,6th October,4693000.0
+151.0,3,1,7.0,,Semi-finished,Giza,4681000.0
+227.0,5,3,3.0,6.0,Semi-finished,Maadi,13541000.0
+150.0,3,2,23.0,3.0,Unfinished,New Cairo,4225000.0
+108.0,1,1,1.0,6.0,Fully-finished,Obour,2785000.0
+136.0,2,1,5.0,2.0,Semi-finished,New Cairo,8145000.0
+76.0,2,1,8.0,4.0,Fully-finished,New Cairo,5066000.0
+172.0,2,1,19.0,1.0,Semi-finished,Maadi,8730000.0
+182.0,3,2,6.0,10.0,Semi-finished,Heliopolis,10210000.0
+286.0,5,3,0.0,14.0,Semi-finished,Giza,9922000.0
+116.0,3,2,18.0,7.0,Fully-finished,6th October,2920000.0
+135.0,2,1,13.0,1.0,Fully-finished,6th October,4178000.0
+118.0,2,2,6.0,1.0,Semi-finished,New Cairo,6572000.0
+162.0,3,2,7.0,12.0,Semi-finished,Sheikh Zayed,9591000.0
+171.0,3,2,4.0,5.0,Fully-finished,Heliopolis,11079000.0
+147.0,3,2,23.0,4.0,Unfinished,New Cairo,6494000.0
+210.0,4,3,1.0,1.0,Semi-finished,Maadi,13553000.0
+116.0,2,1,10.0,9.0,Fully-finished,Maadi,8714000.0
+204.0,4,4,7.0,0.0,Semi-finished,New Cairo,15224000.0
+180.0,3,2,9.0,13.0,Fully-finished,Nasr City,7792000.0
+149.0,3,2,10.0,3.0,Fully-finished,6th October,5059000.0
+133.0,3,2,17.0,1.0,Unfinished,New Cairo,4939000.0
+283.0,5,3,1.0,10.0,Semi-finished,Heliopolis,18510000.0
+105.0,2,1,17.0,5.0,Semi-finished,6th October,2867000.0
+166.0,3,2,4.0,10.0,Fully-finished,6th October,5707000.0
+109.0,2,1,17.0,0.0,Semi-finished,Shorouk,2542000.0
+248.0,4,3,4.0,12.0,Semi-finished,Sheikh Zayed,14793000.0
+199.0,3,2,11.0,4.0,Semi-finished,Shorouk,5319000.0
+113.0,3,2,2.0,11.0,Unfinished,Maadi,7296000.0
+178.0,4,2,,14.0,Unfinished,Sheikh Zayed,6439000.0
+164.0,2,1,12.0,8.0,Unfinished,New Cairo,7506000.0
+122.0,2,2,0.0,5.0,Unfinished,Heliopolis,6717000.0
+192.0,2,1,1.0,4.0,Unfinished,Sheikh Zayed,11210000.0
+171.0,3,2,3.0,10.0,Fully-finished,Maadi,12326000.0
+162.0,3,2,8.0,0.0,Fully-finished,6th October,5323000.0
+148.0,3,2,4.0,2.0,Unfinished,Maadi,6678000.0
+174.0,3,2,1.0,9.0,Semi-finished,Maadi,12843000.0
+163.0,1,1,,0.0,Unfinished,New Cairo,8983000.0
+153.0,3,1,8.0,4.0,Semi-finished,Sheikh Zayed,7510000.0
+115.0,2,2,17.0,9.0,Fully-finished,Maadi,6887000.0
+243.0,5,3,3.0,3.0,Semi-finished,Sheikh Zayed,13617000.0
+92.0,2,2,8.0,13.0,Unfinished,New Cairo,4345000.0
+174.0,3,2,22.0,14.0,Semi-finished,6th October,4073000.0
+132.0,2,1,21.0,0.0,Fully-finished,Giza,3282000.0
+247.0,4,3,1.0,2.0,Unfinished,Heliopolis,12084000.0
+100.0,2,1,16.0,13.0,Fully-finished,Nasr City,3284000.0
+110.0,1,1,,0.0,Semi-finished,Shorouk,3363000.0
+97.0,1,1,2.0,7.0,Unfinished,Obour,2170000.0
+168.0,3,2,0.0,14.0,Semi-finished,Nasr City,6928000.0
+74.0,2,1,23.0,8.0,Fully-finished,Giza,1975000.0
+124.0,2,1,,4.0,Semi-finished,Giza,3980000.0
+50.0,1,1,6.0,0.0,Fully-finished,6th October,1842000.0
+163.0,3,3,10.0,5.0,Fully-finished,Heliopolis,8672000.0
+122.0,1,1,0.0,8.0,Unfinished,New Cairo,7515000.0
+68.0,2,1,7.0,1.0,Unfinished,Zamalek,6520000.0
+210.0,3,2,2.0,7.0,Semi-finished,Heliopolis,12999000.0
+78.0,1,1,5.0,6.0,Fully-finished,Heliopolis,5163000.0
+194.0,3,2,6.0,4.0,Fully-finished,Sheikh Zayed,13757000.0
+111.0,2,2,1.0,14.0,Semi-finished,Nasr City,5556000.0
+238.0,4,3,18.0,13.0,Fully-finished,Nasr City,9224000.0
+191.0,3,2,28.0,10.0,Semi-finished,Shorouk,4220000.0
+95.0,1,1,2.0,8.0,Fully-finished,New Cairo,8289000.0
+100.0,1,1,13.0,7.0,Fully-finished,New Cairo,5139000.0
+183.0,3,2,,1.0,Unfinished,6th October,4523000.0
+136.0,3,2,1.0,4.0,Unfinished,Shorouk,3014000.0
+141.0,2,1,14.0,0.0,Unfinished,Obour,2770000.0
+220.0,4,3,11.0,5.0,Fully-finished,Giza,6398000.0
+109.0,2,1,32.0,7.0,Semi-finished,Giza,1733000.0
+155.0,3,1,1.0,9.0,Fully-finished,Maadi,10682000.0
+203.0,4,1,3.0,5.0,Semi-finished,Sheikh Zayed,9268000.0
+195.0,4,2,10.0,3.0,Semi-finished,Maadi,11616000.0
+141.0,2,1,4.0,10.0,Fully-finished,Nasr City,5701000.0
+134.0,3,1,12.0,2.0,Semi-finished,Giza,3052000.0
+54.0,1,1,3.0,1.0,Fully-finished,Sheikh Zayed,3276000.0
+92.0,1,1,3.0,10.0,Semi-finished,Nasr City,3660000.0
+168.0,3,2,,8.0,Unfinished,Maadi,6673000.0
+142.0,3,2,3.0,13.0,Unfinished,New Cairo,7176000.0
+154.0,3,1,,11.0,Unfinished,New Cairo,7893000.0
+207.0,4,3,2.0,13.0,Fully-finished,New Cairo,15038000.0
+85.0,2,2,3.0,9.0,Semi-finished,Giza,2726000.0
+137.0,2,1,2.0,12.0,Semi-finished,Sheikh Zayed,9002000.0
+160.0,3,1,11.0,2.0,Unfinished,Shorouk,4525000.0
+111.0,2,1,16.0,7.0,Fully-finished,6th October,3044000.0
+229.0,5,2,3.0,14.0,Fully-finished,New Cairo,14443000.0
+200.0,3,2,3.0,11.0,Fully-finished,New Cairo,14294000.0
+166.0,3,2,12.0,6.0,Fully-finished,Shorouk,4946000.0
+249.0,4,3,17.0,13.0,Unfinished,Maadi,11552000.0
+68.0,2,1,7.0,4.0,Unfinished,Giza,1932000.0
+150.0,3,2,3.0,0.0,Semi-finished,New Cairo,11861000.0
+170.0,3,3,4.0,11.0,Semi-finished,Nasr City,5662000.0
+100.0,3,1,23.0,6.0,Fully-finished,Shorouk,2176000.0
+167.0,3,2,2.0,0.0,Fully-finished,New Cairo,14468000.0
+89.0,1,1,2.0,3.0,Unfinished,Maadi,4700000.0
+188.0,3,1,16.0,1.0,Fully-finished,Obour,4613000.0
+208.0,3,2,4.0,14.0,Unfinished,Maadi,12990000.0
+165.0,3,1,26.0,12.0,Fully-finished,Sheikh Zayed,8292000.0
+50.0,1,1,29.0,13.0,Semi-finished,Sheikh Zayed,2120000.0
+97.0,1,1,2.0,2.0,Fully-finished,Maadi,7472000.0
+181.0,3,2,13.0,12.0,Unfinished,6th October,3470000.0
+151.0,4,2,1.0,8.0,Fully-finished,6th October,5326000.0
+50.0,1,1,10.0,4.0,Fully-finished,Sheikh Zayed,3525000.0
+218.0,4,3,17.0,10.0,Semi-finished,Shorouk,4344000.0
+158.0,3,1,6.0,14.0,Semi-finished,New Cairo,9847000.0
+105.0,2,1,3.0,6.0,Fully-finished,Zamalek,11902000.0
+205.0,4,2,1.0,,Semi-finished,Nasr City,7262000.0
+113.0,2,1,5.0,12.0,Semi-finished,Obour,2966000.0
+112.0,2,1,2.0,2.0,Semi-finished,Zamalek,14919000.0
+170.0,3,2,8.0,2.0,Fully-finished,New Cairo,10594000.0
+248.0,5,3,6.0,9.0,Fully-finished,Heliopolis,13951000.0
+239.0,4,2,14.0,11.0,Unfinished,Shorouk,4100000.0
+170.0,3,2,11.0,11.0,Fully-finished,New Cairo,11684000.0
+175.0,4,2,9.0,13.0,Unfinished,Sheikh Zayed,7663000.0
+194.0,3,2,4.0,13.0,Unfinished,6th October,4505000.0
+81.0,2,1,24.0,1.0,Fully-finished,Sheikh Zayed,3452000.0
+185.0,4,2,17.0,,Unfinished,New Cairo,8446000.0
+110.0,2,2,18.0,10.0,Unfinished,New Cairo,4467000.0
+168.0,3,1,1.0,5.0,Semi-finished,Sheikh Zayed,9858000.0
+137.0,2,2,0.0,10.0,Fully-finished,Heliopolis,9180000.0
+178.0,3,1,,6.0,Unfinished,Shorouk,3581000.0
+156.0,2,1,4.0,6.0,Semi-finished,Nasr City,6204000.0
+50.0,1,1,4.0,0.0,Unfinished,6th October,1381000.0
+160.0,3,3,1.0,9.0,Semi-finished,Obour,4768000.0
+185.0,4,2,11.0,12.0,Semi-finished,Sheikh Zayed,10104000.0
+175.0,3,2,21.0,12.0,Unfinished,Sheikh Zayed,5891000.0
+144.0,1,1,43.0,5.0,Fully-finished,Giza,2924000.0
+240.0,5,3,38.0,10.0,Fully-finished,Maadi,10679000.0
+167.0,3,2,20.0,2.0,Fully-finished,6th October,4099000.0
+174.0,3,2,2.0,9.0,Fully-finished,6th October,6236000.0
+207.0,4,2,3.0,6.0,Fully-finished,New Cairo,16405000.0
+170.0,3,2,1.0,13.0,Fully-finished,Heliopolis,13251000.0
+101.0,2,2,6.0,10.0,Semi-finished,New Cairo,4742000.0
+50.0,1,1,16.0,1.0,Fully-finished,New Cairo,3221000.0
+124.0,3,2,0.0,13.0,Semi-finished,Heliopolis,8157000.0
+192.0,3,2,40.0,10.0,Semi-finished,Maadi,6733000.0
+131.0,3,2,,3.0,Semi-finished,6th October,4099000.0
+194.0,4,3,2.0,4.0,Semi-finished,Giza,7110000.0
+158.0,3,2,10.0,2.0,Semi-finished,Shorouk,3735000.0
+221.0,3,3,,4.0,Fully-finished,Maadi,15606000.0
+134.0,3,2,20.0,14.0,Semi-finished,Maadi,5431000.0
+176.0,3,2,12.0,13.0,Semi-finished,Maadi,8066000.0
+178.0,4,2,0.0,8.0,Unfinished,New Cairo,13808000.0
+233.0,4,2,19.0,5.0,Fully-finished,Giza,7019000.0
+56.0,1,1,13.0,5.0,Semi-finished,Sheikh Zayed,2561000.0
+125.0,3,2,9.0,14.0,Semi-finished,New Cairo,6945000.0
+197.0,3,1,0.0,2.0,Fully-finished,Shorouk,6312000.0
+235.0,5,3,12.0,11.0,Fully-finished,Sheikh Zayed,13108000.0
+163.0,3,2,7.0,14.0,Semi-finished,Zamalek,21006000.0
+134.0,2,1,10.0,12.0,Fully-finished,New Cairo,8249000.0
+192.0,3,1,17.0,10.0,Unfinished,Nasr City,4915000.0
+198.0,3,1,15.0,13.0,Fully-finished,6th October,6247000.0
+130.0,2,1,12.0,3.0,Semi-finished,New Cairo,6819000.0
+168.0,3,2,9.0,14.0,Fully-finished,Giza,6295000.0
+215.0,4,3,5.0,1.0,Unfinished,Shorouk,5879000.0
+254.0,5,3,14.0,0.0,Fully-finished,Shorouk,7022000.0
+191.0,4,3,6.0,2.0,Semi-finished,New Cairo,11072000.0
+152.0,2,1,13.0,9.0,Semi-finished,New Cairo,9385000.0
+147.0,3,2,15.0,3.0,Fully-finished,Shorouk,3560000.0
+181.0,3,2,4.0,9.0,Fully-finished,Maadi,10962000.0
+144.0,2,1,8.0,1.0,Semi-finished,Nasr City,5531000.0
+160.0,3,2,6.0,10.0,Fully-finished,6th October,5214000.0
+92.0,2,2,7.0,3.0,Unfinished,New Cairo,3991000.0
+221.0,3,2,1.0,7.0,Semi-finished,6th October,8211000.0
+87.0,3,2,25.0,1.0,Unfinished,Giza,1649000.0
+126.0,2,1,,14.0,Semi-finished,6th October,2879000.0
+155.0,3,2,1.0,5.0,Fully-finished,Sheikh Zayed,13251000.0
+260.0,5,2,5.0,9.0,Unfinished,Giza,6360000.0
+127.0,3,2,8.0,7.0,Fully-finished,Heliopolis,7209000.0
+113.0,2,1,7.0,8.0,Semi-finished,6th October,2609000.0
+120.0,1,1,22.0,6.0,Fully-finished,Shorouk,2940000.0
+241.0,4,3,,1.0,Unfinished,6th October,4387000.0
+50.0,2,1,22.0,12.0,Fully-finished,Maadi,2840000.0
+95.0,2,1,25.0,9.0,Fully-finished,New Cairo,4499000.0
+300.0,5,4,8.0,3.0,Semi-finished,New Cairo,20818000.0
+182.0,4,3,3.0,1.0,Semi-finished,Heliopolis,9364000.0
+89.0,2,1,3.0,13.0,Fully-finished,Heliopolis,4506000.0
+148.0,3,2,16.0,4.0,Fully-finished,Nasr City,5640000.0
+154.0,3,2,3.0,13.0,Unfinished,Sheikh Zayed,7502000.0
+197.0,4,3,,11.0,Fully-finished,6th October,5576000.0
+251.0,4,2,6.0,14.0,Fully-finished,Giza,8478000.0
+171.0,3,3,25.0,9.0,Fully-finished,Maadi,8210000.0
+120.0,2,2,3.0,,Semi-finished,6th October,4460000.0
+193.0,3,2,10.0,0.0,Semi-finished,Nasr City,7426000.0
+112.0,2,1,5.0,3.0,Fully-finished,Heliopolis,6295000.0
+93.0,2,2,7.0,6.0,Semi-finished,New Cairo,5578000.0
+53.0,1,1,7.0,,Semi-finished,6th October,1166000.0
+64.0,1,1,8.0,13.0,Fully-finished,Obour,1518000.0
+101.0,2,1,6.0,2.0,Unfinished,6th October,2680000.0
+85.0,1,2,10.0,9.0,Semi-finished,Giza,2550000.0
+167.0,4,2,4.0,1.0,Fully-finished,Obour,4366000.0
+84.0,2,1,1.0,7.0,Fully-finished,Sheikh Zayed,5508000.0
+50.0,2,1,15.0,1.0,Fully-finished,Nasr City,1836000.0
+93.0,2,2,2.0,5.0,Fully-finished,Heliopolis,5817000.0
+124.0,2,2,6.0,9.0,Semi-finished,Obour,3236000.0
+117.0,2,2,,11.0,Semi-finished,New Cairo,7669000.0
+234.0,4,3,28.0,12.0,Unfinished,Sheikh Zayed,8195000.0
+116.0,3,2,45.0,7.0,Fully-finished,Giza,2615000.0
+198.0,3,1,24.0,3.0,Unfinished,Maadi,8544000.0
+149.0,2,1,10.0,13.0,Semi-finished,6th October,5095000.0
+148.0,3,2,2.0,14.0,Semi-finished,Sheikh Zayed,7904000.0
+104.0,3,2,29.0,14.0,Unfinished,Obour,1170000.0
+147.0,2,1,2.0,11.0,Semi-finished,Giza,4961000.0
+108.0,3,1,12.0,11.0,Fully-finished,Maadi,6682000.0
+159.0,3,2,5.0,1.0,Unfinished,6th October,5005000.0
+137.0,2,1,,8.0,Fully-finished,Maadi,9358000.0
+98.0,1,1,7.0,6.0,Fully-finished,Nasr City,4142000.0
+205.0,3,2,5.0,3.0,Unfinished,Nasr City,7445000.0
+173.0,3,2,0.0,1.0,Fully-finished,Shorouk,6212000.0
+125.0,2,1,6.0,3.0,Semi-finished,Zamalek,15239000.0
+158.0,3,2,11.0,13.0,Unfinished,New Cairo,7897000.0
+145.0,2,2,7.0,13.0,Semi-finished,6th October,4886000.0
+102.0,1,1,2.0,11.0,Fully-finished,Nasr City,5780000.0
+154.0,3,3,8.0,1.0,Fully-finished,Heliopolis,8830000.0
+116.0,2,1,5.0,10.0,Unfinished,New Cairo,5476000.0
+98.0,2,1,6.0,1.0,Fully-finished,Sheikh Zayed,6970000.0
+61.0,1,1,14.0,10.0,Fully-finished,Shorouk,1440000.0
+130.0,3,1,4.0,0.0,Fully-finished,Zamalek,23896000.0
+181.0,3,2,3.0,4.0,Semi-finished,Sheikh Zayed,12001000.0
+112.0,2,1,7.0,1.0,Fully-finished,Giza,4694000.0
+289.0,5,3,5.0,14.0,Fully-finished,New Cairo,22845000.0
+199.0,4,2,1.0,8.0,Unfinished,6th October,4548000.0
+222.0,4,2,4.0,13.0,Fully-finished,Maadi,14984000.0
+194.0,3,2,24.0,0.0,Semi-finished,Shorouk,3994000.0
+252.0,5,4,19.0,11.0,Fully-finished,6th October,6735000.0
+107.0,3,2,34.0,7.0,Fully-finished,Giza,2297000.0
+50.0,1,1,10.0,7.0,Semi-finished,New Cairo,2797000.0
+125.0,3,2,32.0,13.0,Unfinished,Heliopolis,3474000.0
+181.0,4,2,5.0,0.0,Fully-finished,6th October,5448000.0
+158.0,3,2,9.0,14.0,Fully-finished,Maadi,12113000.0
+165.0,3,2,23.0,0.0,Fully-finished,New Cairo,8656000.0
+223.0,3,1,13.0,5.0,Fully-finished,Zamalek,28446000.0
+171.0,3,2,5.0,2.0,Unfinished,Obour,3893000.0
+194.0,3,2,11.0,7.0,Semi-finished,6th October,5448000.0
+98.0,2,2,3.0,8.0,Fully-finished,Nasr City,5377000.0
+90.0,1,1,6.0,9.0,Semi-finished,6th October,2678000.0
+239.0,4,2,3.0,11.0,Fully-finished,Heliopolis,18102000.0
+156.0,3,3,,11.0,Semi-finished,Heliopolis,6189000.0
+116.0,2,1,3.0,14.0,Unfinished,Sheikh Zayed,6014000.0
+116.0,1,1,11.0,6.0,Fully-finished,Nasr City,4421000.0
+114.0,2,1,16.0,,Fully-finished,New Cairo,5646000.0
+111.0,1,1,3.0,2.0,Fully-finished,Giza,4822000.0
+79.0,2,1,16.0,4.0,Semi-finished,Shorouk,1951000.0
+67.0,1,1,10.0,9.0,Fully-finished,Sheikh Zayed,2935000.0
+139.0,3,1,13.0,0.0,Semi-finished,Nasr City,4947000.0
+117.0,2,1,34.0,14.0,Fully-finished,New Cairo,5114000.0
+211.0,4,3,15.0,14.0,Fully-finished,Obour,4647000.0
+166.0,3,1,7.0,2.0,Semi-finished,Giza,4623000.0
+165.0,2,2,10.0,11.0,Fully-finished,Giza,4782000.0
+109.0,2,2,5.0,8.0,Semi-finished,Maadi,6579000.0
+143.0,3,2,20.0,7.0,Semi-finished,New Cairo,6413000.0
+170.0,4,3,8.0,11.0,Fully-finished,New Cairo,12633000.0
+189.0,3,2,13.0,8.0,Unfinished,New Cairo,9080000.0
+145.0,3,2,45.0,4.0,Fully-finished,New Cairo,4283000.0
+209.0,4,3,4.0,8.0,Semi-finished,New Cairo,13552000.0
+150.0,3,3,,2.0,Unfinished,Obour,2699000.0
+194.0,3,1,14.0,3.0,Fully-finished,New Cairo,10123000.0
+123.0,2,1,9.0,14.0,Unfinished,New Cairo,4936000.0
+50.0,1,1,12.0,2.0,Fully-finished,Shorouk,1455000.0
+165.0,3,2,,8.0,Semi-finished,Nasr City,5464000.0
+190.0,4,3,31.0,4.0,Semi-finished,6th October,3931000.0
+182.0,3,2,3.0,6.0,Unfinished,Nasr City,6023000.0
+173.0,4,1,5.0,3.0,Unfinished,Giza,4997000.0
+131.0,2,1,0.0,8.0,Unfinished,Nasr City,4162000.0
+106.0,2,1,3.0,8.0,Unfinished,Heliopolis,4419000.0
+180.0,3,2,8.0,9.0,Semi-finished,6th October,5301000.0
+173.0,3,2,12.0,4.0,Semi-finished,Sheikh Zayed,8552000.0
+119.0,3,2,10.0,8.0,Semi-finished,Sheikh Zayed,4863000.0
+211.0,5,4,1.0,10.0,Unfinished,Heliopolis,9625000.0
+101.0,1,1,0.0,10.0,Unfinished,New Cairo,5476000.0
+118.0,2,1,22.0,8.0,Unfinished,6th October,2586000.0
+240.0,4,2,5.0,4.0,Unfinished,Maadi,12257000.0
+198.0,4,3,4.0,7.0,Semi-finished,New Cairo,12612000.0
+130.0,3,2,3.0,8.0,Unfinished,Maadi,7746000.0
+166.0,3,1,4.0,14.0,Semi-finished,Shorouk,4645000.0
+159.0,2,1,4.0,5.0,Fully-finished,Maadi,12100000.0
+50.0,1,1,,4.0,Semi-finished,6th October,1073000.0
+100.0,2,2,4.0,11.0,Unfinished,Shorouk,2330000.0
+147.0,3,2,10.0,9.0,Fully-finished,New Cairo,11178000.0
+130.0,1,1,5.0,6.0,Semi-finished,6th October,4666000.0
+164.0,3,1,10.0,0.0,Unfinished,Maadi,8946000.0
+212.0,5,3,13.0,10.0,Fully-finished,New Cairo,15064000.0
+132.0,2,1,17.0,11.0,Fully-finished,6th October,2998000.0
+92.0,2,1,28.0,13.0,Fully-finished,Giza,2011000.0
+168.0,3,1,15.0,7.0,Fully-finished,Maadi,9883000.0
+132.0,2,1,,7.0,Semi-finished,Nasr City,5118000.0
+141.0,2,1,2.0,3.0,Fully-finished,Maadi,10244000.0
+134.0,2,1,4.0,6.0,Semi-finished,Nasr City,5754000.0
+273.0,4,2,1.0,0.0,Fully-finished,Nasr City,13981000.0
+50.0,1,2,,7.0,Semi-finished,Nasr City,2112000.0
+129.0,3,3,9.0,10.0,Semi-finished,Nasr City,4756000.0
+150.0,2,1,2.0,11.0,Unfinished,New Cairo,7211000.0
+107.0,2,1,5.0,9.0,Semi-finished,6th October,2318000.0
+199.0,3,1,10.0,12.0,Semi-finished,Nasr City,8377000.0
+195.0,4,2,10.0,9.0,Fully-finished,6th October,5969000.0
+147.0,3,1,1.0,11.0,Unfinished,New Cairo,6636000.0
+135.0,2,1,0.0,6.0,Fully-finished,Sheikh Zayed,9688000.0
+144.0,3,2,3.0,9.0,Unfinished,Sheikh Zayed,7583000.0
+144.0,2,1,26.0,,Semi-finished,New Cairo,6444000.0
+146.0,3,2,0.0,8.0,Semi-finished,New Cairo,11013000.0
+140.0,1,1,1.0,8.0,Semi-finished,Sheikh Zayed,7287000.0
+164.0,3,2,5.0,11.0,Semi-finished,6th October,4554000.0
+191.0,4,2,2.0,3.0,Unfinished,New Cairo,10226000.0
+82.0,2,1,3.0,4.0,Unfinished,Shorouk,2242000.0
+92.0,1,1,5.0,7.0,Fully-finished,Nasr City,3166000.0
+54.0,1,1,32.0,9.0,Unfinished,6th October,867000.0
+198.0,3,2,11.0,7.0,Fully-finished,Heliopolis,12248000.0
+164.0,3,1,0.0,2.0,Fully-finished,Heliopolis,11835000.0
+178.0,2,1,5.0,12.0,Unfinished,Nasr City,6718000.0
+71.0,1,1,8.0,8.0,Fully-finished,Giza,2803000.0
+248.0,5,4,3.0,6.0,Fully-finished,Heliopolis,11720000.0
+117.0,2,1,26.0,13.0,Fully-finished,Heliopolis,5825000.0
+159.0,3,2,11.0,6.0,Fully-finished,Nasr City,6777000.0
+197.0,4,3,2.0,2.0,Semi-finished,6th October,7493000.0
+96.0,1,1,0.0,14.0,Fully-finished,New Cairo,6209000.0
+120.0,1,1,4.0,5.0,Unfinished,Heliopolis,4452000.0
+160.0,3,2,15.0,13.0,Unfinished,Heliopolis,7712000.0
+307.0,5,3,8.0,7.0,Fully-finished,Giza,10320000.0
+167.0,3,2,1.0,3.0,Semi-finished,Heliopolis,8970000.0
+238.0,5,2,,,Fully-finished,Heliopolis,10701000.0
+216.0,5,3,1.0,13.0,Semi-finished,Obour,6313000.0
+170.0,3,2,7.0,14.0,Semi-finished,Sheikh Zayed,10294000.0
+96.0,2,1,8.0,2.0,Fully-finished,New Cairo,6210000.0
+208.0,3,2,26.0,14.0,Unfinished,New Cairo,6772000.0
+68.0,1,1,3.0,12.0,Unfinished,New Cairo,3910000.0
+238.0,4,3,9.0,9.0,Fully-finished,Zamalek,38070000.0
+161.0,4,3,3.0,2.0,Fully-finished,Sheikh Zayed,8478000.0
+50.0,1,1,8.0,8.0,Fully-finished,6th October,1896000.0
+131.0,2,2,0.0,6.0,Unfinished,6th October,2844000.0
+186.0,4,2,9.0,1.0,Fully-finished,Zamalek,29409000.0
+137.0,2,1,0.0,14.0,Fully-finished,Nasr City,6277000.0
+189.0,3,2,5.0,9.0,Fully-finished,New Cairo,14554000.0
+103.0,3,2,2.0,1.0,Unfinished,Giza,3216000.0
+78.0,1,1,16.0,5.0,Semi-finished,New Cairo,3659000.0
+146.0,3,2,2.0,12.0,Semi-finished,Nasr City,6420000.0
+152.0,3,2,3.0,6.0,Semi-finished,Maadi,9855000.0
+131.0,3,1,8.0,,Unfinished,Nasr City,4612000.0
+218.0,4,3,7.0,2.0,Semi-finished,Sheikh Zayed,15046000.0
+103.0,2,2,8.0,1.0,Fully-finished,6th October,2841000.0
+167.0,3,1,2.0,14.0,Semi-finished,New Cairo,7204000.0
+154.0,2,2,14.0,14.0,Semi-finished,Giza,4107000.0
+64.0,2,1,15.0,1.0,Semi-finished,Heliopolis,2469000.0
+77.0,1,1,5.0,8.0,Fully-finished,6th October,2527000.0
+151.0,3,3,8.0,10.0,Semi-finished,Shorouk,3697000.0
+259.0,5,3,24.0,13.0,Semi-finished,Obour,5101000.0
+182.0,3,2,9.0,8.0,Fully-finished,New Cairo,10137000.0
+55.0,1,1,6.0,13.0,Fully-finished,Maadi,4002000.0
+50.0,1,1,4.0,1.0,Semi-finished,Maadi,3219000.0
+190.0,3,2,9.0,0.0,Fully-finished,Maadi,13280000.0
+145.0,2,1,9.0,6.0,Fully-finished,Nasr City,6428000.0
+213.0,4,3,23.0,3.0,Unfinished,Obour,3698000.0
+102.0,1,1,1.0,11.0,Fully-finished,Obour,3010000.0
+169.0,3,2,3.0,5.0,Unfinished,Heliopolis,7753000.0
+197.0,3,1,3.0,6.0,Fully-finished,Nasr City,9848000.0
+125.0,3,1,1.0,8.0,Fully-finished,Shorouk,4694000.0
+127.0,2,2,29.0,14.0,Fully-finished,Giza,3485000.0
+151.0,3,2,18.0,1.0,Fully-finished,New Cairo,6637000.0
+180.0,4,2,20.0,8.0,Unfinished,Heliopolis,6289000.0
+149.0,3,2,10.0,5.0,Semi-finished,Shorouk,3379000.0
+204.0,3,2,9.0,0.0,Fully-finished,Maadi,14725000.0
+125.0,2,1,,12.0,Unfinished,Sheikh Zayed,5708000.0
+77.0,2,1,5.0,13.0,Unfinished,Obour,1526000.0
+259.0,4,2,2.0,2.0,Fully-finished,Obour,7011000.0
+117.0,2,1,10.0,11.0,Semi-finished,Giza,3701000.0
+119.0,2,1,8.0,10.0,Unfinished,6th October,2944000.0
+146.0,3,2,22.0,10.0,Semi-finished,Maadi,8113000.0
+154.0,3,2,3.0,6.0,Semi-finished,Maadi,12488000.0
+129.0,2,1,1.0,4.0,Fully-finished,Nasr City,6937000.0
+149.0,2,1,22.0,1.0,Semi-finished,Nasr City,4285000.0
+148.0,3,3,4.0,0.0,Semi-finished,Heliopolis,9683000.0
+160.0,3,3,15.0,2.0,Fully-finished,Nasr City,6253000.0
+50.0,1,1,8.0,7.0,Semi-finished,Sheikh Zayed,2312000.0
+253.0,5,3,6.0,2.0,Fully-finished,6th October,8252000.0
+142.0,2,1,5.0,10.0,Semi-finished,Maadi,8192000.0
+182.0,4,3,35.0,9.0,Semi-finished,Maadi,6878000.0
+74.0,2,1,16.0,5.0,Semi-finished,New Cairo,3679000.0
+124.0,2,1,12.0,1.0,Fully-finished,New Cairo,6170000.0
+113.0,3,3,4.0,7.0,Fully-finished,Shorouk,3600000.0
+231.0,4,2,6.0,12.0,Semi-finished,Sheikh Zayed,12995000.0
+118.0,3,2,,5.0,Unfinished,New Cairo,6763000.0
+192.0,3,2,33.0,12.0,Semi-finished,6th October,3589000.0
+114.0,2,1,29.0,4.0,Semi-finished,Nasr City,2898000.0
+125.0,3,2,10.0,1.0,Unfinished,Zamalek,11043000.0
+136.0,2,1,26.0,9.0,Fully-finished,Maadi,6079000.0
+221.0,5,4,3.0,13.0,Fully-finished,New Cairo,16572000.0
+50.0,1,1,11.0,13.0,Semi-finished,Nasr City,1783000.0
+78.0,2,1,11.0,14.0,Semi-finished,Maadi,4412000.0
+50.0,2,1,,1.0,Unfinished,New Cairo,2133000.0
+90.0,2,1,4.0,0.0,Semi-finished,New Cairo,5045000.0
+105.0,2,1,18.0,8.0,Semi-finished,Nasr City,3835000.0
+61.0,2,1,16.0,14.0,Fully-finished,Zamalek,7789000.0
+110.0,1,1,5.0,14.0,Semi-finished,Shorouk,3005000.0
+50.0,1,1,2.0,4.0,Unfinished,New Cairo,2313000.0
+94.0,2,2,4.0,5.0,Unfinished,Nasr City,2969000.0
+216.0,4,3,19.0,9.0,Unfinished,Sheikh Zayed,8346000.0
+172.0,3,1,13.0,13.0,Fully-finished,Sheikh Zayed,9749000.0
+160.0,3,2,3.0,2.0,Fully-finished,New Cairo,12186000.0
+95.0,1,1,10.0,14.0,Fully-finished,Shorouk,2925000.0
+66.0,1,1,1.0,12.0,Fully-finished,Giza,2481000.0
+87.0,1,1,11.0,1.0,Unfinished,Zamalek,8024000.0
+148.0,3,1,4.0,12.0,Fully-finished,New Cairo,13339000.0
+198.0,4,2,11.0,9.0,Fully-finished,Giza,6428000.0
+200.0,4,2,11.0,14.0,Unfinished,Nasr City,5418000.0
+185.0,4,3,1.0,3.0,Semi-finished,New Cairo,9863000.0
+109.0,1,1,13.0,14.0,Fully-finished,New Cairo,6188000.0
+151.0,3,2,6.0,0.0,Fully-finished,Nasr City,7383000.0
+132.0,3,2,38.0,1.0,Unfinished,6th October,1784000.0
+139.0,3,3,10.0,6.0,Fully-finished,Nasr City,6965000.0
+262.0,6,4,7.0,9.0,Fully-finished,Obour,7410000.0
+53.0,1,1,3.0,2.0,Fully-finished,Heliopolis,3556000.0
+137.0,2,1,7.0,4.0,Unfinished,Maadi,6566000.0
+217.0,4,3,2.0,,Unfinished,Heliopolis,9877000.0
+69.0,1,1,10.0,1.0,Fully-finished,Sheikh Zayed,3787000.0
+115.0,2,2,14.0,2.0,Semi-finished,New Cairo,6046000.0
+121.0,2,1,10.0,2.0,Unfinished,New Cairo,5513000.0
+138.0,3,2,20.0,14.0,Fully-finished,Sheikh Zayed,6930000.0
+62.0,1,1,1.0,14.0,Unfinished,6th October,1848000.0
+183.0,3,2,2.0,9.0,Semi-finished,Zamalek,21624000.0
+187.0,3,1,21.0,10.0,Fully-finished,Sheikh Zayed,8551000.0
+178.0,3,2,0.0,2.0,Semi-finished,Nasr City,7111000.0
+102.0,1,2,2.0,0.0,Fully-finished,Nasr City,4455000.0
+155.0,3,1,12.0,5.0,Semi-finished,6th October,4313000.0
+101.0,2,2,8.0,14.0,Semi-finished,Shorouk,2530000.0
+132.0,2,1,1.0,7.0,Unfinished,6th October,2960000.0
+268.0,5,3,1.0,12.0,Semi-finished,New Cairo,17499000.0
+155.0,3,1,2.0,5.0,Semi-finished,Heliopolis,7419000.0
+85.0,2,1,3.0,4.0,Fully-finished,Nasr City,4081000.0
+160.0,3,1,16.0,12.0,Fully-finished,Maadi,10590000.0
+76.0,1,1,9.0,7.0,Unfinished,New Cairo,2778000.0
+84.0,1,1,7.0,10.0,Unfinished,New Cairo,3795000.0
+93.0,2,1,0.0,10.0,Fully-finished,Sheikh Zayed,6560000.0
+126.0,3,2,4.0,10.0,Semi-finished,Sheikh Zayed,5904000.0
+202.0,3,2,10.0,10.0,Semi-finished,New Cairo,12388000.0
+182.0,4,3,15.0,12.0,Semi-finished,Shorouk,5016000.0
+179.0,3,2,9.0,6.0,Unfinished,Giza,4739000.0
+90.0,2,1,5.0,,Semi-finished,New Cairo,4720000.0
+120.0,2,1,22.0,7.0,Unfinished,Giza,1897000.0
+165.0,3,3,0.0,4.0,Fully-finished,Zamalek,30441000.0
+115.0,2,2,9.0,0.0,Semi-finished,Giza,4296000.0
+135.0,3,1,8.0,5.0,Semi-finished,Obour,3726000.0
+174.0,3,2,7.0,7.0,Semi-finished,Zamalek,21639000.0
+131.0,2,1,4.0,7.0,Unfinished,6th October,3104000.0
+162.0,3,2,6.0,5.0,Fully-finished,Obour,4891000.0
+238.0,4,2,5.0,10.0,Fully-finished,Giza,9130000.0
+141.0,2,1,3.0,4.0,Fully-finished,Obour,4213000.0
+215.0,4,3,5.0,9.0,Semi-finished,Nasr City,9042000.0
+181.0,3,2,16.0,4.0,Semi-finished,New Cairo,8991000.0
+69.0,1,1,4.0,14.0,Unfinished,Shorouk,1916000.0
+89.0,1,1,8.0,9.0,Semi-finished,Nasr City,3664000.0
+104.0,2,2,4.0,8.0,Semi-finished,Nasr City,3872000.0
+103.0,3,2,0.0,6.0,Semi-finished,Sheikh Zayed,5411000.0
+145.0,2,2,3.0,11.0,Unfinished,Nasr City,3875000.0
+184.0,3,2,1.0,6.0,Semi-finished,New Cairo,11455000.0
+219.0,4,2,4.0,12.0,Unfinished,6th October,5380000.0
+167.0,3,2,1.0,2.0,Semi-finished,New Cairo,11175000.0
+125.0,3,1,8.0,12.0,Semi-finished,6th October,3430000.0
+50.0,1,1,8.0,14.0,Fully-finished,Shorouk,1445000.0
+154.0,3,2,4.0,3.0,Unfinished,Heliopolis,7881000.0
+151.0,3,1,0.0,3.0,Unfinished,Heliopolis,7803000.0
+160.0,3,2,15.0,14.0,Semi-finished,Maadi,8411000.0
+266.0,4,3,11.0,6.0,Unfinished,Obour,6393000.0
+218.0,4,2,,10.0,Fully-finished,6th October,8785000.0
+193.0,4,3,23.0,2.0,Unfinished,Sheikh Zayed,6414000.0
+97.0,1,1,,6.0,Fully-finished,New Cairo,6857000.0
+122.0,2,1,4.0,10.0,Fully-finished,New Cairo,9382000.0
+145.0,1,1,4.0,13.0,Semi-finished,Heliopolis,7865000.0
+107.0,2,1,0.0,6.0,Fully-finished,Giza,3786000.0
+178.0,3,2,7.0,1.0,Fully-finished,6th October,6683000.0
+170.0,3,3,10.0,6.0,Fully-finished,New Cairo,12778000.0
+90.0,1,1,16.0,9.0,Semi-finished,Shorouk,2351000.0
+216.0,3,2,13.0,13.0,Fully-finished,Sheikh Zayed,14554000.0
+156.0,3,1,6.0,12.0,Unfinished,Shorouk,4891000.0
+55.0,1,1,2.0,11.0,Semi-finished,Maadi,4318000.0
+147.0,3,2,1.0,2.0,Fully-finished,Nasr City,7369000.0
+165.0,3,1,15.0,,Semi-finished,Giza,4374000.0
+204.0,5,3,17.0,8.0,Unfinished,Maadi,7587000.0
+131.0,2,2,13.0,7.0,Unfinished,6th October,3049000.0
+196.0,4,3,25.0,13.0,Unfinished,Obour,3168000.0
+160.0,2,1,23.0,14.0,Semi-finished,New Cairo,6958000.0
+78.0,1,1,15.0,3.0,Semi-finished,New Cairo,2960000.0
+72.0,1,1,13.0,14.0,Semi-finished,Nasr City,2284000.0
+212.0,3,2,20.0,12.0,Fully-finished,Maadi,13107000.0
+216.0,4,3,7.0,10.0,Unfinished,New Cairo,10066000.0
+168.0,3,2,3.0,5.0,Fully-finished,Heliopolis,10791000.0
+232.0,3,2,3.0,11.0,Semi-finished,6th October,7921000.0
+208.0,5,3,13.0,8.0,Fully-finished,Maadi,15607000.0
+188.0,3,2,14.0,13.0,Fully-finished,Maadi,14648000.0
+100.0,1,1,4.0,10.0,Fully-finished,Shorouk,3135000.0
+245.0,5,3,2.0,14.0,Unfinished,Heliopolis,12670000.0
+179.0,3,1,20.0,,Semi-finished,Shorouk,3952000.0
+129.0,3,2,23.0,1.0,Fully-finished,Sheikh Zayed,6216000.0
+113.0,2,1,5.0,7.0,Fully-finished,Obour,3290000.0
+164.0,3,2,4.0,14.0,Unfinished,Nasr City,6927000.0
+58.0,1,1,6.0,9.0,Fully-finished,New Cairo,2872000.0
+188.0,4,3,1.0,10.0,Fully-finished,Giza,8292000.0
+98.0,2,2,14.0,9.0,Semi-finished,Heliopolis,4577000.0
+170.0,3,1,2.0,8.0,Fully-finished,New Cairo,12146000.0
+121.0,2,2,12.0,0.0,Fully-finished,New Cairo,5475000.0
+135.0,3,2,,6.0,Semi-finished,6th October,4069000.0
+108.0,2,1,,1.0,Unfinished,New Cairo,4337000.0
+141.0,2,1,4.0,5.0,Semi-finished,Maadi,10891000.0
+254.0,4,3,5.0,10.0,Semi-finished,New Cairo,16572000.0
+226.0,4,2,10.0,12.0,Semi-finished,Sheikh Zayed,10473000.0
+169.0,3,2,1.0,3.0,Fully-finished,Sheikh Zayed,8914000.0
+149.0,3,1,10.0,9.0,Semi-finished,Heliopolis,7609000.0
+196.0,4,2,1.0,3.0,Fully-finished,Maadi,16778000.0
+212.0,3,2,5.0,3.0,Fully-finished,Zamalek,31415000.0
+104.0,3,2,,14.0,Fully-finished,Nasr City,4457000.0
+146.0,3,2,7.0,9.0,Semi-finished,Sheikh Zayed,7404000.0
+50.0,1,1,6.0,2.0,Unfinished,Nasr City,1796000.0
+212.0,4,2,6.0,2.0,Fully-finished,New Cairo,16284000.0
+264.0,4,3,7.0,0.0,Unfinished,Zamalek,24361000.0
+154.0,3,2,9.0,7.0,Semi-finished,Maadi,7694000.0
+50.0,1,1,2.0,1.0,Unfinished,Sheikh Zayed,2998000.0
+183.0,4,2,15.0,8.0,Semi-finished,Sheikh Zayed,9456000.0
+100.0,2,1,,6.0,Fully-finished,Shorouk,2467000.0
+114.0,1,1,7.0,9.0,Semi-finished,Sheikh Zayed,4886000.0
+184.0,3,2,1.0,3.0,Semi-finished,Heliopolis,10559000.0
+164.0,4,2,3.0,2.0,Unfinished,Nasr City,5062000.0
+123.0,2,2,27.0,1.0,Semi-finished,Zamalek,10130000.0
+114.0,3,3,6.0,1.0,Semi-finished,Heliopolis,5710000.0
+157.0,2,2,19.0,1.0,Fully-finished,Sheikh Zayed,7498000.0
+127.0,2,1,3.0,3.0,Fully-finished,Sheikh Zayed,9246000.0
+89.0,2,1,9.0,12.0,Fully-finished,New Cairo,7003000.0
+132.0,2,1,5.0,9.0,Unfinished,6th October,3320000.0
+169.0,4,3,6.0,3.0,Semi-finished,Giza,4757000.0
+140.0,3,1,15.0,13.0,Semi-finished,Zamalek,15904000.0
+72.0,2,1,11.0,11.0,Fully-finished,Nasr City,3461000.0
+204.0,4,3,6.0,11.0,Fully-finished,6th October,6978000.0
+50.0,1,1,43.0,13.0,Fully-finished,Maadi,1954000.0
+125.0,3,3,8.0,11.0,Semi-finished,6th October,3306000.0
+116.0,2,2,5.0,14.0,Semi-finished,Nasr City,4548000.0
+158.0,4,3,,4.0,Fully-finished,Giza,3726000.0
+181.0,3,2,8.0,12.0,Unfinished,Obour,3683000.0
+212.0,4,1,,1.0,Fully-finished,New Cairo,14546000.0
+111.0,2,1,28.0,4.0,Fully-finished,Sheikh Zayed,4835000.0
+182.0,3,2,3.0,13.0,Unfinished,Nasr City,8199000.0
+161.0,3,2,,2.0,Fully-finished,New Cairo,10938000.0
+56.0,1,1,3.0,7.0,Fully-finished,Maadi,3195000.0
+255.0,4,2,1.0,5.0,Fully-finished,Obour,7572000.0
+71.0,1,1,1.0,1.0,Unfinished,Zamalek,8570000.0
+173.0,3,3,1.0,3.0,Unfinished,Sheikh Zayed,9196000.0
+171.0,3,3,1.0,8.0,Fully-finished,Shorouk,6078000.0
+165.0,3,2,5.0,9.0,Unfinished,Maadi,11114000.0
+123.0,2,1,13.0,10.0,Unfinished,Heliopolis,4930000.0
+195.0,3,1,1.0,1.0,Semi-finished,Obour,4855000.0
+64.0,1,1,3.0,4.0,Unfinished,Heliopolis,2640000.0
+146.0,2,2,22.0,1.0,Fully-finished,New Cairo,5939000.0
+119.0,3,1,5.0,0.0,Semi-finished,New Cairo,7090000.0
+113.0,1,1,1.0,5.0,Unfinished,Giza,3507000.0
+174.0,3,2,4.0,9.0,Semi-finished,Maadi,9990000.0
+209.0,4,3,27.0,5.0,Unfinished,Heliopolis,6585000.0
+131.0,3,3,8.0,0.0,Unfinished,New Cairo,6331000.0
+193.0,3,3,0.0,3.0,Semi-finished,Sheikh Zayed,10775000.0
+153.0,3,2,41.0,6.0,Semi-finished,Giza,2379000.0
+101.0,2,2,26.0,5.0,Semi-finished,Heliopolis,3724000.0
+136.0,3,2,16.0,12.0,Fully-finished,Obour,3033000.0
+134.0,3,1,0.0,8.0,Semi-finished,Maadi,8554000.0
+112.0,3,2,9.0,14.0,Semi-finished,Heliopolis,4894000.0
+174.0,3,2,45.0,2.0,Semi-finished,Shorouk,2338000.0
+163.0,3,2,1.0,5.0,Fully-finished,Sheikh Zayed,12369000.0
+63.0,1,1,26.0,1.0,Semi-finished,Maadi,2616000.0
+59.0,1,1,,0.0,Unfinished,Shorouk,1132000.0
+173.0,3,2,3.0,13.0,Fully-finished,Sheikh Zayed,11928000.0
+105.0,2,1,16.0,7.0,Fully-finished,Heliopolis,6024000.0
+167.0,2,1,1.0,9.0,Unfinished,Obour,4022000.0
+193.0,4,3,3.0,4.0,Fully-finished,New Cairo,14559000.0
+80.0,1,1,0.0,0.0,Fully-finished,Maadi,6524000.0
+72.0,1,1,4.0,13.0,Unfinished,Zamalek,8016000.0
+242.0,4,2,10.0,9.0,Fully-finished,Sheikh Zayed,14688000.0
+169.0,3,3,18.0,10.0,Semi-finished,New Cairo,7739000.0
+127.0,3,2,22.0,8.0,Fully-finished,6th October,2753000.0
+99.0,2,1,15.0,6.0,Fully-finished,New Cairo,5826000.0
+122.0,3,2,24.0,6.0,Fully-finished,Nasr City,4079000.0
+85.0,2,2,24.0,11.0,Semi-finished,Maadi,3630000.0
+199.0,3,2,8.0,3.0,Fully-finished,Sheikh Zayed,13494000.0
+107.0,3,2,3.0,5.0,Semi-finished,Sheikh Zayed,5443000.0
+210.0,3,2,39.0,4.0,Semi-finished,6th October,2823000.0
+128.0,3,1,1.0,7.0,Fully-finished,Heliopolis,7572000.0
+93.0,1,2,5.0,14.0,Semi-finished,Sheikh Zayed,4162000.0
+127.0,2,2,6.0,13.0,Fully-finished,Shorouk,4276000.0
+50.0,1,1,7.0,8.0,Unfinished,Nasr City,1452000.0
+143.0,3,3,6.0,3.0,Unfinished,New Cairo,8331000.0
+141.0,3,2,19.0,14.0,Unfinished,Giza,3563000.0
+195.0,4,3,7.0,4.0,Semi-finished,Sheikh Zayed,9299000.0
+50.0,1,1,13.0,5.0,Unfinished,Zamalek,4265000.0
+214.0,4,2,1.0,13.0,Semi-finished,Heliopolis,13103000.0
+195.0,4,3,41.0,3.0,Fully-finished,New Cairo,8063000.0
+219.0,4,3,4.0,6.0,Fully-finished,New Cairo,12513000.0
+147.0,3,3,1.0,13.0,Fully-finished,6th October,5895000.0
+206.0,4,2,9.0,4.0,Unfinished,New Cairo,7815000.0
+69.0,1,1,4.0,9.0,Semi-finished,Shorouk,1798000.0
+189.0,3,2,19.0,0.0,Fully-finished,Giza,6264000.0
+108.0,1,1,5.0,14.0,Unfinished,Nasr City,5266000.0
+59.0,1,1,1.0,6.0,Semi-finished,6th October,1789000.0
+88.0,2,1,30.0,10.0,Fully-finished,6th October,1668000.0
+150.0,2,1,3.0,7.0,Unfinished,Obour,3064000.0
+105.0,2,1,4.0,6.0,Fully-finished,Sheikh Zayed,6639000.0
+171.0,3,2,7.0,6.0,Unfinished,New Cairo,8081000.0
+51.0,1,1,4.0,0.0,Unfinished,Heliopolis,1980000.0
+50.0,1,1,3.0,4.0,Unfinished,Heliopolis,2130000.0
+225.0,4,2,2.0,5.0,Fully-finished,New Cairo,17536000.0
+200.0,2,1,2.0,5.0,Fully-finished,Nasr City,9378000.0
+92.0,1,1,7.0,4.0,Fully-finished,Zamalek,11651000.0
+150.0,3,2,15.0,9.0,Semi-finished,Giza,3807000.0
+206.0,4,3,2.0,12.0,Fully-finished,Maadi,15671000.0
+173.0,3,1,5.0,13.0,Semi-finished,Zamalek,20087000.0
+158.0,3,2,,14.0,Semi-finished,New Cairo,8318000.0
+210.0,4,2,21.0,9.0,Fully-finished,Maadi,12744000.0
+110.0,2,2,3.0,6.0,Fully-finished,Maadi,8036000.0
+152.0,3,2,20.0,9.0,Fully-finished,Zamalek,14387000.0
+149.0,3,3,9.0,1.0,Unfinished,Maadi,8660000.0
+135.0,2,1,10.0,12.0,Fully-finished,New Cairo,8948000.0
+129.0,3,2,10.0,8.0,Semi-finished,Sheikh Zayed,5447000.0
+154.0,4,2,21.0,2.0,Fully-finished,Sheikh Zayed,6886000.0
+152.0,3,2,4.0,6.0,Semi-finished,Maadi,8894000.0
+92.0,1,1,0.0,4.0,Unfinished,Maadi,5847000.0
+194.0,3,2,0.0,5.0,Semi-finished,New Cairo,12237000.0
+96.0,2,3,22.0,0.0,Semi-finished,Zamalek,8888000.0
+138.0,3,2,0.0,0.0,Semi-finished,New Cairo,8605000.0
+134.0,3,1,5.0,5.0,Fully-finished,6th October,3893000.0
+170.0,3,2,45.0,4.0,Fully-finished,Obour,2718000.0
+50.0,1,1,13.0,14.0,Unfinished,Giza,1287000.0
+199.0,3,1,11.0,3.0,Semi-finished,Heliopolis,8432000.0
+113.0,2,2,4.0,4.0,Fully-finished,Heliopolis,7011000.0
+217.0,5,4,8.0,13.0,Fully-finished,Maadi,17743000.0
+124.0,3,2,8.0,12.0,Semi-finished,6th October,3607000.0
+147.0,3,2,15.0,0.0,Fully-finished,6th October,5114000.0
+255.0,4,2,,1.0,Unfinished,Shorouk,7835000.0
+135.0,3,3,3.0,1.0,Fully-finished,Giza,5166000.0
+218.0,5,3,5.0,6.0,Fully-finished,Sheikh Zayed,13201000.0
+152.0,2,1,2.0,8.0,Semi-finished,6th October,4329000.0
+173.0,3,3,1.0,5.0,Unfinished,Shorouk,3607000.0
+154.0,4,2,15.0,0.0,Fully-finished,Maadi,10714000.0
+197.0,4,3,7.0,3.0,Semi-finished,Giza,6015000.0
+112.0,3,2,7.0,,Unfinished,New Cairo,6313000.0
+96.0,1,1,18.0,5.0,Unfinished,Obour,1766000.0
+115.0,2,2,15.0,1.0,Fully-finished,6th October,2898000.0
+155.0,3,2,8.0,9.0,Unfinished,New Cairo,6999000.0
+138.0,2,1,1.0,9.0,Semi-finished,Nasr City,7116000.0
+189.0,3,2,1.0,7.0,Fully-finished,Zamalek,30971000.0
+222.0,4,3,3.0,14.0,Fully-finished,6th October,7798000.0
+96.0,2,1,7.0,12.0,Semi-finished,6th October,2437000.0
+110.0,2,1,,0.0,Semi-finished,Nasr City,2976000.0
+71.0,2,2,15.0,13.0,Unfinished,Shorouk,1735000.0
+262.0,5,3,15.0,0.0,Semi-finished,New Cairo,14378000.0
+167.0,4,2,1.0,7.0,Unfinished,Maadi,10299000.0
+176.0,5,3,0.0,13.0,Unfinished,Sheikh Zayed,11480000.0
+76.0,2,1,9.0,14.0,Unfinished,New Cairo,4280000.0
+150.0,3,1,19.0,0.0,Fully-finished,Sheikh Zayed,7406000.0
+178.0,3,2,3.0,1.0,Unfinished,Maadi,14156000.0
+136.0,2,1,4.0,3.0,Unfinished,Sheikh Zayed,6279000.0
+209.0,4,3,13.0,4.0,Fully-finished,Sheikh Zayed,13280000.0
+277.0,5,4,,4.0,Unfinished,Giza,5331000.0
+98.0,2,2,,6.0,Fully-finished,Maadi,8313000.0
+94.0,3,3,45.0,4.0,Semi-finished,Giza,1430000.0
+102.0,2,2,2.0,8.0,Semi-finished,Sheikh Zayed,6149000.0
+238.0,4,2,4.0,12.0,Unfinished,Maadi,18457000.0
+207.0,3,1,10.0,8.0,Unfinished,Heliopolis,9862000.0
+143.0,3,2,6.0,4.0,Fully-finished,Sheikh Zayed,9313000.0
+152.0,3,2,3.0,8.0,Semi-finished,Maadi,9145000.0
+105.0,1,1,6.0,9.0,Unfinished,Heliopolis,4774000.0
+199.0,4,3,3.0,,Semi-finished,New Cairo,11290000.0
+129.0,3,2,6.0,14.0,Semi-finished,Sheikh Zayed,7687000.0
+136.0,1,1,19.0,4.0,Unfinished,Nasr City,3958000.0
+183.0,3,2,10.0,13.0,Semi-finished,Sheikh Zayed,9054000.0
+140.0,2,2,,12.0,Semi-finished,Shorouk,4526000.0
+137.0,3,2,3.0,1.0,Fully-finished,Maadi,12218000.0
+151.0,2,1,24.0,8.0,Fully-finished,Obour,3027000.0
+194.0,3,1,29.0,2.0,Semi-finished,6th October,4040000.0
+241.0,5,3,6.0,7.0,Fully-finished,Obour,6352000.0
+182.0,3,2,4.0,0.0,Semi-finished,Shorouk,4998000.0
+194.0,4,3,5.0,4.0,Semi-finished,New Cairo,10355000.0
+139.0,2,1,22.0,8.0,Fully-finished,Heliopolis,5826000.0
+111.0,1,1,5.0,,Fully-finished,New Cairo,7387000.0
+186.0,4,3,0.0,0.0,Unfinished,Shorouk,4149000.0
+159.0,3,1,1.0,5.0,Fully-finished,Nasr City,8226000.0
+72.0,2,1,1.0,8.0,Fully-finished,Maadi,6206000.0
+132.0,2,1,9.0,11.0,Semi-finished,Giza,3973000.0
+145.0,2,1,18.0,2.0,Semi-finished,New Cairo,4831000.0
+122.0,3,2,4.0,7.0,Fully-finished,Nasr City,5462000.0
+231.0,3,2,7.0,2.0,Fully-finished,6th October,6686000.0
+176.0,4,2,1.0,2.0,Semi-finished,New Cairo,10432000.0
+226.0,5,3,9.0,1.0,Unfinished,Nasr City,8726000.0
+164.0,3,2,26.0,11.0,Fully-finished,Shorouk,2791000.0
+154.0,2,1,14.0,13.0,Unfinished,New Cairo,6253000.0
+98.0,1,1,25.0,9.0,Fully-finished,Heliopolis,4490000.0
+151.0,3,1,5.0,,Semi-finished,Maadi,8633000.0
+151.0,2,1,5.0,14.0,Fully-finished,Nasr City,6238000.0
+75.0,1,1,10.0,7.0,Unfinished,New Cairo,4458000.0
+120.0,3,2,2.0,7.0,Semi-finished,Giza,4309000.0
+132.0,3,3,30.0,9.0,Fully-finished,Giza,3624000.0
+173.0,3,1,12.0,9.0,Semi-finished,New Cairo,9711000.0
+175.0,4,2,1.0,7.0,Unfinished,Maadi,10787000.0
+118.0,2,2,4.0,7.0,Unfinished,Nasr City,4806000.0
+176.0,4,3,4.0,4.0,Fully-finished,6th October,8057000.0
+140.0,3,2,20.0,10.0,Semi-finished,Sheikh Zayed,4779000.0
+50.0,1,1,22.0,10.0,Fully-finished,New Cairo,2431000.0
+123.0,2,1,4.0,6.0,Semi-finished,New Cairo,7317000.0
+209.0,4,3,17.0,10.0,Fully-finished,Obour,4598000.0
+58.0,1,1,3.0,2.0,Semi-finished,Sheikh Zayed,3449000.0
+156.0,3,1,8.0,6.0,Unfinished,Giza,4346000.0
+237.0,4,2,1.0,14.0,Unfinished,Heliopolis,15181000.0
+108.0,2,1,21.0,11.0,Unfinished,Giza,2617000.0
+150.0,3,1,4.0,10.0,Fully-finished,New Cairo,12463000.0
+78.0,2,1,19.0,12.0,Fully-finished,New Cairo,3543000.0
+239.0,5,3,11.0,9.0,Fully-finished,Giza,7676000.0
+145.0,3,2,4.0,9.0,Fully-finished,Giza,5168000.0
+153.0,2,1,15.0,7.0,Fully-finished,Maadi,10909000.0
+224.0,5,3,2.0,12.0,Fully-finished,Sheikh Zayed,13793000.0
+186.0,4,2,10.0,10.0,Fully-finished,Sheikh Zayed,9764000.0
+102.0,1,1,18.0,7.0,Semi-finished,Sheikh Zayed,3753000.0
+114.0,2,1,9.0,1.0,Unfinished,New Cairo,7471000.0
+177.0,2,1,8.0,12.0,Semi-finished,Giza,5400000.0
+116.0,2,2,2.0,4.0,Fully-finished,Maadi,9399000.0
+50.0,1,1,9.0,5.0,Semi-finished,6th October,1166000.0
+147.0,2,1,19.0,1.0,Semi-finished,New Cairo,7434000.0
+69.0,2,3,10.0,3.0,Fully-finished,Zamalek,7498000.0
+239.0,4,2,3.0,1.0,Semi-finished,Nasr City,8627000.0
+160.0,3,2,1.0,1.0,Semi-finished,Maadi,9779000.0
+100.0,3,1,3.0,0.0,Fully-finished,Nasr City,4601000.0
+112.0,3,2,22.0,4.0,Semi-finished,New Cairo,4405000.0
+50.0,1,1,6.0,11.0,Semi-finished,Giza,1836000.0
+90.0,1,1,1.0,12.0,Semi-finished,6th October,3057000.0
+206.0,3,2,8.0,3.0,Semi-finished,Giza,5875000.0
+273.0,5,3,2.0,6.0,Semi-finished,New Cairo,20159000.0
+190.0,3,2,33.0,12.0,Unfinished,Maadi,6204000.0
+145.0,2,1,17.0,10.0,Fully-finished,Sheikh Zayed,6846000.0
+126.0,2,1,32.0,13.0,Fully-finished,Heliopolis,5181000.0
+97.0,2,2,12.0,6.0,Unfinished,Maadi,3487000.0
+263.0,5,2,2.0,2.0,Semi-finished,New Cairo,18282000.0
+140.0,2,1,1.0,2.0,Semi-finished,Sheikh Zayed,7296000.0
+266.0,4,2,9.0,10.0,Semi-finished,Maadi,14797000.0
+227.0,4,3,1.0,0.0,Semi-finished,Sheikh Zayed,16878000.0
+54.0,1,1,45.0,6.0,Semi-finished,New Cairo,1401000.0
+113.0,3,2,5.0,5.0,Semi-finished,Maadi,7884000.0
+113.0,2,1,13.0,13.0,Fully-finished,Nasr City,4536000.0
+146.0,2,1,6.0,14.0,Semi-finished,Sheikh Zayed,8134000.0
+147.0,3,2,9.0,7.0,Fully-finished,Sheikh Zayed,8419000.0
+315.0,6,3,10.0,8.0,Semi-finished,Heliopolis,15243000.0
+91.0,2,1,28.0,5.0,Fully-finished,6th October,2469000.0
+163.0,2,1,17.0,11.0,Semi-finished,Sheikh Zayed,7991000.0
+184.0,4,3,2.0,4.0,Fully-finished,Nasr City,8428000.0
+150.0,2,1,22.0,11.0,Fully-finished,Obour,2700000.0
+156.0,3,1,1.0,13.0,Semi-finished,Heliopolis,8150000.0
+93.0,2,1,2.0,2.0,Semi-finished,Giza,3443000.0
+156.0,3,1,6.0,3.0,Fully-finished,6th October,6114000.0
+178.0,4,2,,5.0,Fully-finished,New Cairo,14523000.0
+168.0,3,1,1.0,,Fully-finished,Sheikh Zayed,9408000.0
+181.0,3,2,0.0,9.0,Unfinished,6th October,5919000.0
+228.0,5,3,4.0,2.0,Unfinished,Obour,5807000.0
+202.0,3,2,,5.0,Semi-finished,Sheikh Zayed,11949000.0
+154.0,3,2,8.0,9.0,Fully-finished,New Cairo,12985000.0
+86.0,1,1,17.0,14.0,Unfinished,Nasr City,1991000.0
+117.0,2,1,4.0,6.0,Semi-finished,New Cairo,7580000.0
+138.0,3,2,7.0,1.0,Semi-finished,6th October,3510000.0
+164.0,3,2,0.0,1.0,Unfinished,Heliopolis,9240000.0
+124.0,1,1,6.0,0.0,Fully-finished,6th October,4446000.0
+99.0,2,1,2.0,1.0,Unfinished,Shorouk,3086000.0
+85.0,1,1,,6.0,Fully-finished,Nasr City,3899000.0
+59.0,2,1,8.0,4.0,Semi-finished,Nasr City,1972000.0
+137.0,2,1,45.0,4.0,Semi-finished,6th October,1873000.0
+69.0,1,1,32.0,11.0,Semi-finished,Shorouk,1126000.0
+95.0,2,2,7.0,7.0,Semi-finished,Shorouk,2406000.0
+128.0,2,2,13.0,10.0,Semi-finished,Zamalek,17050000.0
+77.0,2,2,2.0,8.0,Fully-finished,Nasr City,4232000.0
+171.0,3,2,8.0,3.0,Semi-finished,New Cairo,8056000.0
+191.0,3,2,9.0,14.0,Unfinished,Shorouk,4536000.0
+120.0,2,2,6.0,,Fully-finished,Nasr City,5379000.0
+126.0,2,1,4.0,12.0,Unfinished,Sheikh Zayed,5547000.0
+180.0,3,1,11.0,1.0,Semi-finished,New Cairo,9956000.0
+111.0,2,1,1.0,12.0,Semi-finished,Maadi,8835000.0
+107.0,1,1,9.0,10.0,Semi-finished,6th October,3320000.0
+216.0,3,3,0.0,,Unfinished,New Cairo,14885000.0
+199.0,4,2,0.0,11.0,Semi-finished,New Cairo,12195000.0
+183.0,4,2,2.0,11.0,Unfinished,Giza,5677000.0
+201.0,3,2,17.0,13.0,Semi-finished,6th October,4594000.0
+50.0,1,1,,,Fully-finished,New Cairo,3406000.0
+224.0,4,2,12.0,13.0,Fully-finished,Maadi,15433000.0
+172.0,4,1,9.0,11.0,Unfinished,Obour,3799000.0
+206.0,4,3,19.0,5.0,Unfinished,6th October,5144000.0
+171.0,3,2,1.0,5.0,Fully-finished,Nasr City,9100000.0
+153.0,3,2,26.0,3.0,Semi-finished,Maadi,5907000.0
+135.0,2,1,6.0,7.0,Fully-finished,Maadi,8170000.0
+170.0,3,2,6.0,13.0,Unfinished,Zamalek,20741000.0
+133.0,2,1,9.0,12.0,Unfinished,6th October,3949000.0
+198.0,4,2,19.0,2.0,Semi-finished,New Cairo,9148000.0
+63.0,1,1,28.0,1.0,Fully-finished,Zamalek,4924000.0
+120.0,2,1,5.0,0.0,Semi-finished,6th October,4495000.0
+262.0,5,3,6.0,9.0,Unfinished,Giza,8196000.0
+116.0,2,1,2.0,4.0,Unfinished,6th October,3261000.0
+137.0,2,1,7.0,11.0,Fully-finished,Heliopolis,6920000.0
+101.0,2,1,,11.0,Semi-finished,Heliopolis,5573000.0
+168.0,3,1,3.0,2.0,Fully-finished,Sheikh Zayed,11687000.0
+110.0,2,1,2.0,10.0,Semi-finished,Maadi,7663000.0
+140.0,3,2,6.0,11.0,Semi-finished,Heliopolis,6658000.0
+197.0,3,2,8.0,14.0,Unfinished,Sheikh Zayed,9068000.0
+112.0,2,1,9.0,10.0,Fully-finished,Nasr City,4338000.0
+193.0,4,2,,5.0,Unfinished,Giza,6022000.0
+195.0,4,2,22.0,14.0,Unfinished,Obour,3440000.0
+208.0,4,2,4.0,4.0,Fully-finished,New Cairo,13905000.0
+158.0,3,1,12.0,12.0,Unfinished,Sheikh Zayed,5802000.0
+328.0,6,4,4.0,5.0,Semi-finished,New Cairo,21753000.0
+208.0,3,1,4.0,14.0,Semi-finished,Sheikh Zayed,10968000.0
+168.0,4,2,21.0,11.0,Fully-finished,Maadi,8896000.0
+102.0,2,1,6.0,8.0,Semi-finished,New Cairo,5136000.0
+145.0,2,1,0.0,3.0,Fully-finished,6th October,4854000.0
+228.0,4,3,4.0,2.0,Fully-finished,Heliopolis,14553000.0
+244.0,4,3,11.0,14.0,Semi-finished,Giza,7205000.0
+231.0,5,4,,12.0,Unfinished,Zamalek,38373000.0
+193.0,3,2,9.0,7.0,Fully-finished,New Cairo,13604000.0
+81.0,2,1,2.0,13.0,Fully-finished,Sheikh Zayed,4575000.0
+177.0,4,2,8.0,11.0,Fully-finished,New Cairo,9842000.0
+82.0,1,1,35.0,5.0,Unfinished,Maadi,2682000.0
+68.0,1,1,5.0,12.0,Fully-finished,Obour,1741000.0
+163.0,3,2,3.0,11.0,Fully-finished,New Cairo,13944000.0
+179.0,2,1,10.0,7.0,Fully-finished,New Cairo,11761000.0
+200.0,4,3,7.0,0.0,Semi-finished,Nasr City,5959000.0
+177.0,3,2,,11.0,Fully-finished,Heliopolis,5045000.0
+179.0,3,2,19.0,5.0,Fully-finished,Nasr City,5860000.0
+96.0,2,1,5.0,5.0,Fully-finished,Sheikh Zayed,6190000.0
+144.0,3,2,13.0,10.0,Fully-finished,Shorouk,3636000.0
+67.0,2,1,8.0,12.0,Fully-finished,New Cairo,4337000.0
+50.0,1,1,10.0,1.0,Semi-finished,Sheikh Zayed,1966000.0
+191.0,3,1,6.0,12.0,Unfinished,6th October,5076000.0
+109.0,2,2,2.0,4.0,Semi-finished,Shorouk,3336000.0
+198.0,4,3,0.0,8.0,Fully-finished,Sheikh Zayed,16832000.0
+211.0,4,3,5.0,13.0,Unfinished,Nasr City,7765000.0
+116.0,3,1,7.0,3.0,Fully-finished,New Cairo,6822000.0
+182.0,4,2,1.0,3.0,Fully-finished,New Cairo,16208000.0
+114.0,3,2,15.0,14.0,Fully-finished,New Cairo,6459000.0
+50.0,1,1,3.0,5.0,Fully-finished,6th October,1897000.0
+157.0,2,2,7.0,14.0,Fully-finished,Maadi,10421000.0
+124.0,2,2,16.0,5.0,Unfinished,6th October,2733000.0
+126.0,3,2,6.0,9.0,Semi-finished,New Cairo,6738000.0
+259.0,5,4,11.0,7.0,Semi-finished,Shorouk,7185000.0
+66.0,1,1,16.0,14.0,Fully-finished,Shorouk,1890000.0
+171.0,3,2,7.0,8.0,Semi-finished,New Cairo,9433000.0
+95.0,2,1,3.0,7.0,Unfinished,Zamalek,10347000.0
+200.0,4,2,0.0,6.0,Fully-finished,New Cairo,16071000.0
+166.0,3,2,7.0,5.0,Semi-finished,Shorouk,4107000.0
+171.0,4,2,13.0,6.0,Fully-finished,New Cairo,8629000.0
+98.0,1,1,12.0,6.0,Semi-finished,Nasr City,3434000.0
+108.0,2,1,31.0,11.0,Fully-finished,Sheikh Zayed,4150000.0
+201.0,3,3,11.0,0.0,Semi-finished,6th October,5415000.0
+247.0,5,2,7.0,7.0,Fully-finished,Heliopolis,15769000.0
+176.0,3,3,1.0,8.0,Fully-finished,Heliopolis,12754000.0
+101.0,3,1,12.0,11.0,Semi-finished,Obour,2051000.0
+169.0,3,1,14.0,9.0,Semi-finished,New Cairo,7529000.0
+284.0,5,3,5.0,6.0,Fully-finished,Shorouk,8977000.0
+156.0,3,2,1.0,1.0,Unfinished,New Cairo,9327000.0
+230.0,4,3,10.0,5.0,Fully-finished,Heliopolis,13297000.0
+109.0,2,1,10.0,3.0,Unfinished,Giza,2591000.0
+148.0,3,1,6.0,3.0,Fully-finished,Nasr City,5880000.0
+184.0,3,1,4.0,10.0,Unfinished,6th October,5447000.0
+172.0,3,2,3.0,7.0,Semi-finished,Maadi,11070000.0
+108.0,3,2,2.0,11.0,Semi-finished,Sheikh Zayed,6758000.0
+105.0,2,2,7.0,2.0,Unfinished,Sheikh Zayed,5244000.0
+204.0,4,3,0.0,14.0,Semi-finished,Heliopolis,11600000.0
+216.0,4,1,2.0,7.0,Fully-finished,Heliopolis,15614000.0
+233.0,4,2,1.0,3.0,Fully-finished,Maadi,18784000.0
+249.0,5,3,4.0,5.0,Fully-finished,Maadi,19749000.0
+157.0,2,1,2.0,12.0,Fully-finished,Maadi,9327000.0
+133.0,3,2,3.0,10.0,Fully-finished,Sheikh Zayed,7783000.0
+224.0,4,2,15.0,2.0,Semi-finished,New Cairo,10042000.0
+189.0,3,2,1.0,14.0,Fully-finished,Giza,7544000.0
+96.0,1,1,6.0,1.0,Semi-finished,Nasr City,3567000.0
+93.0,2,1,3.0,4.0,Semi-finished,New Cairo,5660000.0
+177.0,4,2,16.0,10.0,Fully-finished,6th October,5398000.0
+140.0,2,1,1.0,7.0,Fully-finished,Shorouk,4508000.0
+149.0,2,1,12.0,6.0,Semi-finished,New Cairo,8446000.0
+209.0,4,2,9.0,13.0,Unfinished,New Cairo,13033000.0
+192.0,4,1,4.0,11.0,Fully-finished,Zamalek,28603000.0
+223.0,3,1,23.0,14.0,Fully-finished,New Cairo,10483000.0
+50.0,2,1,13.0,4.0,Semi-finished,6th October,1141000.0
+164.0,3,3,18.0,12.0,Fully-finished,Obour,3733000.0
+188.0,4,1,11.0,3.0,Semi-finished,New Cairo,9353000.0
+66.0,1,1,18.0,12.0,Semi-finished,6th October,1247000.0
+114.0,1,1,13.0,8.0,Fully-finished,New Cairo,5679000.0
+104.0,2,2,26.0,8.0,Semi-finished,Nasr City,3136000.0
+151.0,2,1,5.0,1.0,Fully-finished,6th October,6044000.0
+240.0,5,3,12.0,13.0,Unfinished,Sheikh Zayed,12788000.0
+261.0,5,3,24.0,4.0,Fully-finished,Zamalek,29672000.0
+105.0,2,1,14.0,8.0,Semi-finished,Nasr City,3052000.0
+179.0,3,2,14.0,2.0,Fully-finished,Obour,3984000.0
+181.0,4,2,0.0,13.0,Fully-finished,Maadi,12334000.0
+171.0,3,2,19.0,4.0,Unfinished,New Cairo,5827000.0
+172.0,4,2,4.0,11.0,Fully-finished,New Cairo,12728000.0
+167.0,4,3,15.0,11.0,Semi-finished,Nasr City,5974000.0
+243.0,5,3,17.0,8.0,Semi-finished,Nasr City,10093000.0
+211.0,4,2,1.0,1.0,Fully-finished,6th October,7902000.0
+92.0,2,1,26.0,4.0,Fully-finished,6th October,1824000.0
+194.0,4,2,3.0,9.0,Fully-finished,Giza,7657000.0
+199.0,4,3,8.0,8.0,Fully-finished,Shorouk,6180000.0
+167.0,2,1,3.0,8.0,Semi-finished,Maadi,10312000.0
+212.0,5,3,0.0,3.0,Unfinished,Nasr City,8472000.0
+160.0,3,1,5.0,8.0,Unfinished,Maadi,7691000.0
+161.0,3,2,0.0,1.0,Semi-finished,Maadi,11114000.0
+157.0,2,1,4.0,7.0,Fully-finished,Giza,6518000.0
+50.0,1,1,3.0,1.0,Semi-finished,6th October,1738000.0
+146.0,2,1,15.0,9.0,Semi-finished,Obour,3017000.0
+113.0,3,2,7.0,8.0,Unfinished,Sheikh Zayed,5910000.0
+85.0,1,1,2.0,12.0,Semi-finished,Heliopolis,4329000.0
+229.0,4,2,,6.0,Fully-finished,Heliopolis,14131000.0
+178.0,3,2,11.0,2.0,Unfinished,New Cairo,9832000.0
+148.0,2,1,1.0,3.0,Fully-finished,New Cairo,9161000.0
+119.0,2,1,3.0,12.0,Fully-finished,Heliopolis,7041000.0
+166.0,3,3,0.0,14.0,Semi-finished,New Cairo,12753000.0
+205.0,4,2,7.0,0.0,Fully-finished,Giza,7233000.0
+105.0,1,1,,10.0,Fully-finished,New Cairo,6333000.0
+150.0,2,1,1.0,7.0,Unfinished,New Cairo,8182000.0
+198.0,2,2,5.0,3.0,Fully-finished,6th October,7106000.0
+50.0,1,1,45.0,7.0,Unfinished,New Cairo,1390000.0
+147.0,4,2,1.0,14.0,Semi-finished,Giza,5807000.0
+126.0,3,1,,2.0,Fully-finished,6th October,2608000.0
+143.0,3,1,11.0,12.0,Fully-finished,New Cairo,10119000.0
+122.0,2,1,,1.0,Fully-finished,6th October,4565000.0
+158.0,3,2,4.0,10.0,Fully-finished,Nasr City,8200000.0
+256.0,5,2,15.0,1.0,Fully-finished,6th October,6704000.0
+132.0,2,1,2.0,0.0,Semi-finished,Shorouk,4667000.0
+166.0,3,1,2.0,0.0,Unfinished,6th October,4687000.0
+260.0,5,3,4.0,12.0,Unfinished,Nasr City,6859000.0
+120.0,2,1,3.0,8.0,Semi-finished,Maadi,9466000.0
+250.0,4,2,3.0,10.0,Fully-finished,6th October,9446000.0
+150.0,3,2,27.0,2.0,Unfinished,Obour,2002000.0
+248.0,4,2,15.0,13.0,Semi-finished,Nasr City,7766000.0
+191.0,4,2,3.0,12.0,Semi-finished,Nasr City,8327000.0
+167.0,3,1,11.0,7.0,Semi-finished,Sheikh Zayed,7311000.0
+146.0,3,1,12.0,13.0,Semi-finished,6th October,3644000.0
+116.0,3,2,3.0,2.0,Unfinished,Obour,2316000.0
+154.0,3,2,45.0,4.0,Unfinished,New Cairo,3796000.0
+199.0,4,1,,0.0,Semi-finished,New Cairo,11136000.0
+149.0,2,1,4.0,2.0,Semi-finished,Heliopolis,8544000.0
+133.0,2,2,6.0,12.0,Fully-finished,Heliopolis,8216000.0
+136.0,2,1,12.0,6.0,Unfinished,Nasr City,4277000.0
+205.0,5,4,45.0,9.0,Semi-finished,New Cairo,6717000.0
+217.0,3,1,7.0,13.0,Semi-finished,Sheikh Zayed,11394000.0
+113.0,2,1,3.0,11.0,Fully-finished,Nasr City,4647000.0
+113.0,3,2,3.0,5.0,Semi-finished,Nasr City,5617000.0
+171.0,3,2,6.0,5.0,Unfinished,Nasr City,6498000.0
+234.0,4,2,1.0,1.0,Fully-finished,6th October,10785000.0
+213.0,4,2,4.0,12.0,Fully-finished,Nasr City,11425000.0
+81.0,2,2,6.0,,Semi-finished,6th October,2257000.0
+135.0,3,1,,7.0,Semi-finished,Nasr City,2299000.0
+99.0,2,2,45.0,7.0,Unfinished,Heliopolis,1892000.0
+135.0,3,2,20.0,12.0,Unfinished,Nasr City,3859000.0
+238.0,4,2,9.0,5.0,Unfinished,New Cairo,11724000.0
+72.0,1,1,19.0,6.0,Fully-finished,Maadi,3746000.0
+61.0,1,1,1.0,13.0,Unfinished,Heliopolis,2152000.0
+104.0,1,1,2.0,5.0,Unfinished,Giza,3063000.0
+166.0,3,2,1.0,13.0,Unfinished,Nasr City,5480000.0
+184.0,3,2,6.0,2.0,Unfinished,New Cairo,8683000.0
+174.0,3,2,5.0,7.0,Semi-finished,Nasr City,7629000.0
+215.0,4,2,4.0,7.0,Semi-finished,New Cairo,11802000.0
+53.0,1,1,2.0,4.0,Semi-finished,6th October,1434000.0
+215.0,4,2,9.0,14.0,Semi-finished,Shorouk,5922000.0
+133.0,2,1,1.0,7.0,Semi-finished,Nasr City,6143000.0
+190.0,4,3,0.0,13.0,Fully-finished,Nasr City,9283000.0
+77.0,1,1,3.0,3.0,Semi-finished,Maadi,5718000.0
+150.0,3,2,2.0,5.0,Unfinished,Sheikh Zayed,6495000.0
+163.0,3,2,4.0,7.0,Fully-finished,Shorouk,4617000.0
+214.0,4,2,2.0,8.0,Fully-finished,6th October,6797000.0
+63.0,1,1,4.0,3.0,Semi-finished,Heliopolis,2594000.0
+152.0,2,1,23.0,4.0,Semi-finished,Sheikh Zayed,6115000.0
+90.0,2,2,1.0,9.0,Unfinished,New Cairo,4485000.0
+178.0,3,2,2.0,4.0,Unfinished,New Cairo,8369000.0
+193.0,4,2,5.0,11.0,Fully-finished,New Cairo,14304000.0
+221.0,4,3,45.0,7.0,Semi-finished,Sheikh Zayed,6670000.0
+121.0,2,1,0.0,14.0,Unfinished,Giza,4272000.0
+201.0,3,1,4.0,3.0,Unfinished,Heliopolis,10353000.0
+225.0,4,2,14.0,12.0,Semi-finished,New Cairo,10515000.0
+60.0,1,1,8.0,7.0,Semi-finished,New Cairo,3366000.0
+184.0,4,1,6.0,1.0,Semi-finished,Maadi,11837000.0
+203.0,4,2,1.0,10.0,Semi-finished,Shorouk,5952000.0
+136.0,3,2,1.0,3.0,Fully-finished,Sheikh Zayed,9279000.0
+83.0,2,2,22.0,2.0,Fully-finished,6th October,1791000.0
+202.0,4,3,11.0,7.0,Fully-finished,Shorouk,5684000.0
+84.0,1,1,,11.0,Fully-finished,New Cairo,6275000.0
+140.0,3,3,4.0,3.0,Fully-finished,Nasr City,7754000.0
+148.0,3,1,16.0,,Fully-finished,Obour,3861000.0
+189.0,3,2,9.0,0.0,Semi-finished,Sheikh Zayed,10218000.0
+116.0,2,1,12.0,,Unfinished,New Cairo,5250000.0
+112.0,2,1,8.0,11.0,Unfinished,Giza,2982000.0
+155.0,3,2,6.0,0.0,Fully-finished,Giza,4747000.0
+205.0,5,3,1.0,5.0,Fully-finished,Heliopolis,12345000.0
+276.0,6,4,1.0,7.0,Unfinished,Nasr City,9803000.0
+67.0,1,1,24.0,0.0,Fully-finished,New Cairo,3315000.0
+167.0,3,2,14.0,14.0,Fully-finished,Shorouk,5294000.0
+90.0,1,1,1.0,7.0,Fully-finished,Heliopolis,6235000.0
+206.0,4,3,11.0,5.0,Semi-finished,Zamalek,28424000.0
+98.0,2,1,4.0,,Unfinished,6th October,2650000.0
+113.0,2,2,,8.0,Semi-finished,Obour,2577000.0
+118.0,3,2,3.0,,Unfinished,Shorouk,3030000.0
+146.0,2,1,21.0,,Fully-finished,Maadi,7125000.0
+168.0,4,3,,2.0,Semi-finished,New Cairo,9956000.0
+177.0,3,2,0.0,0.0,Unfinished,Giza,5253000.0
+150.0,2,1,,7.0,Semi-finished,Giza,4236000.0
+77.0,2,1,0.0,12.0,Semi-finished,Heliopolis,4642000.0
+190.0,4,2,20.0,,Semi-finished,Nasr City,5293000.0
+147.0,3,2,9.0,8.0,Fully-finished,Heliopolis,9387000.0
+214.0,4,2,9.0,0.0,Unfinished,Sheikh Zayed,8056000.0
+111.0,2,2,0.0,9.0,Fully-finished,New Cairo,8727000.0
+62.0,2,2,1.0,9.0,Unfinished,New Cairo,3386000.0
+148.0,3,1,6.0,8.0,Unfinished,New Cairo,8440000.0
+221.0,3,1,,10.0,Fully-finished,Shorouk,6462000.0
+159.0,4,2,6.0,8.0,Fully-finished,New Cairo,9131000.0
+139.0,3,3,5.0,10.0,Fully-finished,New Cairo,10754000.0
+102.0,2,1,16.0,7.0,Fully-finished,Nasr City,3551000.0
+247.0,4,2,1.0,2.0,Semi-finished,New Cairo,15793000.0
+93.0,2,1,4.0,1.0,Fully-finished,New Cairo,5785000.0
+110.0,2,2,4.0,13.0,Unfinished,Nasr City,4300000.0
+181.0,3,2,19.0,6.0,Fully-finished,Sheikh Zayed,9291000.0
+50.0,1,1,9.0,4.0,Fully-finished,Nasr City,2046000.0
+220.0,4,3,2.0,4.0,Fully-finished,Giza,7804000.0
+184.0,3,2,4.0,0.0,Fully-finished,New Cairo,13626000.0
+199.0,4,2,2.0,14.0,Fully-finished,Giza,7211000.0
+181.0,3,1,5.0,1.0,Semi-finished,Giza,5335000.0
+141.0,3,2,6.0,3.0,Semi-finished,Shorouk,3281000.0
+92.0,1,1,11.0,6.0,Fully-finished,Nasr City,3576000.0
+142.0,2,1,6.0,5.0,Fully-finished,Nasr City,7087000.0
+96.0,2,1,22.0,0.0,Semi-finished,Nasr City,2700000.0
+177.0,4,2,8.0,4.0,Fully-finished,6th October,5625000.0
+194.0,3,1,2.0,11.0,Unfinished,Zamalek,24056000.0
+231.0,4,1,10.0,3.0,Fully-finished,Obour,5910000.0
+170.0,3,1,8.0,12.0,Fully-finished,Nasr City,7399000.0
+201.0,4,2,1.0,5.0,Unfinished,6th October,5979000.0
+134.0,3,2,0.0,0.0,Unfinished,Sheikh Zayed,6041000.0
+124.0,2,2,2.0,1.0,Fully-finished,Zamalek,19576000.0
+176.0,3,2,4.0,12.0,Unfinished,Heliopolis,6786000.0
+129.0,3,2,1.0,6.0,Fully-finished,Heliopolis,8963000.0
+165.0,3,2,1.0,14.0,Unfinished,Sheikh Zayed,7545000.0
+92.0,1,1,7.0,11.0,Unfinished,Maadi,5560000.0
+102.0,2,1,1.0,0.0,Unfinished,Maadi,4326000.0
+185.0,4,3,28.0,4.0,Fully-finished,Heliopolis,9187000.0
+199.0,3,2,7.0,10.0,Semi-finished,Sheikh Zayed,8752000.0
+96.0,2,3,,0.0,Fully-finished,Obour,2369000.0
+187.0,3,2,35.0,14.0,Fully-finished,New Cairo,7988000.0
+121.0,2,1,8.0,,Fully-finished,Maadi,8736000.0
+151.0,3,2,20.0,11.0,Unfinished,Maadi,6255000.0
+228.0,5,3,6.0,12.0,Unfinished,Nasr City,8934000.0
+194.0,4,3,5.0,7.0,Fully-finished,Heliopolis,10983000.0
+194.0,4,2,26.0,12.0,Unfinished,Nasr City,4460000.0
+255.0,5,2,11.0,13.0,Fully-finished,Obour,6323000.0
+111.0,2,1,8.0,11.0,Fully-finished,Maadi,7116000.0
+96.0,1,1,5.0,10.0,Fully-finished,6th October,2637000.0
+110.0,1,1,7.0,5.0,Fully-finished,Zamalek,15611000.0
+136.0,3,2,10.0,4.0,Fully-finished,Maadi,8887000.0
+50.0,2,1,10.0,13.0,Fully-finished,Heliopolis,3009000.0
+139.0,3,2,6.0,3.0,Fully-finished,Zamalek,17494000.0
+120.0,3,2,3.0,6.0,Semi-finished,Nasr City,4477000.0
+193.0,3,2,2.0,7.0,Semi-finished,Nasr City,9357000.0
+169.0,3,2,3.0,5.0,Semi-finished,6th October,5538000.0
+117.0,3,2,3.0,5.0,Fully-finished,Heliopolis,7756000.0
+182.0,4,2,0.0,8.0,Fully-finished,Nasr City,9723000.0
+190.0,4,3,8.0,4.0,Fully-finished,Sheikh Zayed,12186000.0
+108.0,2,1,12.0,14.0,Unfinished,New Cairo,6150000.0
+123.0,2,1,22.0,2.0,Fully-finished,New Cairo,6148000.0
+50.0,1,1,37.0,5.0,Semi-finished,Nasr City,919000.0
+90.0,1,1,14.0,12.0,Fully-finished,Obour,2244000.0
+109.0,1,1,5.0,7.0,Unfinished,Zamalek,11494000.0
+154.0,2,1,3.0,10.0,Fully-finished,Nasr City,7152000.0
+98.0,2,1,10.0,9.0,Fully-finished,6th October,3247000.0
+122.0,2,2,18.0,4.0,Semi-finished,Shorouk,2438000.0
+83.0,1,1,5.0,11.0,Semi-finished,Nasr City,2977000.0
+159.0,3,2,4.0,3.0,Semi-finished,Nasr City,6657000.0
+173.0,3,2,16.0,11.0,Semi-finished,6th October,4107000.0
+172.0,3,2,0.0,1.0,Unfinished,Shorouk,5206000.0
+151.0,3,2,,10.0,Semi-finished,New Cairo,6766000.0
+65.0,1,1,2.0,1.0,Semi-finished,Giza,1865000.0
+116.0,2,1,1.0,13.0,Semi-finished,Zamalek,20187000.0
+128.0,3,2,8.0,9.0,Fully-finished,Shorouk,3323000.0
+128.0,1,1,19.0,0.0,Semi-finished,New Cairo,5696000.0
+154.0,2,1,5.0,1.0,Unfinished,New Cairo,9852000.0
+228.0,4,3,8.0,2.0,Fully-finished,Zamalek,33086000.0
+195.0,4,3,25.0,14.0,Semi-finished,Sheikh Zayed,8972000.0
+96.0,2,2,2.0,,Fully-finished,Maadi,7957000.0
+187.0,3,2,7.0,4.0,Fully-finished,New Cairo,12549000.0
+185.0,3,2,13.0,4.0,Fully-finished,Sheikh Zayed,9977000.0
+106.0,2,2,13.0,0.0,Semi-finished,Sheikh Zayed,3732000.0
+197.0,3,1,9.0,3.0,Semi-finished,6th October,5312000.0
+141.0,3,2,2.0,12.0,Fully-finished,Giza,5837000.0
+72.0,1,1,4.0,8.0,Fully-finished,Nasr City,3319000.0
+175.0,3,2,1.0,5.0,Unfinished,New Cairo,13382000.0
+162.0,4,3,12.0,0.0,Fully-finished,Maadi,10738000.0
+137.0,2,1,1.0,5.0,Fully-finished,Giza,5909000.0
+148.0,3,2,0.0,5.0,Fully-finished,New Cairo,12896000.0
+110.0,2,1,3.0,1.0,Unfinished,Sheikh Zayed,5591000.0
+184.0,4,2,5.0,9.0,Semi-finished,Giza,6045000.0
+148.0,3,2,2.0,9.0,Semi-finished,Obour,3733000.0
+159.0,3,2,10.0,14.0,Semi-finished,Sheikh Zayed,7664000.0
+170.0,3,1,3.0,5.0,Fully-finished,Nasr City,8373000.0
+86.0,1,2,5.0,4.0,Semi-finished,Sheikh Zayed,4452000.0
+101.0,2,1,12.0,12.0,Semi-finished,6th October,2869000.0
+50.0,2,1,4.0,5.0,Semi-finished,Zamalek,5553000.0
+181.0,4,2,6.0,9.0,Fully-finished,New Cairo,12779000.0
+83.0,2,2,3.0,11.0,Fully-finished,Nasr City,4645000.0
+157.0,3,3,6.0,13.0,Fully-finished,New Cairo,10665000.0
+170.0,3,2,2.0,4.0,Fully-finished,Nasr City,10163000.0
+183.0,3,2,1.0,9.0,Fully-finished,Sheikh Zayed,12884000.0
+84.0,2,2,30.0,1.0,Semi-finished,Giza,1665000.0
+146.0,3,2,10.0,11.0,Unfinished,Shorouk,3401000.0
+242.0,4,3,11.0,0.0,Fully-finished,Heliopolis,12793000.0
+244.0,4,3,,10.0,Fully-finished,6th October,7342000.0
+204.0,5,3,4.0,3.0,Semi-finished,Maadi,14759000.0
+169.0,3,1,11.0,6.0,Fully-finished,Heliopolis,11897000.0
+95.0,3,2,14.0,1.0,Semi-finished,New Cairo,4935000.0
+190.0,4,3,1.0,10.0,Fully-finished,Shorouk,7375000.0
+141.0,3,2,2.0,7.0,Semi-finished,Shorouk,4128000.0
+181.0,3,2,2.0,9.0,Unfinished,Giza,6421000.0
+115.0,3,2,10.0,5.0,Fully-finished,Giza,3912000.0
+140.0,3,1,23.0,0.0,Fully-finished,Obour,2800000.0
+159.0,2,1,,8.0,Fully-finished,New Cairo,7782000.0
+164.0,3,2,11.0,10.0,Fully-finished,Giza,5301000.0
+177.0,4,2,1.0,9.0,Unfinished,Nasr City,6971000.0
+118.0,2,1,3.0,3.0,Unfinished,Sheikh Zayed,6335000.0
+76.0,1,1,23.0,10.0,Unfinished,Nasr City,2060000.0
+239.0,5,4,0.0,8.0,Unfinished,Sheikh Zayed,10916000.0
+287.0,6,4,15.0,3.0,Semi-finished,Maadi,13164000.0
+175.0,3,2,2.0,1.0,Semi-finished,Maadi,12346000.0
+77.0,2,1,6.0,4.0,Unfinished,New Cairo,3486000.0
+107.0,1,1,0.0,0.0,Semi-finished,Heliopolis,6488000.0
+178.0,3,2,17.0,10.0,Semi-finished,Giza,3910000.0
+224.0,4,2,3.0,0.0,Semi-finished,Nasr City,8928000.0
+83.0,2,1,19.0,0.0,Fully-finished,Heliopolis,3676000.0
+143.0,2,1,9.0,2.0,Fully-finished,Sheikh Zayed,8655000.0
+161.0,3,2,30.0,4.0,Fully-finished,Heliopolis,5479000.0
+198.0,3,2,16.0,0.0,Unfinished,New Cairo,6690000.0
+131.0,3,2,0.0,9.0,Fully-finished,Shorouk,4822000.0
+64.0,1,1,5.0,1.0,Unfinished,New Cairo,3372000.0
+184.0,3,3,,12.0,Semi-finished,6th October,5738000.0
+212.0,3,2,8.0,8.0,Fully-finished,6th October,6962000.0
+145.0,3,2,22.0,1.0,Semi-finished,Nasr City,4499000.0
+172.0,2,1,6.0,6.0,Fully-finished,Shorouk,5851000.0
+124.0,2,1,11.0,2.0,Fully-finished,Maadi,9238000.0
+103.0,3,2,2.0,14.0,Semi-finished,Giza,3503000.0
+206.0,5,3,,8.0,Unfinished,6th October,4024000.0
+171.0,2,1,5.0,12.0,Fully-finished,6th October,6014000.0
+177.0,3,2,3.0,,Semi-finished,Nasr City,7290000.0
+233.0,4,2,13.0,2.0,Unfinished,Shorouk,5370000.0
+92.0,1,1,29.0,3.0,Unfinished,Obour,1005000.0
+120.0,2,2,3.0,6.0,Fully-finished,Sheikh Zayed,7510000.0
+159.0,4,3,1.0,11.0,Unfinished,Shorouk,4838000.0
+119.0,2,1,3.0,6.0,Fully-finished,6th October,4224000.0
+193.0,3,1,2.0,13.0,Fully-finished,Sheikh Zayed,12493000.0
+140.0,3,2,19.0,5.0,Semi-finished,Giza,4439000.0
+95.0,1,3,13.0,3.0,Semi-finished,Sheikh Zayed,3868000.0
+154.0,2,2,2.0,7.0,Fully-finished,Nasr City,8623000.0
+159.0,2,2,22.0,1.0,Semi-finished,New Cairo,7791000.0
+201.0,4,3,12.0,10.0,Unfinished,New Cairo,9397000.0
+172.0,3,1,27.0,1.0,Unfinished,Shorouk,2805000.0
+175.0,3,2,3.0,9.0,Fully-finished,Sheikh Zayed,11582000.0
+168.0,3,1,9.0,5.0,Fully-finished,Sheikh Zayed,9991000.0
+140.0,3,1,7.0,5.0,Semi-finished,Maadi,7798000.0
+111.0,2,1,5.0,9.0,Unfinished,Heliopolis,4782000.0
+166.0,3,2,1.0,10.0,Semi-finished,Shorouk,4898000.0
+132.0,2,1,7.0,13.0,Fully-finished,Giza,4605000.0
+243.0,5,3,2.0,4.0,Unfinished,New Cairo,13355000.0
+224.0,4,2,13.0,12.0,Fully-finished,Nasr City,6911000.0
+185.0,3,1,34.0,12.0,Fully-finished,Heliopolis,6771000.0
+171.0,3,1,12.0,14.0,Semi-finished,Nasr City,5555000.0
+145.0,3,1,0.0,14.0,Fully-finished,Sheikh Zayed,7976000.0
+81.0,1,1,4.0,11.0,Fully-finished,Sheikh Zayed,4859000.0
+138.0,3,2,3.0,4.0,Fully-finished,Heliopolis,8204000.0
+156.0,2,1,10.0,10.0,Unfinished,Nasr City,5729000.0
+163.0,3,2,22.0,11.0,Fully-finished,Heliopolis,6906000.0
+176.0,3,2,29.0,4.0,Semi-finished,Heliopolis,6462000.0
+201.0,5,2,10.0,12.0,Fully-finished,Shorouk,7271000.0
+112.0,2,1,5.0,10.0,Semi-finished,6th October,3118000.0
+112.0,2,2,7.0,7.0,Semi-finished,Sheikh Zayed,5804000.0
+230.0,4,2,4.0,12.0,Fully-finished,Shorouk,9714000.0
+192.0,4,3,3.0,1.0,Semi-finished,Shorouk,5803000.0
+129.0,2,1,4.0,10.0,Unfinished,New Cairo,7182000.0
+144.0,3,2,0.0,11.0,Fully-finished,Nasr City,6874000.0
+144.0,1,1,9.0,0.0,Unfinished,Maadi,7809000.0
+152.0,3,2,22.0,6.0,Fully-finished,6th October,3947000.0
+176.0,3,2,28.0,7.0,Fully-finished,New Cairo,6562000.0
+289.0,6,4,,3.0,Unfinished,Nasr City,9940000.0
+160.0,4,2,2.0,13.0,Semi-finished,Maadi,9351000.0
+186.0,3,1,3.0,9.0,Fully-finished,Heliopolis,11918000.0
+57.0,1,1,8.0,4.0,Fully-finished,Giza,1731000.0
+123.0,2,2,6.0,6.0,Semi-finished,Sheikh Zayed,6911000.0
+218.0,4,2,2.0,1.0,Fully-finished,Giza,8735000.0
+172.0,3,2,5.0,1.0,Fully-finished,Obour,4062000.0
+50.0,1,1,12.0,11.0,Unfinished,Giza,1141000.0
+187.0,3,1,2.0,,Fully-finished,New Cairo,14862000.0
+255.0,5,2,3.0,4.0,Semi-finished,Shorouk,8706000.0
+50.0,1,1,8.0,3.0,Semi-finished,Zamalek,5193000.0
+234.0,5,3,,10.0,Semi-finished,Sheikh Zayed,9174000.0
+50.0,1,1,5.0,7.0,Fully-finished,Giza,2276000.0
+202.0,4,2,1.0,2.0,Unfinished,6th October,5807000.0
+150.0,2,2,1.0,10.0,Semi-finished,Heliopolis,8586000.0
+50.0,1,1,5.0,3.0,Unfinished,Sheikh Zayed,2053000.0
+175.0,3,2,33.0,1.0,Unfinished,Shorouk,2672000.0
+213.0,4,1,26.0,6.0,Fully-finished,6th October,6364000.0
+170.0,3,2,9.0,11.0,Semi-finished,Heliopolis,8635000.0
+182.0,3,2,,7.0,Unfinished,Giza,5314000.0
+127.0,3,2,6.0,9.0,Fully-finished,New Cairo,8716000.0
+50.0,2,2,15.0,3.0,Unfinished,New Cairo,1844000.0
+188.0,3,1,,7.0,Semi-finished,Nasr City,7306000.0
+246.0,4,1,22.0,10.0,Fully-finished,Obour,4478000.0
+212.0,4,2,3.0,7.0,Fully-finished,Maadi,16843000.0
+50.0,1,1,16.0,3.0,Unfinished,Maadi,2473000.0
+67.0,1,1,11.0,14.0,Fully-finished,New Cairo,4113000.0
+103.0,2,1,,1.0,Fully-finished,Shorouk,3172000.0
+62.0,1,1,6.0,13.0,Fully-finished,New Cairo,3704000.0
+152.0,3,2,8.0,10.0,Semi-finished,Heliopolis,7921000.0
+172.0,3,1,7.0,1.0,Fully-finished,Obour,3877000.0
+71.0,2,1,25.0,3.0,Semi-finished,Zamalek,5355000.0
+193.0,4,2,11.0,5.0,Fully-finished,Nasr City,8842000.0
+183.0,3,1,2.0,14.0,Fully-finished,Heliopolis,11386000.0
+120.0,2,1,,7.0,Fully-finished,Shorouk,2565000.0
+141.0,3,2,6.0,3.0,Fully-finished,Sheikh Zayed,8460000.0
+50.0,1,1,,13.0,Semi-finished,Sheikh Zayed,3043000.0
+132.0,2,1,1.0,1.0,Unfinished,New Cairo,7367000.0
+150.0,3,2,4.0,12.0,Semi-finished,6th October,4293000.0
+159.0,3,2,0.0,12.0,Unfinished,6th October,4341000.0
+171.0,3,1,6.0,5.0,Fully-finished,New Cairo,11293000.0
+163.0,3,1,0.0,0.0,Fully-finished,Sheikh Zayed,11324000.0
+135.0,3,2,4.0,13.0,Semi-finished,Giza,4488000.0
+166.0,3,3,5.0,14.0,Unfinished,Zamalek,19292000.0
+205.0,4,2,5.0,5.0,Fully-finished,Maadi,15251000.0
+145.0,1,1,18.0,2.0,Semi-finished,Nasr City,4352000.0
+167.0,3,2,0.0,4.0,Semi-finished,Maadi,10473000.0
+140.0,3,2,10.0,2.0,Semi-finished,Maadi,9061000.0
+114.0,2,2,1.0,9.0,Unfinished,Heliopolis,5312000.0
+179.0,3,2,16.0,7.0,Fully-finished,New Cairo,10488000.0
+119.0,3,2,1.0,5.0,Unfinished,Heliopolis,4543000.0
+171.0,3,2,7.0,9.0,Semi-finished,6th October,4966000.0
+152.0,4,3,13.0,9.0,Unfinished,Nasr City,4068000.0
+133.0,3,3,16.0,0.0,Unfinished,New Cairo,5038000.0
+132.0,2,1,15.0,6.0,Unfinished,Shorouk,3619000.0
+122.0,2,1,6.0,12.0,Unfinished,New Cairo,6441000.0
+59.0,1,1,21.0,11.0,Fully-finished,6th October,1741000.0
+171.0,3,2,16.0,12.0,Fully-finished,Sheikh Zayed,9958000.0
+163.0,2,1,26.0,14.0,Unfinished,6th October,3377000.0
+197.0,4,3,9.0,0.0,Unfinished,New Cairo,9442000.0
+121.0,2,1,11.0,4.0,Fully-finished,New Cairo,8906000.0
+254.0,5,3,4.0,,Unfinished,Heliopolis,13633000.0
+129.0,3,1,3.0,7.0,Semi-finished,Zamalek,17320000.0
+102.0,2,1,0.0,11.0,Unfinished,New Cairo,5966000.0
+95.0,3,1,5.0,10.0,Semi-finished,6th October,2787000.0
+55.0,1,1,7.0,10.0,Fully-finished,Shorouk,1680000.0
+234.0,4,2,2.0,2.0,Unfinished,New Cairo,13002000.0
+225.0,4,3,1.0,10.0,Fully-finished,Giza,9952000.0
+183.0,3,3,6.0,11.0,Fully-finished,6th October,8060000.0
+101.0,2,1,9.0,11.0,Fully-finished,Shorouk,2622000.0
+250.0,4,3,45.0,8.0,Fully-finished,6th October,5143000.0
+131.0,2,2,13.0,1.0,Fully-finished,Nasr City,4818000.0
+135.0,2,2,0.0,2.0,Semi-finished,Heliopolis,8815000.0
+229.0,4,3,6.0,11.0,Fully-finished,Nasr City,10203000.0
+186.0,4,2,0.0,13.0,Unfinished,Giza,6262000.0
+271.0,5,3,3.0,12.0,Fully-finished,New Cairo,20016000.0
+164.0,4,3,4.0,6.0,Fully-finished,Maadi,10104000.0
+128.0,2,1,10.0,8.0,Unfinished,New Cairo,7533000.0
+116.0,3,2,16.0,,Semi-finished,Giza,2705000.0
+50.0,1,1,5.0,8.0,Unfinished,Sheikh Zayed,2311000.0
+135.0,2,1,5.0,2.0,Semi-finished,Nasr City,4519000.0
+213.0,3,3,8.0,11.0,Unfinished,Shorouk,4437000.0
+183.0,3,1,2.0,11.0,Semi-finished,Obour,4533000.0
+151.0,3,2,4.0,0.0,Semi-finished,New Cairo,8377000.0
+95.0,1,1,9.0,14.0,Semi-finished,6th October,2291000.0
+162.0,3,1,3.0,11.0,Unfinished,Giza,4813000.0
+206.0,4,2,1.0,5.0,Unfinished,New Cairo,9873000.0
+174.0,3,1,4.0,6.0,Semi-finished,6th October,5452000.0
+159.0,3,2,3.0,1.0,Semi-finished,Sheikh Zayed,8687000.0
+106.0,2,1,2.0,14.0,Unfinished,Nasr City,2821000.0
+198.0,3,2,0.0,1.0,Fully-finished,Heliopolis,12245000.0
+50.0,1,1,32.0,13.0,Semi-finished,Maadi,1959000.0
+171.0,4,4,2.0,9.0,Semi-finished,New Cairo,9866000.0
+291.0,5,3,9.0,13.0,Semi-finished,New Cairo,18057000.0
+67.0,1,1,4.0,5.0,Fully-finished,New Cairo,4764000.0
+137.0,3,2,23.0,13.0,Semi-finished,Nasr City,3452000.0
+150.0,2,1,1.0,6.0,Unfinished,Sheikh Zayed,7637000.0
+125.0,3,3,20.0,5.0,Semi-finished,New Cairo,6313000.0
+207.0,4,1,1.0,5.0,Semi-finished,6th October,6089000.0
+176.0,3,2,18.0,14.0,Semi-finished,6th October,4203000.0
+158.0,2,1,13.0,6.0,Fully-finished,Heliopolis,9442000.0
+194.0,5,3,7.0,7.0,Fully-finished,Giza,6573000.0
+151.0,3,1,11.0,9.0,Semi-finished,Sheikh Zayed,7769000.0
+325.0,6,3,1.0,8.0,Unfinished,Shorouk,8056000.0
+158.0,3,2,8.0,8.0,Semi-finished,New Cairo,8882000.0
+161.0,3,1,17.0,5.0,Fully-finished,6th October,4785000.0
+56.0,2,1,38.0,2.0,Fully-finished,Obour,603000.0
+120.0,2,1,1.0,14.0,Unfinished,Shorouk,2981000.0
+213.0,4,2,10.0,7.0,Unfinished,Nasr City,7213000.0
+77.0,1,1,3.0,14.0,Unfinished,Nasr City,2749000.0
+50.0,1,1,3.0,6.0,Fully-finished,Sheikh Zayed,2912000.0
+152.0,3,2,4.0,8.0,Semi-finished,Nasr City,5359000.0
+225.0,4,2,7.0,8.0,Semi-finished,6th October,7310000.0
+152.0,3,2,27.0,14.0,Semi-finished,Obour,2378000.0
+132.0,2,2,1.0,1.0,Semi-finished,Heliopolis,7723000.0
+50.0,1,2,10.0,7.0,Fully-finished,New Cairo,3196000.0
+175.0,4,3,0.0,2.0,Semi-finished,Nasr City,7129000.0
+186.0,4,3,7.0,13.0,Unfinished,New Cairo,11084000.0
+52.0,1,1,1.0,7.0,Fully-finished,Maadi,3630000.0
+212.0,4,3,7.0,13.0,Fully-finished,Maadi,17890000.0
+192.0,4,3,10.0,4.0,Fully-finished,6th October,7382000.0
+212.0,4,3,5.0,2.0,Fully-finished,New Cairo,16890000.0
+182.0,3,2,4.0,9.0,Unfinished,New Cairo,9726000.0
+186.0,3,2,6.0,2.0,Unfinished,New Cairo,13004000.0
+179.0,3,1,4.0,5.0,Unfinished,Giza,5301000.0
+198.0,3,2,15.0,4.0,Fully-finished,6th October,6048000.0
+50.0,2,1,11.0,3.0,Fully-finished,Zamalek,6350000.0
+67.0,1,1,7.0,,Semi-finished,Zamalek,6920000.0
+110.0,2,1,8.0,9.0,Fully-finished,Nasr City,5452000.0
+143.0,2,1,5.0,11.0,Fully-finished,Maadi,9735000.0
+171.0,2,1,1.0,5.0,Fully-finished,Nasr City,9246000.0
+168.0,3,2,2.0,4.0,Semi-finished,Sheikh Zayed,11060000.0
+211.0,5,3,6.0,2.0,Unfinished,Giza,6480000.0
+213.0,4,2,1.0,10.0,Fully-finished,Maadi,15793000.0
+102.0,2,2,21.0,12.0,Fully-finished,Nasr City,3317000.0
+163.0,3,2,13.0,8.0,Fully-finished,New Cairo,7199000.0
+103.0,2,1,11.0,,Fully-finished,Obour,2470000.0
+140.0,3,1,11.0,9.0,Semi-finished,Obour,3293000.0
+168.0,3,2,1.0,13.0,Fully-finished,6th October,6291000.0
+50.0,1,1,5.0,14.0,Semi-finished,Heliopolis,2321000.0
+283.0,6,4,20.0,2.0,Semi-finished,New Cairo,12902000.0
+181.0,3,1,9.0,7.0,Unfinished,Shorouk,4863000.0
+117.0,3,2,10.0,13.0,Unfinished,6th October,2850000.0
+256.0,4,2,45.0,9.0,Unfinished,New Cairo,8468000.0
+131.0,3,1,1.0,12.0,Fully-finished,Sheikh Zayed,8235000.0
+157.0,3,1,2.0,,Fully-finished,Heliopolis,10303000.0
+123.0,2,1,2.0,1.0,Semi-finished,Shorouk,3355000.0
+241.0,4,3,7.0,9.0,Semi-finished,6th October,9449000.0
+144.0,2,1,34.0,7.0,Unfinished,Nasr City,2989000.0
+158.0,3,2,4.0,4.0,Semi-finished,Nasr City,8095000.0
+216.0,4,2,27.0,9.0,Semi-finished,Maadi,8928000.0
+182.0,4,3,0.0,1.0,Semi-finished,Sheikh Zayed,13021000.0
+147.0,3,1,11.0,7.0,Fully-finished,New Cairo,9228000.0
+211.0,3,2,17.0,6.0,Semi-finished,6th October,5810000.0
+290.0,4,2,2.0,5.0,Fully-finished,Sheikh Zayed,17100000.0
+167.0,2,1,3.0,9.0,Fully-finished,Sheikh Zayed,11418000.0
+156.0,3,2,15.0,14.0,Unfinished,Maadi,6443000.0
+159.0,2,1,5.0,14.0,Semi-finished,New Cairo,9806000.0
+222.0,4,2,6.0,10.0,Unfinished,Nasr City,6431000.0
+117.0,2,2,9.0,4.0,Semi-finished,New Cairo,6334000.0
+135.0,2,2,5.0,14.0,Fully-finished,New Cairo,10748000.0
+65.0,1,1,9.0,14.0,Semi-finished,6th October,1897000.0
+85.0,2,2,2.0,12.0,Semi-finished,Sheikh Zayed,4150000.0
+122.0,1,1,25.0,13.0,Unfinished,Sheikh Zayed,3214000.0
+147.0,3,2,21.0,12.0,Semi-finished,Sheikh Zayed,6415000.0
+247.0,5,3,5.0,11.0,Fully-finished,Shorouk,10213000.0
+179.0,4,2,1.0,10.0,Semi-finished,Maadi,10985000.0
+100.0,3,3,4.0,9.0,Fully-finished,6th October,4652000.0
+110.0,1,1,3.0,9.0,Unfinished,Giza,3229000.0
+226.0,4,2,1.0,5.0,Unfinished,Nasr City,6720000.0
+212.0,3,2,7.0,13.0,Semi-finished,Sheikh Zayed,9435000.0
+152.0,4,2,4.0,9.0,Fully-finished,6th October,6061000.0
+126.0,3,2,8.0,9.0,Unfinished,Sheikh Zayed,5826000.0
+212.0,4,2,5.0,11.0,Fully-finished,Sheikh Zayed,16365000.0
+95.0,2,1,34.0,1.0,Unfinished,Heliopolis,2141000.0
+172.0,4,3,1.0,13.0,Fully-finished,Maadi,14099000.0
+275.0,6,4,15.0,8.0,Semi-finished,New Cairo,14551000.0
+161.0,4,2,5.0,14.0,Fully-finished,Sheikh Zayed,10114000.0
+107.0,2,1,1.0,1.0,Semi-finished,New Cairo,6289000.0
+173.0,3,2,12.0,3.0,Unfinished,Sheikh Zayed,6968000.0
+124.0,3,2,5.0,14.0,Fully-finished,Nasr City,5766000.0
+73.0,2,1,12.0,10.0,Semi-finished,Giza,2110000.0
+189.0,3,1,8.0,9.0,Unfinished,Zamalek,21380000.0
+211.0,4,2,17.0,6.0,Semi-finished,Nasr City,7809000.0
+133.0,3,2,5.0,8.0,Unfinished,Sheikh Zayed,5545000.0
+129.0,3,2,27.0,8.0,Semi-finished,Zamalek,9145000.0
+97.0,1,1,5.0,2.0,Semi-finished,Maadi,6618000.0
+142.0,2,1,0.0,8.0,Unfinished,New Cairo,7282000.0
+119.0,2,2,45.0,7.0,Semi-finished,New Cairo,3297000.0
+94.0,2,1,5.0,4.0,Fully-finished,Maadi,6166000.0
+254.0,4,4,3.0,5.0,Fully-finished,Sheikh Zayed,16066000.0
+176.0,4,2,2.0,11.0,Fully-finished,Heliopolis,9602000.0
+181.0,4,3,4.0,10.0,Semi-finished,Zamalek,23107000.0
+199.0,4,4,6.0,7.0,Fully-finished,New Cairo,15272000.0
+192.0,4,2,4.0,9.0,Semi-finished,New Cairo,11912000.0
+127.0,2,1,7.0,3.0,Fully-finished,Nasr City,5749000.0
+165.0,3,1,4.0,7.0,Unfinished,Maadi,8780000.0
+135.0,2,2,8.0,8.0,Unfinished,Nasr City,4945000.0
+174.0,3,1,1.0,3.0,Fully-finished,New Cairo,12023000.0
+169.0,2,1,2.0,2.0,Unfinished,Zamalek,15600000.0
+129.0,3,2,3.0,7.0,Fully-finished,Giza,5259000.0
+77.0,2,1,4.0,14.0,Fully-finished,New Cairo,5799000.0
+158.0,3,1,4.0,6.0,Unfinished,New Cairo,7868000.0
+139.0,2,2,8.0,13.0,Semi-finished,New Cairo,9152000.0
+50.0,1,1,43.0,12.0,Fully-finished,Obour,604000.0
+178.0,3,1,4.0,11.0,Fully-finished,Nasr City,8968000.0
+203.0,4,3,24.0,13.0,Fully-finished,Nasr City,8354000.0
+289.0,6,3,15.0,6.0,Semi-finished,Obour,6033000.0
+128.0,1,1,17.0,11.0,Fully-finished,New Cairo,6910000.0
+120.0,3,2,4.0,2.0,Semi-finished,Obour,2820000.0
+89.0,1,1,9.0,4.0,Unfinished,New Cairo,5106000.0
+161.0,3,1,12.0,8.0,Fully-finished,Nasr City,6774000.0
+161.0,2,2,2.0,,Unfinished,Sheikh Zayed,10335000.0
+105.0,3,2,19.0,11.0,Unfinished,Sheikh Zayed,4026000.0
+140.0,2,1,4.0,13.0,Semi-finished,Giza,4277000.0
+50.0,1,1,2.0,1.0,Fully-finished,New Cairo,3174000.0
+201.0,4,2,16.0,14.0,Fully-finished,Obour,4713000.0
+108.0,2,1,14.0,1.0,Fully-finished,Sheikh Zayed,4348000.0
+148.0,2,1,11.0,1.0,Semi-finished,Nasr City,4765000.0
+72.0,2,1,0.0,11.0,Semi-finished,Obour,1729000.0
+118.0,1,1,7.0,10.0,Fully-finished,New Cairo,8039000.0
+135.0,2,2,2.0,14.0,Semi-finished,Giza,5898000.0
+149.0,2,1,2.0,6.0,Semi-finished,Nasr City,6132000.0
+176.0,4,3,19.0,8.0,Unfinished,6th October,2997000.0
+229.0,5,3,3.0,2.0,Semi-finished,New Cairo,12907000.0
+190.0,4,2,8.0,10.0,Fully-finished,Heliopolis,11473000.0
+203.0,4,2,4.0,14.0,Semi-finished,Nasr City,8359000.0
+230.0,3,1,3.0,8.0,Unfinished,Sheikh Zayed,14094000.0
+181.0,3,2,6.0,13.0,Fully-finished,New Cairo,14089000.0
+148.0,3,1,2.0,5.0,Fully-finished,Maadi,12605000.0
+206.0,4,3,27.0,14.0,Unfinished,Shorouk,3482000.0
+209.0,4,2,4.0,8.0,Semi-finished,Zamalek,32405000.0
+186.0,3,1,19.0,2.0,Fully-finished,6th October,4511000.0
+70.0,1,1,4.0,5.0,Fully-finished,Obour,2127000.0
+104.0,3,1,6.0,7.0,Semi-finished,Zamalek,12616000.0
+135.0,2,1,0.0,1.0,Fully-finished,New Cairo,8333000.0
+193.0,3,2,10.0,13.0,Fully-finished,Nasr City,8779000.0
+149.0,3,2,20.0,3.0,Semi-finished,New Cairo,7960000.0
+213.0,4,2,18.0,10.0,Semi-finished,Nasr City,6432000.0
+222.0,3,2,9.0,13.0,Semi-finished,6th October,7779000.0
+216.0,5,2,1.0,,Fully-finished,Nasr City,8791000.0
+216.0,4,3,9.0,9.0,Unfinished,Sheikh Zayed,8648000.0
+93.0,2,1,4.0,7.0,Unfinished,6th October,2435000.0
+177.0,3,2,4.0,11.0,Unfinished,Nasr City,6045000.0
+117.0,3,2,20.0,0.0,Fully-finished,New Cairo,5545000.0
+59.0,1,1,10.0,5.0,Fully-finished,Nasr City,2366000.0
+134.0,3,2,6.0,9.0,Semi-finished,Giza,4049000.0
+223.0,5,3,33.0,1.0,Semi-finished,Nasr City,5098000.0
+175.0,3,2,2.0,12.0,Fully-finished,Heliopolis,11757000.0
+261.0,4,2,5.0,9.0,Unfinished,Maadi,13825000.0
+160.0,4,3,1.0,0.0,Fully-finished,New Cairo,11697000.0
+285.0,6,3,16.0,0.0,Unfinished,Maadi,12216000.0
+160.0,2,2,1.0,2.0,Fully-finished,Zamalek,22284000.0
+151.0,3,3,21.0,9.0,Semi-finished,Obour,3032000.0
+80.0,1,1,4.0,7.0,Fully-finished,New Cairo,6728000.0
+211.0,3,3,1.0,7.0,Unfinished,Shorouk,6623000.0
+122.0,2,1,2.0,8.0,Semi-finished,New Cairo,7928000.0
+114.0,1,1,10.0,7.0,Fully-finished,Maadi,6944000.0
+220.0,4,2,2.0,5.0,Semi-finished,Sheikh Zayed,12356000.0
+214.0,3,2,4.0,0.0,Fully-finished,Maadi,17972000.0
+212.0,4,2,3.0,0.0,Semi-finished,6th October,5046000.0
+130.0,2,1,15.0,10.0,Semi-finished,Obour,2466000.0
+147.0,2,2,8.0,11.0,Fully-finished,Giza,5811000.0
+147.0,3,3,15.0,3.0,Semi-finished,New Cairo,6409000.0
+193.0,4,3,1.0,3.0,Fully-finished,6th October,7805000.0
+235.0,5,4,4.0,6.0,Semi-finished,New Cairo,15624000.0
+170.0,3,2,1.0,9.0,Semi-finished,Giza,5077000.0
+259.0,4,2,5.0,8.0,Fully-finished,Heliopolis,16365000.0
+199.0,4,2,3.0,8.0,Unfinished,Maadi,10874000.0
+137.0,2,2,0.0,0.0,Unfinished,New Cairo,8098000.0
+196.0,3,2,2.0,6.0,Unfinished,Zamalek,26110000.0
+244.0,5,3,2.0,11.0,Semi-finished,Maadi,17742000.0
+260.0,4,3,8.0,8.0,Fully-finished,Giza,9827000.0
+215.0,4,3,0.0,12.0,Unfinished,6th October,6773000.0
+151.0,3,1,40.0,10.0,Unfinished,Obour,1470000.0
+138.0,3,2,10.0,13.0,Semi-finished,New Cairo,7560000.0
+182.0,4,2,12.0,8.0,Semi-finished,Nasr City,5807000.0
+242.0,5,3,3.0,8.0,Unfinished,Maadi,16434000.0
+174.0,3,2,5.0,8.0,Unfinished,Nasr City,6619000.0
+175.0,3,1,25.0,3.0,Fully-finished,Maadi,9550000.0
+153.0,4,3,7.0,6.0,Fully-finished,Maadi,13464000.0
+132.0,2,1,33.0,2.0,Semi-finished,Nasr City,2908000.0
+141.0,2,2,1.0,6.0,Semi-finished,New Cairo,8476000.0
+157.0,3,2,45.0,,Unfinished,Heliopolis,3329000.0
+244.0,5,3,6.0,7.0,Semi-finished,Nasr City,8028000.0
+137.0,3,2,1.0,14.0,Semi-finished,New Cairo,7376000.0
+153.0,3,2,23.0,,Fully-finished,Giza,4527000.0
+102.0,1,1,2.0,11.0,Fully-finished,Heliopolis,5422000.0
+189.0,3,2,6.0,6.0,Semi-finished,Shorouk,4663000.0
+225.0,3,2,1.0,13.0,Unfinished,Nasr City,8458000.0
+239.0,5,2,5.0,3.0,Fully-finished,6th October,8110000.0
+161.0,2,1,1.0,12.0,Fully-finished,6th October,6806000.0
+182.0,3,1,3.0,10.0,Unfinished,Giza,5495000.0
+142.0,3,2,4.0,13.0,Fully-finished,Nasr City,6015000.0
+179.0,4,3,16.0,1.0,Unfinished,Maadi,9180000.0
+167.0,3,2,3.0,13.0,Fully-finished,New Cairo,13302000.0
+153.0,3,2,3.0,13.0,Unfinished,Nasr City,4669000.0
+158.0,3,2,6.0,4.0,Fully-finished,New Cairo,11062000.0
+175.0,3,1,1.0,9.0,Unfinished,Maadi,9633000.0
+134.0,2,1,5.0,8.0,Semi-finished,New Cairo,7281000.0
+137.0,3,2,5.0,0.0,Fully-finished,Nasr City,7596000.0
+244.0,5,3,10.0,7.0,Fully-finished,New Cairo,16305000.0
+299.0,6,4,1.0,9.0,Fully-finished,Nasr City,15112000.0
+84.0,2,1,2.0,3.0,Unfinished,6th October,2298000.0
+81.0,1,1,15.0,5.0,Fully-finished,Shorouk,2373000.0
+97.0,2,2,5.0,8.0,Unfinished,Maadi,4918000.0
+144.0,3,2,5.0,13.0,Fully-finished,Nasr City,6189000.0
+199.0,3,2,5.0,0.0,Unfinished,Nasr City,7351000.0
+183.0,3,2,2.0,14.0,Semi-finished,Heliopolis,8550000.0
+159.0,3,1,16.0,12.0,Semi-finished,Nasr City,5750000.0
+179.0,4,3,17.0,12.0,Fully-finished,New Cairo,8497000.0
+112.0,1,1,5.0,0.0,Fully-finished,Obour,2886000.0
+137.0,2,1,5.0,8.0,Unfinished,New Cairo,5927000.0
